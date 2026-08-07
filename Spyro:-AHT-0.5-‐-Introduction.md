@@ -27,3 +27,21 @@ Items that have a chance to be sent to AHT when playing it in AP include:
 - A variety of options for "filler" which are items that fill into locations once all of the required items are placed. Currently supported as filler are Dragon Eggs, Fire/Electric/Water/Ice bombs, Gem Packs (a random amount of gems), and generic "empty" items that have humorous names.
 
 These lists are just an overview of what AHT AP supports as far as locations and items go, and the lists are not necessarily exhaustive given there are additional locations and items that come into play only under specific combinations of settings in the randomizer. Read up on the other pages of this wiki for more information, or if you feel comfortable diving in and trying it out to learn it for yourself, head to the "Releases" page of this repository and grab the latest version of the .apworld file!
+
+# Client Features
+All randomizers supported by Archipelago will have some sort of "client" program, or an equivalent, which acts as a middleman between the Archipelago servers and the game. At a base level, all a client needs to do it tell the game when an item was sent to the player that is connected on the client, and to report to Archipelago whenever the game player checks a location and sends an item to themselves or someone else.
+
+The AHT client accomplishes this but also has a few additional features bundled with it for convenience and debugging purposes.
+## Universal Tracker Support
+[Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases/latest) is a **very** popular tool that lets you see what locations/checks are "in logic" for your seed at all times. In other words, it tells you what things you can do with the current items you have. Many people prefer to play without trackers and to instead test their memory and game knowledge (I'm one of them) but trackers save a lot of time and can prevent you forgetting about something you could've done potentially days ago (we've all been there...)
+
+The AHT client integrates Universal Tracker directly into it, meaning you don't need to open up a second Archipelago window to see tracker information. It's all embedded directly into the AHT client window on the "tracker page". That said, there are some commands that Universal Tracker can do that do require it to be opened on its own, so be prepared for that if you want to use commands like `/explain` (this may change in the future).
+
+Although Universal Tracker is integrated into the AHT client, you do still need to have Universal Tracker installed for this to work (download it from the link above). If you do not have it installed, the AHT client will load without it; if you experience this to not be the case, please let me know ASAP and I can squash the bug :)
+## Custom Commands
+### /reset_client
+Forcibly reconnects the client.
+### /add_item
+A debugging and save file recovery command which lets you add a number of dark gems, light gems, lockpicks, or raw gems to your game file. Because gems matter a lot, especially when playing with `shop_randomization` and `gem_logic`, this command allows you to set up a new save file in the event your original save file gets corrupted or lost for any reason. Please use this responsibly, as minimal error checking is done on your input to it.
+### /list_options
+Lists all of the options you specified when generating the randomizer seed that you are currently playing on. Any data that was included post-generation to be sent to and from Archipelago servers will be listed here. Much of the information is viewable in game or by reviewing the YAML file you used to set your settings, so this command is purely meant to supplement that for additional debugging and an alternative way of viewing the same information.
