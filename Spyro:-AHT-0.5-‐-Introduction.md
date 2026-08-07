@@ -1,7 +1,9 @@
 # Welcome
 This is the top-level homepage for Spyro: A Hero's Tail (AHT) Archipelago (AP). As a whole, I will refer to this as AHT AP frequently for simplicity. This wiki contains a ***lot*** of information, mostly because I'm someone who values transparency and thoroughness in contexts like this. It is **not** required to read all of it to be able to use and play AHT AP, to be absolutely clear. If you do, I appreciate you for putting some value into all these ramblings, but you can absolutely get away with figuring things out for yourself and through the descriptions in the YAML if you prefer that.
 
-AHT AP is a result of many contributions on the .apworld side and game modding side. Game modding is done by [Ebbe](https://github.com/BrinchEbsen). .apworld development was initially done by [XuaThaGrate](https://github.com/XuaTheGrate), and has since switched hands to being primarily developed by me (as of the 1.0.9 update hosted on XuaThaGrate's repository), with the 2.0 update series being the first since the hand-off.
+AHT AP is a result of many contributions on the .apworld side and game modding side.
+- Game modding is done by [Ebbe](https://github.com/BrinchEbsen).
+- .apworld development was initially done by [XuaThaGrate](https://github.com/XuaTheGrate), and has since switched hands to being primarily developed by me (as of the 1.0.9 update hosted on XuaThaGrate's repository), with the 2.0 update series being the first since the hand-off.
 
 ## Wiki Table of Contents
 - Page 0.5: you're here!
