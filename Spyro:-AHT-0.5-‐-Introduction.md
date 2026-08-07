@@ -49,6 +49,8 @@ The AHT client accomplishes this but also has a few additional features bundled 
 The AHT client integrates Universal Tracker directly into it, meaning you don't need to open up a second Archipelago window to see tracker information. It's all embedded directly into the AHT client window on the "tracker page". That said, there are some commands that Universal Tracker can do that do require it to be opened on its own, so be prepared for that if you want to use commands like `/explain` (this may change in the future).
 
 Although Universal Tracker is integrated into the AHT client, you do still need to have Universal Tracker installed for this to work (download it from the link above). If you do not have it installed, the AHT client will load without it; if you experience this to not be the case, please let me know ASAP and I can squash the bug :)
+## Map Icons
+The game mod will have map icons that are enabled via the pause menu. The map icons will get rendered on top of the map and visually represent what items are considered "in logic", not in logic, or already checked/done/collected. If you find any inaccuracies (the map icon not matching what Universal Tracker says) let me know.
 ## Custom Commands
 ### /reset_client
 Forcibly reconnects the client.
