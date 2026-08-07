@@ -3,6 +3,15 @@ This is the top-level homepage for Spyro: A Hero's Tail (AHT) Archipelago (AP). 
 
 AHT AP is a result of many contributions on the .apworld side and game modding side. Game modding is done by [Ebbe](https://github.com/BrinchEbsen). .apworld development was initially done by [XuaThaGrate](https://github.com/XuaTheGrate), and has since switched hands to being primarily developed by me (as of the 1.0.9 update hosted on XuaThaGrate's repository), with the 2.0 update series being the first since the hand-off.
 
+## Wiki Table of Contents
+Page 0.5: you're here!
+Page 1: [Setup Guide & FAQ](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&-FAQ)
+Page 2: [Features (Overview)](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-2-%E2%80%90-Features-(Overview))
+Page 2.1: [Features (Shop Randomization)](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-2.1-%E2%80%90-Features-(Shop-Randomization))
+Page 2.2: [Features (Open World Mode)](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-2.2-%E2%80%90-Features-(Open-World-Mode))
+Page 3: [Extra Logic Information](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-3-%E2%80%90-Extra-Logic-Information)
+Page 4: [The Future of This Project](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-4-%E2%80%90-The-Future-of-This-Project)
+
 # Overview & Terminology 101
 AHT AP supports only the NTSC-U **GameCube** version of AHT (specifically, game ID G5SE7D). In following the rules of the main Archipelago Discord server, you will only be able to receive support for AHT AP if you have a legally-obtained copy of the game that you have dumped for use in an emulator. Proof of this will not be demanded in most situations, but it is an important note to make as discussion of and advocacy of piracy is very strictly moderated in the Archipelago Discord server. Assuming this is the case, please refer to the [setup guide](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&-FAQ) wiki page for further setup steps.
 
