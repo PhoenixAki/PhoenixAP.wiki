@@ -4,7 +4,7 @@ This page is only necessary if you want to know more about the internal logic us
 The 2.0 update introduced 2 different complete, game-wide redesigns of the logical regions used by the randomizer to split up both item locations and "gem events", which are internal locations (the player does not normally see them) that inform the randomizer how many gems are accessible to the player. I tried to use a mentality of "only expect the player to do what an average player would consider doing" but it's very hard to judge that, as someone who has played *way* too much AHT in recent history.
 
 # Logical Regions
-This is a listing of all internal region names used in the randomizer. In most cases, the names inform what areas of the level they include.
+This is a listing of all internal region names used in the randomizer. In most cases, the names inform what areas of the level they include. Each one has a series of "entrances" which define which other regions can connect to it, as well as what logical conditions/requirements exist for that entrance. This works in both directions so that open world mode can be supported.
 ## Dragon Kingdom
 - **Dragon Village**: DVEntry, DVGnastyCave, DVByrdLower, DVByrdUpper, DVLabSecret, DVHunterPreGlide, DVHunterPostGlide, DVOutsideBallGadget, and DVTunnelToCroc.
 - **Crocovile Swamp**: CSPyramidAndTemple, CSWest, CSInsideTemple, CSInsideTempleElectric, CSEast, CSEastPoles, CSTree, CSAboveElder, and CSFredneck.
