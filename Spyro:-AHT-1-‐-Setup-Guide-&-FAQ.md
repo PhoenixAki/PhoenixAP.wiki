@@ -1,6 +1,7 @@
 # Setup Steps
 Setting up AHT AP is fairly straightforward, though there are a few extra notes and settings listed that are not strictly required but are useful. The majority of these steps are only required the first time you play AHT AP, and some steps may already be done depending on if you've used Dolphin for other randomizers and have it set up already.
 ## Required Software
+* The NTSC-U **GameCube** version of AHT (specifically, game ID G5SE7D). In following the rules of the main Archipelago Discord server, this must be a legally-obtained and dumped game file.
 * The latest stable version of the [Dolphin emulator](https://dolphin-emu.org/download/) (2606, at the time of writing this). Development versions will likely be fine, but are riskier given they are not marked as stable, so we officially advise using the stable version. If you find that a new stable version seems to present issues with AHT AP, let us know ASAP and we can investigate or help you troubleshoot.
 * The latest version of the [Archipelago launcher](https://github.com/ArchipelagoMW/Archipelago/releases/latest) (0.6.7, at the time of writing this). Similarly to Dolphin, if a new Archipelago version is released, we will do our best to make sure AHT AP doesn't lose support, and if issues arise, we will resolve them ASAP.
 * The latest versions of `spyro_aht.apworld` and `AR_Code.txt`. Both are findable on this GitHub repo on the "releases" page. [This link](https://github.com/seanstan95/PhoenixAP/releases/latest) will always point to the latest version.
