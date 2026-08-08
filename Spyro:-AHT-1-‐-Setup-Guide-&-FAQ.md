@@ -28,8 +28,27 @@ Setting up AHT AP is fairly straightforward, though there are a few extra notes 
 Congratulations, and good luck & have fun playing!
 
 # Frequently Asked Questions (FAQ)
+## Are there item groups?
+Yes! Currently, the following item groups are available for use:
+- Elder Abilities (Double Jump, Pole Spin, Wing Shield, and Wall Kick)
+- Collectibles (Dark Gem, Light Gem)
+- Filler (Dragon Egg, Gem Pack, Fire/Electric/Water/Ice Bomb, and 14 generics)
+- Breaths (Fire, Electric, Water, and Ice)
+- Abilities (Swim, Glide, and Charge)
+- Shop Items (Lockpick, Health Unit+, Butterfly Jar, Double Gems, Shockwave)
+- Key Rings (the 14 key rings)
+- Access Cards (the Dragon Kingdom, Lost Cities, Icy Wilderness, Volcanic Isle)
+- Shop Unlocks (names vary depending on open world mode)
+## How about location groups <*pleading emoji*>?
+Also yes! Currently, the following location groups are available for use:
+- 15 level-based groups (Magma Falls is split into Top and Bottom separately)
+- Shop Items (all 18 or 56 shop items, depending on YAML)
+- Each of the 4 minigame types (Sgt. Byrd, Blink, Sparx, and Turret)
+- Various collectibles (Dark Gems, Dragon Eggs, Light Gems)
+- Locked Chests
+- Fireworks (if enabled in YAML)
 ## What versions of the game are supported?
-As noted on the [introduction page](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-0.5-%E2%80%90-Introduction), currently only the NTSC-U GameCube version (game ID G5SE7D) is supported for AHT AP currently. PlayStation 2 support was planned earlier in development, and may still happen at some point down the road, but it is unlikely to occur unless the original developer of AHT AP (XuaThaGrate) becomes active in development again. I am significantly less confident in programming clients specifically, and getting PS2 support would require a brand-new client for that, as well as a brand-new game mod developed for the PlayStation 2 version of the game.
+As noted above, currently only the NTSC-U GameCube version (game ID G5SE7D) is supported for AHT AP currently. PlayStation 2 support was planned earlier in development, and may still happen at some point down the road, but it is unlikely to occur unless the original developer of AHT AP (XuaThaGrate) becomes active in development again. I am significantly less confident in programming clients specifically, and getting PS2 support would require a brand-new client for that, as well as a brand-new game mod developed for the PlayStation 2 version of the game.
 ## What other features are planned? Can I suggest things?
 See [the future of this project](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-4-%E2%80%90-The-Future-of-This-Project) for details! If you have suggestions for new features that aren't mentioned there, I'm always open to hearing them if you message me in the Discord thread for AHT AP in the Archipelago Discord server (I am `phoenixaki` there).
 ## I think the randomizer wants me to do something I can't do, help!
