@@ -28,6 +28,8 @@ Setting up AHT AP is fairly straightforward, though there are a few extra notes 
 Congratulations, and good luck & have fun playing!
 
 # Frequently Asked Questions (FAQ)
+## I Goaled Early, what gives?
+This should only be possible if your seed allows the use of `!collect`. `!collect` works by a player auto-checking locations in other games once they goal, to pre-collect their remaining items. Since all of AHT's goals are programmed to work based on completing AHT checks, a badly timed `!collect` can result in AHT registering goal(s) as "done" early. For example, if you had only 1 Firework left to flame for the "Fireworks" goal and someone in your multiworld uses `!collect` leading to one of their items being collected from your final Firework check, then your AHT client will register goal then.
 ## Are there item groups?
 Yes! Currently, the following item groups are available for use:
 - Elder Abilities (Double Jump, Pole Spin, Wing Shield, and Wall Kick)
