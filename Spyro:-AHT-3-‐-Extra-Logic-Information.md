@@ -27,8 +27,8 @@ This is a listing of all internal region names used in the randomizer. In most c
 A few things I decided on while doing the above region research were noteworthy enough that I left notes to mention them here:
 * Accessing the center area of Magma Falls Top (going from MFtEntry -> MFtCenter) requires charge to defeat the rock monster, even though you could in theory double jump around him if careful.
 * The upper courtyard area of Ice Citadel (going from ICCourtyardLower -> ICCourtyardUpper) requires double jump, even though it's possible to reach the upper area without it if you're careful about your jump aiming.
-* The cannon in Frostbite Village near Icy Camp does not require glide to get to, because you can double jump from next to the large cannonball. It's a bit tight, but doable enough IMO.
-- * On a related note, there are some situations where a jump is too far to make with double jump but no glide, but could be made if the player charges out of the double jump. These situations are **not** accounted for logically - it should always expect glide if in doubt.
+* The cannon in Frostbite Village near Icy Camp does not require glide to get to, because it is doable enough with just double jump IMO. Bit tight, but doable. Similarly for the cannon near Eskimole Village except that one's a bit easier to reach.
+- * On a related note, there are some situations where a jump is definitively too far to make with only double jump, but could be made if the player charges out of the double jump. These situations are **not** accounted for logically - it should always expect glide if in doubt.
 
 # Gem Logic Notes
 I made a number of assumptions while doing the gem logic research process, and also made some tradeoffs at points where I settled for one logical requirement when it might be tough for the average player or might be tighter than it needs to be, all in the name of simplifying the overall logic. I tried to be consistent but some edge cases simply justified being edge cases. Below is, in no particular order, various notes I left to myself to include on this wiki page that fit this category:
