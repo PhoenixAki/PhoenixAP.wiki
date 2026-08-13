@@ -48,12 +48,12 @@ The AHT client accomplishes this but also has a few additional features bundled 
 ## Universal Tracker Support
 [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases/latest) is a **very** popular tool that lets you see what locations/checks are "in logic" for your seed at all times. In other words, it tells you what things you can do with the current items you have. Many people prefer to play without trackers and to instead test their memory and game knowledge (I'm one of them) but trackers save a lot of time and can prevent you forgetting about something you could've done potentially days ago (we've all been there...)
 
-The AHT client integrates Universal Tracker directly into it, meaning you don't need to open up a second Archipelago window to see tracker information. It's all embedded directly into the AHT client window on the "tracker page". That said, there are some commands that Universal Tracker can do that do require it to be opened on its own, so be prepared for that if you want to use commands like `/explain` (this may change in the future).
-
-Although Universal Tracker is integrated into the AHT client, you do still need to have Universal Tracker installed for this to work (download it from the link above). If you do not have it installed, the AHT client will load without it; if you experience this to not be the case, please let me know ASAP and I can squash the bug :)
-## Map Icons
-The game mod will have map icons that are enabled via the pause menu. The map icons will get rendered on top of the map and visually represent what items are considered "in logic", not in logic, or already checked/done/collected. If you find any inaccuracies (the map icon not matching what Universal Tracker says) let me know.
-## Custom Commands
+The AHT client integrates Universal Tracker directly into it, meaning you don't need to open up a second Archipelago window to see tracker information. It's all embedded directly into the AHT client window on the "tracker page". Although Universal Tracker is integrated this way, you do still need to have Universal Tracker installed for this to work (download it from the link above). If you do not have it installed, the AHT client will load without it and you will miss out on the tracker page, as well as 2 other features (displaying map icons and displaying gem logic info on the pause screen).
+### Map Icons
+If Universal Tracker is installed, your game will have small square icons rendered on the mini maps which display whether a check is out of logic, in logic, or collected. If you find any inaccuracies (the map icon not matching what Universal Tracker says) let me know.
+### Pause Menu Gem Data
+If Universal Tracker is installed and you are playing a seed that uses shop randomization and gem logic, the pause menu will include an extra bit of text about how many gems are logically accessible to you right now, and how many you must collect to stay on "pace" with what you chose in your YAML.
+### Custom Client Commands
 ### /reset_client
 Forcibly reconnects the client.
 ### /add_item
