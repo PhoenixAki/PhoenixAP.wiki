@@ -34,7 +34,7 @@ Congratulations, and good luck & have fun playing!
 
 # Frequently Asked Questions (FAQ)
 ## My map icons are all red / my pause menu says I can collect 0 gems!
-This is almost certainly a sign that you do not have [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases/latest) installed. Look [above](https://github.com/FarisTheAncient/Archipelago/releases/latest) for information on what value Universal Tracker brings to AHT AP. If you still experience this issue after installing Universal Tracker (make sure you fully restart the AHT client), report it to me as a potential bug.
+This is almost certainly a sign that you do not have [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases/latest) installed. Look [above](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&-FAQ#required-software) for information on what value Universal Tracker brings to AHT AP. If you still experience this issue after installing Universal Tracker (make sure you fully restart the AHT client), report it to me as a potential bug.
 
 ## I goaled early, what gives?
 This should only be possible if your seed allows the use of `!collect`. `!collect` works by a player auto-checking locations in other games once they goal, to pre-collect their remaining items. Since all of AHT's goals are programmed to work based on completing AHT checks, a badly timed `!collect` can result in AHT registering goal(s) as "done" early. For example, if you had only 1 Firework left to flame for the "Fireworks" goal and someone in your multiworld uses `!collect` leading to one of their items being collected from your final Firework check, then your AHT client will register goal then.
