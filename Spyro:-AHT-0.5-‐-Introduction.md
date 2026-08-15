@@ -53,7 +53,9 @@ The AHT client integrates Universal Tracker directly into it, meaning you don't 
 If Universal Tracker is installed, your game will have small square icons rendered on the mini maps which display whether a check is out of logic, in logic, or collected. If you find any inaccuracies (the map icon not matching what Universal Tracker says) let me know.
 ### Pause Menu Gem Data
 If Universal Tracker is installed and you are playing a seed that uses shop randomization and gem logic, the pause menu will include an extra bit of text about how many gems are logically accessible to you right now, and how many you must collect to stay on "pace" with what you chose in your YAML.
-### Custom Client Commands
+## Custom Client Commands
+### /check_goal
+Can be used in 2 ways. `/check_goal overview` gives a general overview of goal requirements without going into too much detail. `/check_goal goal_name` gives a detailed list of every unchecked location required for that goal.
 ### /reset_client
 Forcibly reconnects the client.
 ### /add_item
