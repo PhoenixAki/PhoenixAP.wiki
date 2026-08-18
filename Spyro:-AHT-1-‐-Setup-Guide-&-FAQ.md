@@ -33,9 +33,6 @@ Setting up AHT AP is fairly straightforward, though there are a few extra notes 
 Congratulations, and good luck & have fun playing!
 
 # Frequently Asked Questions (FAQ)
-## My map icons are all red / my pause menu says I can collect 0 gems!
-This is almost certainly a sign that you do not have [Universal Tracker](https://github.com/FarisTheAncient/Archipelago/releases/latest) installed. Look [above](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&-FAQ#required-software) for information on what value Universal Tracker brings to AHT AP. If you still experience this issue after installing Universal Tracker (make sure you fully restart the AHT client), report it to me as a potential bug.
-
 ## I goaled early, what gives?
 This should only be possible if your seed allows the use of `!collect`. `!collect` works by a player auto-checking locations in other games once they goal, to pre-collect their remaining items. Since all of AHT's goals are programmed to work based on completing AHT checks, a badly timed `!collect` can result in AHT registering goal(s) as "done" early. For example, if you had only 1 Firework left to flame for the "Fireworks" goal and someone in your multiworld uses `!collect` leading to one of their items being collected from your final Firework check, then your AHT client will register goal then.
 
@@ -63,7 +60,7 @@ Also yes! Currently, the following location groups are available for use:
 As noted above, currently only the NTSC-U GameCube version (game ID G5SE7D) is supported for AHT AP currently. PlayStation 2 support was planned earlier in development, and may still happen at some point down the road, but it is unlikely to occur unless the original developer of AHT AP (XuaThaGrate) becomes active in development again. I am significantly less confident in programming clients specifically, and getting PS2 support would require a brand-new client for that, as well as a brand-new game mod developed for the PlayStation 2 version of the game.
 
 ## What other features are planned? Can I suggest things?
-See [the future of this project](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-4-%E2%80%90-The-Future-of-This-Project) for details! If you have suggestions for new features that aren't mentioned there, I'm always open to hearing them if you message me in the Discord thread for AHT AP in the Archipelago Discord server (I am `phoenixaki` there).
+See [the future of this project](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-4-%E2%80%90-The-Future-of-This-Project) for details! If you have suggestions for new features that aren't mentioned there, I'm always open to hearing them if you message me in the Discord thread for AHT AP in the Archipelago Discord server (I am `phoenixaki` there).
 
 ## I think the randomizer wants me to do something I can't do, help!
 If you suspect there is something programmed in logically incorrectly, let me know! For example, if the randomizer lists something in the tracker as being in-logic despite you not having the items required to do so. There's a chance the information is correct and there is some other way you're not realizing exists to do it, but I will never be annoyed with questions like this as long as you are respectful and humble about it :) There was a MASSIVE overhaul of the entire randomizer's logic in the 2.0 update, so there's a decent chance some things were done accidentally wrong, in the short-term after the 2.0 release.
