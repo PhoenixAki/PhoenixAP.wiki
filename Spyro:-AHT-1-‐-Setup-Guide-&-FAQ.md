@@ -41,22 +41,25 @@ This should only be possible if your seed allows the use of `!collect`. `!collec
 
 ## Are there item groups?
 Yes! Currently, the following item groups are available for use:
-- Elder Abilities (Double Jump, Pole Spin, Wing Shield, and Wall Kick)
-- Collectibles (Dark Gem, Light Gem)
-- Filler (Dragon Egg, Gem Pack, Fire/Electric/Water/Ice Bomb, and 14 generics)
-- Breaths (Fire, Electric, Water, and Ice)
-- Abilities (Swim, Glide, and Charge)
-- Shop Items (Lockpick, Health Unit+, Butterfly Jar, Double Gems, Shockwave)
-- Key Rings (the 14 key rings)
-- Access Cards (the Dragon Kingdom, Lost Cities, Icy Wilderness, Volcanic Isle)
-- Shop Unlocks (names vary depending on open world mode)
+- "Elder Abilities" (Double Jump, Pole Spin, Wing Shield, and Wall Kick)
+- "Collectibles" (Dark Gem, Light Gem)
+- "Filler" (Dragon Egg, Gem Pack, Fire/Electric/Water/Ice Bomb, and 14 generics)
+- "Breaths" (Fire, Electric, Water, and Ice)
+- "Abilities" (Swim, Glide, and Charge)
+- "Shop Items" (Lockpick, Health Unit+, Butterfly Jar, Double Gems, Shockwave)
+- "Key Rings" (the 14 key rings)
+- "Access Cards" (the Dragon Kingdom, Lost Cities, Icy Wilderness, Volcanic Isle)
+- "Shop Unlocks" (names vary depending on open world mode)
 
 ## How about location groups <*pleading emoji*>?
 Also yes! Currently, the following location groups are available for use:
-- 15 level-based groups (Magma Falls is split into Top and Bottom separately)
-- Shop Items (all 18 or 56 shop items, depending on YAML)
-- Each of the 4 minigame types (Sgt. Byrd, Blink, Sparx, and Turret)
-- Various collectibles (Dark Gems, Dragon Eggs, Light Gems)
+- 15 level-based groups (e.g. "Dragon Village", "Crocovile Swamp". Magma Falls is split into Top and Bottom separately)
+- "Shop Items" (if shop is randomized)
+- "All Minigames", as well per-minigame type (e.g. "Blink Minigames" and "Sparx Minigames")
+- Collectibles: "All Dark Gems", "All Dragon Eggs", "All Light Gems"
+- Other: "All Bosses", "All Locked Chests", "All Fireworks"
+
+Various collectibles (Dark Gems, Dragon Eggs, Light Gems)
 - Locked Chests
 - Fireworks (if enabled in YAML)
 
