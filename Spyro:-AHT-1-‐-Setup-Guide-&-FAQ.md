@@ -57,11 +57,7 @@ Also yes! Currently, the following location groups are available for use:
 - "Shop Items" (if shop is randomized)
 - "All Minigames", as well per-minigame type (e.g. "Blink Minigames" and "Sparx Minigames")
 - Collectibles: "All Dark Gems", "All Dragon Eggs", "All Light Gems"
-- Other: "All Bosses", "All Locked Chests", "All Fireworks"
-
-Various collectibles (Dark Gems, Dragon Eggs, Light Gems)
-- Locked Chests
-- Fireworks (if enabled in YAML)
+- Other: "All Bosses", "All Locked Chests", "All Fireworks" (if `firework_checks` is enabled)
 
 ## What versions of the game are supported?
 As noted above, currently only the NTSC-U GameCube version (game ID G5SE7D) is supported for AHT AP currently. PlayStation 2 support was planned earlier in development, and may still happen at some point down the road, but it is unlikely to occur unless the original developer of AHT AP (XuaThaGrate) becomes active in development again. I am significantly less confident in programming clients specifically, and getting PS2 support would require a brand-new client for that, as well as a brand-new game mod developed for the PlayStation 2 version of the game.
