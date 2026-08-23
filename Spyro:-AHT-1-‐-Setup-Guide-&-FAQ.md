@@ -69,5 +69,7 @@ If you suspect there is something programmed in logically incorrectly, let me kn
 AI is a hot topic in programming nowadays. The Archipelago Discord server staff encourage randomizer developers to disclose any AI usage (or lack thereof) in their projects for the sake of transparency. The following blurbs are from each of the 3 developers who have worked on AHT AP in some fashion, answering the question of whether AI is something they utilize:
 
 Ebbe (game mod): "While none of the mod's code was generated with AI, in some case where a problem really stumps me and Google results fails to help, I do consult ChatGPT. it's pretty rare though. again its' only if I need help in understanding a problem, not for just spitting out code that I then use. I don't like using code that I didn't write and don't 100% understand."
+
 XuaThaGrate (original logic and client programmer): "None of my code has ever or will ever use AI"
+
 PhoenixAki (hi that's me, current logic and client programmer): "Virtually none of my contributions utilize AI/LLMs. One very small exception is I briefly asked ChatGPT if it had any good ideas for the humorous generic filler item name ideas for inspiration. Most of them did not hit the mark, but one ("Anger Management for Red") was great, so I took it and then came up with all of the other filler names on my own using it as the base idea."
