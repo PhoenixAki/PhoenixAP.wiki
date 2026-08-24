@@ -4,7 +4,7 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 # To-Do List
 *This list is not exhaustive and may not contain some things I am considering doing. It may be outdated depending on how often I think about updating it. Any labels (such as if one thing is labelled as part of the 2.1 update) are not final and the contents of each update may change depending on other circumstances. This is purely a place for me to list all the ideas I feel are worth noting here, for my own organization purposes as well as for people to weigh in each idea. I am always open to new ideas being added here!*
 
-## 2.1 Update (most likely early September 2026)
+## 2.1 Update
 - `starting_realms` should allow for entering "Random" like goal so that random choice doesn't require auto_corrections to be set to 'fix'
 - Expand location groups to include per-level collections like "Dragon Village Dark Gems" and similar.
 - Add "automatic" setting to `boss_lair_forcing` which forces all goal bosses (if any are part of goal) to have collectively the highest cost(s).
