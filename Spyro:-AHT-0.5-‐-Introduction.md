@@ -7,11 +7,13 @@ AHT AP is a result of many contributions on the .apworld side and game modding s
 
 ## Wiki Table of Contents
 - Page 0.5: you're here!
-- Page 1: [Setup Guide & FAQ](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&-FAQ)
-- Page 2: [Features (Overview)](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-2-%E2%80%90-Features-(Overview))
-- Page 2.1: [Features (Shop Randomization)](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-2.1-%E2%80%90-Features-(Shop-Randomization))
-- Page 2.2: [Features (Open World Mode)](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-2.2-%E2%80%90-Features-(Open-World-Mode))
-- Page 3: [Extra Logic Information](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-3-%E2%80%90-Extra-Logic-Information)
+- Page 1: [Setup Guide & FAQ](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&-FAQ)
+- Page 1.1: [Reporting Bugs](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-1.1-%E2%80%90-Reporting-Bugs)
+- Page 2: [Features (Overview)](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-2-%E2%80%90-Features-(Overview))
+- Page 2.1: [Features (Shop Randomization)](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-2.1-%E2%80%90-Features-(Shop-Randomization))
+- Page 2.2: [Features (Open World Mode)](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-2.2-%E2%80%90-Features-(Open-World-Mode))
+- Page 3: [Extra Logic Information](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3-%E2%80%90-Extra-Logic-Information)
+- Page 3.1: [Extra Location Information](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3.1-%E2%80%90-Extra-Location-Info)
 - Page 4: [The Future of This Project](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-4-%E2%80%90-The-Future-of-This-Project)
 
 # Overview & Terminology 101
