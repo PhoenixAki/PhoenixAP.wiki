@@ -14,7 +14,7 @@ AHT AP is a result of many contributions on the .apworld side and game modding s
 - Page 2.2: [Features (Open World Mode)](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-2.2-%E2%80%90-Features-(Open-World-Mode))
 - Page 3: [Extra Logic Information](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3-%E2%80%90-Extra-Logic-Information)
 - Page 3.1: [Extra Location Information](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3.1-%E2%80%90-Extra-Location-Info)
-- Page 4: [The Future of This Project](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-4-%E2%80%90-The-Future-of-This-Project)
+- Page 4: [To-Do List](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-4-%E2%80%90-To%E2%80%90Do-List)
 
 # Overview & Terminology 101
 AHT AP supports only the NTSC-U **GameCube** version of AHT (specifically, game ID G5SE7D). In following the rules of the main Archipelago Discord server, you will only be able to receive support for AHT AP if you have a legally-obtained copy of the game that you have dumped for use in an emulator. Proof of this will not be demanded in most situations, but it is an important note to make as discussion of and advocacy of piracy is very strictly moderated in the Archipelago Discord server. Assuming this is the case, please refer to the [setup guide](https://github.com/seanstan95/PhoenixAP/wiki/Spyro:-AHT-1-%E2%80%90-Setup-Guide-&-FAQ) wiki page for further setup steps.
