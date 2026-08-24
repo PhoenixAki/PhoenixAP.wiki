@@ -62,8 +62,8 @@ As noted above, currently only the NTSC-U GameCube version (game ID G5SE7D) is s
 ## What other features are planned? Can I suggest things?
 See [the future of this project](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-4-%E2%80%90-The-Future-of-This-Project) for details! If you have suggestions for new features that aren't mentioned there, I'm always open to hearing them if you message me in the Discord thread for AHT AP in the Archipelago Discord server (I am `phoenixaki` there).
 
-## I think the randomizer wants me to do something I can't do, help!
-If you suspect there is something programmed in logically incorrectly, let me know! For example, if the randomizer lists something in the tracker as being in-logic despite you not having the items required to do so. There's a chance the information is correct and there is some other way you're not realizing exists to do it, but I will never be annoyed with questions like this as long as you are respectful and humble about it :) There was a MASSIVE overhaul of the entire randomizer's logic in the 2.0 update, so there's a decent chance some things were done accidentally wrong, in the short-term after the 2.0 release.
+## I think the randomizer wants me to do something I can't do (or I'm able to do something it thinks I can't do), help!
+If you suspect there is something programmed in logically incorrectly, or if you experience any sort of bug you want to report, please refer to [this page](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-1.1-%E2%80%90-Reporting-Bugs) which details the information that is most helpful to me for bug reports.
 
 ## Does This Project Use AI?
 AI is a hot topic in programming nowadays. The Archipelago Discord server staff encourage randomizer developers to disclose any AI usage (or lack thereof) in their projects for the sake of transparency. The following blurbs are from each of the 3 developers who have worked on AHT AP in some fashion, answering the question of whether AI is something they utilize:
@@ -72,4 +72,4 @@ Ebbe (game mod): "While none of the mod's code was generated with AI, in some ca
 
 XuaThaGrate (original logic and client programmer): "None of my code has ever or will ever use AI"
 
-PhoenixAki (hi that's me, current logic and client programmer): "Virtually none of my contributions utilize AI/LLMs. One very small exception is I briefly asked ChatGPT if it had any good ideas for the humorous generic filler item name ideas for inspiration. Most of them did not hit the mark, but one ("Anger Management for Red") was great, so I took it and then came up with all of the other filler names on my own using it as the base idea."
+PhoenixAki (hi that's me, current logic and client programmer): "Virtually none of my contributions utilize AI/LLMs. One very small exception is I briefly asked ChatGPT if it had any good ideas for the humorous generic filler item name ideas for inspiration. Most of them did not hit the mark, but one ("Anger Management Class for Red") was great, so I took it and then came up with all of the other filler names on my own using it as the base idea."
