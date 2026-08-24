@@ -1,4 +1,0 @@
-# Future Updates
-As of the time of typing this, the 2.0.0 update has been out for a few days after 6 weeks of work. I'm still quite addicted to thinking about and working on AHT AP but I do intend for updates to be slower from this point onwards now that the big update is out. That said, my to-do list is *far* from empty - I simply finished 2.0.0 where I did because it was getting to be overwhelmingly big of an update and it needs time to get feedback before I do more
-
-[This link](https://github.com/PhoenixAki/PhoenixAP/blob/AHTEdits/worlds/spyro_aht/TODO.txt) will always point to the current version of my `TODO.txt` file, containing my notes on potential future additions, tweaks, changes, etc. I welcome any and all feedback on the points included there, especially if you really want to see one of them done or have ideas that aren't on there yet!
