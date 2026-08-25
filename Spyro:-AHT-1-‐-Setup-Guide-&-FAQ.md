@@ -23,6 +23,7 @@ Setting up AHT AP is fairly straightforward, though there are a few extra notes 
 3) [OPTIONAL] Dolphin has some issues with rendering underwater graphics at times. You have 2 options for fixing this:
 - A) Go to `Options -> Graphics Settings -> Hacks` and disable both "Store EFB Copies to Texture Only" and "Defer EFB Copies to RAM". This can have a notable impact on performance, so your mileage may vary on if this works well enough for you. If not...
 - B) Alternatively, under `Options -> Graphics Settings -> Enhancements`, the issue can be dodged entirely if you check `Disable Fog`. This works well, but disables all fog, which may not be preferred for some people.
+4) [OPTIONAL] AHT has an infamous movement bug which frequently results in the player being spun around when they didn't want it to. If you want to fix this, set up a new AR code entry (refer to step 2 above) which has exactly 1 line in it: `04059940 60000000` and enable it afterwards.
 
 ## Connecting to Your Seed
 0) Complete all above steps to prepare Dolphin, generate a seed, and get your seed hosted either locally or on the Archipelago website.
@@ -33,6 +34,9 @@ Setting up AHT AP is fairly straightforward, though there are a few extra notes 
 Congratulations, and good luck & have fun playing!
 
 # Frequently Asked Questions (FAQ)
+## Why Do I Spin Randomly Sometimes?
+AHT has an infamous bug in the coding of movement that results in this. See the "Steps to Set Up Dolphin" section above for how to patch this.
+
 ## I goaled early, what gives?
 This should only be possible if your seed allows the use of `!collect`. `!collect` works by a player auto-checking locations in other games once they goal, to pre-collect their remaining items. Since all of AHT's goals are programmed to work based on completing AHT checks, a badly timed `!collect` can result in AHT registering goal(s) as "done" early. For example, if you had only 1 Firework left to flame for the "Fireworks" goal and someone in your multiworld uses `!collect` leading to one of their items being collected from your final Firework check, then your AHT client will register goal then.
 
