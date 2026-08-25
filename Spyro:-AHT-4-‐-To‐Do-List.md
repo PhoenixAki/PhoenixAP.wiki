@@ -31,3 +31,5 @@ To Be Done:
 - Investigate why the client prevents collectibles from being added if it'd put them over the game's vanilla maximum count. Not sure why it's in place and if it's needed.
 - Add a "sent <item> to <player>" notification to the client similar to the one for receiving items or hints.
 - Investigate if the mission menu text can be modified to reflect costs for Light Gem doors and other cost things.
+- Figure out how to properly exit out of the connection attempt if there's a game ID or game mod version issue.
+- Possibly refactor major chunks of the project, ranging from the item creation process to the whole client. Would go hand-in-hand with adding unit testing, likely.
