@@ -9,10 +9,10 @@ Implemented in Dev Branch:
 - Fixed DFCove -> DFSteepCanyon missing a Glide requirement.
 - Added "automatic" setting to `boss_lair_forcing` which forces all goal bosses (if any are part of goal) to have collectively the highest cost(s).
 - Expanded location groups to include per-level and per-realm groups for Dark Gems, Dragon Eggs, Light Gems, Fireworks, and Locked Chests. Some other misc. groups added as well (such a "Starter Checks").
+- Tweaked `movement_randomization` to allow for individual toggling of each instead of it being all or nothing.
 
 To Be Done:
 - `starting_realms` should allow for entering "Random" like goal so that random choice doesn't require auto_corrections to be set to 'fix'
-- Expand `movement_randomization` to allow for individual toggling of each instead of it being all or nothing.
 - Improve "Generics" filler selection process to pick one of each before duplicating. Would ensure more variety in the humorous names each seed.
 - Expand `starting_breath` to allow for starting with multiple breaths.
 
