@@ -7,11 +7,11 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 ## 2.1 Update
 Implemented in Dev Branch:
 - Fixed DFCove -> DFSteepCanyon missing a Glide requirement.
+- Added "automatic" setting to `boss_lair_forcing` which forces all goal bosses (if any are part of goal) to have collectively the highest cost(s).
 
 To Be Done:
 - `starting_realms` should allow for entering "Random" like goal so that random choice doesn't require auto_corrections to be set to 'fix'
 - Expand location groups to include per-level collections like "Dragon Village Dark Gems" and similar.
-- Add "automatic" setting to `boss_lair_forcing` which forces all goal bosses (if any are part of goal) to have collectively the highest cost(s).
 - Expand `movement_randomization` to allow for individual toggling of each instead of it being all or nothing.
 - Improve "Generics" filler selection process to pick one of each before duplicating. Would ensure more variety in the humorous names each seed.
 - Expand `starting_breath` to allow for starting with multiple breaths.
