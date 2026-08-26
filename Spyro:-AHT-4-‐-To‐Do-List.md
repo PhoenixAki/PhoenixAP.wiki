@@ -17,7 +17,6 @@ To Be Done:
 - Improve "Generics" filler selection process to pick one of each before duplicating. Would ensure more variety in the humorous names each seed.
 
 ## Whenever
-- `starting_realms` and `starting_breaths` should allow for entering "Random" like goal so that random choice doesn't require auto_corrections to be set to 'fix'.
 - Make updated logic spreadsheet or equivalent.
 - Add support for tricks. Would not include huge game-wide things like infinite jumps - would be limited to smaller things.
 - Investigate if caching logic rules is worth doing.
