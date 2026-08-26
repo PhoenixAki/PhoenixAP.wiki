@@ -12,9 +12,7 @@ Implemented in Dev Branch:
 - Tweaked `movement_randomization` to allow for individual toggling of each instead of it being all or nothing.
 - Renamed `starting_breath` -> `starting_breaths` and redesigned it to allow for starting with multiple breaths, none, or a random one if list is empty.
 - `starting_realms` was made to match the above behavior i.e. random starting breath if list is empty. Neither requires `auto_corrections` to be set to `fix`.
-
-To Be Done:
-- Improve "Generics" filler selection process to pick one of each before duplicating. Would ensure more variety in the humorous names each seed.
+- "Generics" filler item selection process improved to be more uniform. Each will be picked once each before doubling any up, and same for tripling, quadrupling, etc.
 
 ## Whenever
 - Make updated logic spreadsheet or equivalent.
