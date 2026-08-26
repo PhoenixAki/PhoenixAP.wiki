@@ -54,11 +54,14 @@ Yes! Currently, the following item groups are available for use:
 
 ## How about location groups <*pleading emoji*>?
 Also yes! Currently, the following location groups are available for use:
-- 15 level-based groups (e.g. "Dragon Village", "Crocovile Swamp". Magma Falls is split into Top and Bottom separately)
-- "Shop Items" (if shop is randomized)
-- "All Minigames", as well per-minigame type (e.g. "Blink Minigames" and "Sparx Minigames")
-- Collectibles: "All Dark Gems", "All Dragon Eggs", "All Light Gems"
-- Other: "All Bosses", "All Locked Chests", "All Fireworks" (if `firework_checks` is enabled)
+- 15 full-level groups (e.g. "Dragon Village", "Magma Falls Top")
+- "Starter Checks" & "Shop Items"
+- "All Bosses", "All Dark Gems", "All Dragon Eggs", "All Light Gems", "All Locked Chests", "All Fireworks", "All Minigames"
+- Level-based and realm-based groups for Dark Gems, Dragon Eggs, Light Gems, Locked Chests, and Fireworks (e.g. "Crocovile Swamp Dark Gems", "Lost Cities Light Gems", "Icy Wilderness Fireworks", "Dark Mine Locked Chests", etc.).
+  - Number of level-based groups varies per type as not all levels have, for example, fireworks.
+- NPC-based and realm-based minigame groups (e.g. Sgt. Byrd Minigames and "Dragon Kingdom Minigames")
+
+Note that 7 location groups only have 1 location in them, as a result of the way the groups are generated. It was not worth carving out special cases to remove them despite being functionally useless, so they were left in as a convenience from having to type the full location name.
 
 ## What versions of the game are supported?
 As noted above, currently only the NTSC-U GameCube version (game ID G5SE7D) is supported for AHT AP currently. PlayStation 2 support was planned earlier in development, and may still happen at some point down the road, but it is unlikely to occur unless the original developer of AHT AP (XuaThaGrate) becomes active in development again. I am significantly less confident in programming clients specifically, and getting PS2 support would require a brand-new client for that, as well as a brand-new game mod developed for the PlayStation 2 version of the game.
