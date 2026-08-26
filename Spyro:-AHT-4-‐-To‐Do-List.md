@@ -13,10 +13,10 @@ Implemented in Dev Branch:
 - Renamed `starting_breath` -> `starting_breaths` and redesigned it to allow for starting with multiple breaths (or none).
 
 To Be Done:
-- `starting_realms` should allow for entering "Random" like goal so that random choice doesn't require auto_corrections to be set to 'fix'
 - Improve "Generics" filler selection process to pick one of each before duplicating. Would ensure more variety in the humorous names each seed.
 
 ## Whenever
+- `starting_realms` should allow for entering "Random" like goal so that random choice doesn't require auto_corrections to be set to 'fix'
 - Make updated logic spreadsheet or equivalent.
 - Add support for tricks. Would not include huge game-wide things like infinite jumps - would be limited to smaller things.
 - Investigate if caching logic rules is worth doing.
