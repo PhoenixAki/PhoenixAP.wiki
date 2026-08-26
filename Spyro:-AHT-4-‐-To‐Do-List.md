@@ -10,11 +10,11 @@ Implemented in Dev Branch:
 - Added "automatic" setting to `boss_lair_forcing` which forces all goal bosses (if any are part of goal) to have collectively the highest cost(s).
 - Expanded location groups to include per-level and per-realm groups for Dark Gems, Dragon Eggs, Light Gems, Fireworks, and Locked Chests. Some other misc. groups added as well (such a "Starter Checks").
 - Tweaked `movement_randomization` to allow for individual toggling of each instead of it being all or nothing.
+- Renamed `starting_breath` -> `starting_breaths` and redesigned it to allow for starting with multiple breaths (or none).
 
 To Be Done:
 - `starting_realms` should allow for entering "Random" like goal so that random choice doesn't require auto_corrections to be set to 'fix'
 - Improve "Generics" filler selection process to pick one of each before duplicating. Would ensure more variety in the humorous names each seed.
-- Expand `starting_breath` to allow for starting with multiple breaths.
 
 ## Whenever
 - Make updated logic spreadsheet or equivalent.
@@ -33,3 +33,5 @@ To Be Done:
 - Investigate if the mission menu text can be modified to reflect costs for Light Gem doors and other cost things.
 - Figure out how to properly exit out of the connection attempt if there's a game ID or game mod version issue.
 - Possibly refactor major chunks of the project, ranging from the item creation process to the whole client. Would go hand-in-hand with adding unit testing, likely.
+- Investigate options creator. Does it work for AHT?
+- Figure out how to get Git automatic testing to succeed (probably requires webhost and doc stuff being tweaked?)
