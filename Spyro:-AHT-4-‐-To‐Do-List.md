@@ -5,6 +5,8 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 *This list is not exhaustive and may not contain some things I am considering doing. It may be outdated depending on how often I think about updating it. Any labels (such as if one thing is labelled as part of a specific upcoming update) are not final and the contents of each update may change depending on other circumstances. This is purely a place for me to list all the ideas I feel are worth noting here, for my own organization purposes as well as for people to weigh in each idea. I am always open to new ideas being added here!*
 
 ## Whenever
+- Get `/check_goal` to not error if no argument is given. Try putting default argument value into definition?
+- Loosen requirement on locked chest + crocovile in DFEntry. Can get there with just DJ.
 - Consider flipping `starting_breaths` so that you enter "Random" to get a random breath and leave list empty for none. Currently it's backwards (enter "None" to get none, leave empty to get random).
 - Make updated logic spreadsheet or equivalent.
 - Add support for tricks. Would not include huge game-wide things like infinite jumps - would be limited to smaller things.
