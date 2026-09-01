@@ -6,12 +6,12 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 
 ## 2.1.0 (full)
 - Improved error handling in `/check_goal` to handle situations where it's ran with no arguments or ran before the goal list is populated.
+- Loosened requirement on locked chest + crocovile in DFEntry. Can get there with just DJ, glide isn't needed.
 
 ## Whenever
 - Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
 - Re-do logging messages, pretty sure I've missed a few spots and/or haven't been the most consistent in how they are categorized.
 - See if it's possible to sort locations on filler vs. not before anything else. Custom sorting removes the pushing filler to bottom.
-- Loosen requirement on locked chest + crocovile in DFEntry. Can get there with just DJ.
 - Consider flipping `starting_breaths` so that you enter "Random" to get a random breath and leave list empty for none. Currently it's backwards (enter "None" to get none, leave empty to get random).
 - Make updated logic spreadsheet or equivalent.
 - Add support for tricks. Would not include huge game-wide things like infinite jumps - would be limited to smaller things.
