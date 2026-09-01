@@ -5,6 +5,7 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 *This list is not exhaustive and may not contain some things I am considering doing. It may be outdated depending on how often I think about updating it. Any labels (such as if one thing is labelled as part of a specific upcoming update) are not final and the contents of each update may change depending on other circumstances. This is purely a place for me to list all the ideas I feel are worth noting here, for my own organization purposes as well as for people to weigh in each idea. I am always open to new ideas being added here!*
 
 ## Whenever
+- Re-do logging messages, pretty sure I've missed a few spots and/or haven't been the most consistent in how they are categorized.
 - See if it's possible to sort locations on filler vs. not before anything else. Custom sorting removes the pushing filler to bottom.
 - Get `/check_goal` to not error if no argument is given. Try putting default argument value into definition?
 - Loosen requirement on locked chest + crocovile in DFEntry. Can get there with just DJ.
