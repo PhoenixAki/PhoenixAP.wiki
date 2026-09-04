@@ -46,7 +46,9 @@ Each location is grouped below per-level and per-region. Regions are what random
 **CSFredneck**: "CS: Dragon Egg from Fredneck", "CS: Light Gem from Fredneck", "CS: Light Gem next to Fredneck lilypads"
 
 ## Dragonfly Falls
-**DFSteepCanyon**: "DF: Light Gem in entry area in Locked Chest", "DF: Dark Gem in entry area behind chargeable wall", "DF: Dragon Egg in entry area behind chargeable wall", "DF: Light Gem by canyon behind cannon door", "DF: Dark Gem by canyon vultures"
+**DFEntry**: "DF: Light Gem in entry area in Locked Chest"
+
+**DFSteepCanyon**: "DF: Dark Gem in entry area behind chargeable wall", "DF: Dragon Egg in entry area behind chargeable wall", "DF: Light Gem by canyon behind cannon door", "DF: Dark Gem by canyon vultures"
 
 **DFAfterVultures**: "DF: Dragon Egg after canyon vultures in nest"
 
