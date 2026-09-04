@@ -1,16 +1,21 @@
 # Future Updates
-As of the writing of this paragraph, the 2.0.0 update has been out for a few days after 6 weeks of work. I'm still quite addicted to thinking about and working on AHT AP, but I do intend for updates to be slower from this point onwards now that the big update is out. That said, my to-do list is *far* from empty - I simply finished 2.0.0 where I did because it was getting to be overwhelmingly big of an update and it needs time to get feedback before I do more
+As of the writing of this paragraph, the 2.0.0 update has been out for a few days after 6 weeks of work. I'm still quite addicted to thinking about and working on AHT AP, but I do intend for updates to be slower from this point onwards now that the big update is out. That said, my to-do list is *far* from empty - I simply finished 2.0.0 where I did because it was getting to be overwhelmingly big of an update and it needs time to get feedback before I do more.
 
 # To-Do List
 *This list is not exhaustive and may not contain some things I am considering doing. It may be outdated depending on how often I think about updating it. Any labels (such as if one thing is labelled as part of a specific upcoming update) are not final and the contents of each update may change depending on other circumstances. This is purely a place for me to list all the ideas I feel are worth noting here, for my own organization purposes as well as for people to weigh in each idea. I am always open to new ideas being added here!*
 
-## Whenever
+## 2.2 Update
 - Add location groups for gadget things and light gem doors (e.g. "Coastal Remains Light Gem Door", "Magma Falls Ball Gadget" etc.)
 - Some barrels in Stormy Beach are horn diveable??? News to me but a friend pointed it out to me recently and I missed them in gem logic lol.
-- When shop randomization is on but gem logic is disabled, impossible seeds are very possible due to shop items all being in sphere 1. Existing gem rules can be used to place them all into logic at the end of the seed instead - do that (or offer an option to do that)!
-- Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
+- When shop randomization is on but gem logic is disabled, impossible seeds are very possible due to shop items all being in sphere 1. It didn't occur to me until now that the existing gem rules can be used to put those shop items all into logic at the end of the run instead of at the start, to prevent this situation from occurring, with some downsides to the logic capabilities of the shop.
 - Re-do logging messages, pretty sure I've missed a few spots and/or haven't been the most consistent in how they are categorized.
-- See if it's possible to sort locations on filler vs. not before anything else. Custom sorting removes the pushing filler to bottom.
+- Consider re-doing the location sorting system to just focus on vanilla level order and that's it, as this would allow for majorly simplifying the names of locations.
+- Add ability to exclude a full level from gem logic if that level's location group is in exclude_locations.
+- Add support for a few traps (spam call, gem tax, reverse controls, maybe damaging Sparx?)
+- Investigate options creator. Does it work for AHT?
+
+## Whenever
+- Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
 - Consider flipping `starting_breaths` so that you enter "Random" to get a random breath and leave list empty for none. Currently it's backwards (enter "None" to get none, leave empty to get random).
 - Make updated logic spreadsheet or equivalent.
 - Add support for tricks. Would not include huge game-wide things like infinite jumps - would be limited to smaller things.
@@ -20,12 +25,9 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Research what things in the game require only glide as opposed to DJ + glide to possibly loosen requirements in those spots. 
 - Consider redoing location IDs to reflect the new region design and goals (such as numbering Dark Gems together).
 - Consider allowing direct control over how many randomized shop items there are, separate to key_rings.
-- Add ability to exclude a full level from gem logic if that level's location group is in exclude_locations.
-- Research ideas for traps and whether they're doable and worth the effort. Humorous examples include a "capitalism trap" which forces open the shop dialog when received. Could also repurpose "Spam Call from Moneybags" to be a trap which plays Moneybags audio.
 - Investigate why the client prevents collectibles from being added if it'd put them over the game's vanilla maximum count. Not sure why it's in place and if it's needed.
 - Add a "sent <item> to <player>" notification to the client similar to the one for receiving items or hints.
 - Investigate if the mission menu text can be modified to reflect costs for Light Gem doors and other cost things.
 - Figure out how to properly exit out of the connection attempt if there's a game ID or game mod version issue.
 - Possibly refactor major chunks of the project, ranging from the item creation process to the whole client. Would go hand-in-hand with adding unit testing, likely.
-- Investigate options creator. Does it work for AHT?
 - Figure out how to get Git automatic testing to succeed (probably requires webhost and doc stuff being tweaked?)
