@@ -5,7 +5,11 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 *This list is not exhaustive and may not contain some things I am considering doing. It may be outdated depending on how often I think about updating it. Any labels (such as if one thing is labelled as part of a specific upcoming update) are not final and the contents of each update may change depending on other circumstances. This is purely a place for me to list all the ideas I feel are worth noting here, for my own organization purposes as well as for people to weigh in each idea. I am always open to new ideas being added here!*
 
 ## 2.2 Update
-- Add `/costs` command to client which lists just boss lair, light gem door, and gadget costs. That info is obtainable in `/list_options` now but gets buried in the middle of it, while a `/costs` is more streamlined.
+### Done in AHTDev Branch
+- Added `/costs` command which lists just boss lair, light gem door, and gadget costs as a companion to `/list_options` which also has the info inside it.
+- Added some extra error checking to client commands to ensure they don't try to access slot info if the client is not connected to a slot.
+
+### To Be Done
 - Add location groups for gadget things and light gem doors (e.g. "Coastal Remains Light Gem Door", "Magma Falls Ball Gadget" etc.)
 - Some barrels in Stormy Beach are horn diveable??? News to me but a friend pointed it out to me recently and I missed them in gem logic lol.
 - When shop randomization is on but gem logic is disabled, impossible seeds are very possible due to shop items all being in sphere 1. It didn't occur to me until now that the existing gem rules can be used to put those shop items all into logic at the end of the run instead of at the start, to prevent this situation from occurring, with some downsides to the logic capabilities of the shop.
