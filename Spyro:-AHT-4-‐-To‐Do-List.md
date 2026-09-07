@@ -12,6 +12,7 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Redesigned and overhauled logging system, which now lets people choose one level of detail for the log.
 
 ### To Be Done
+- Decide on how to adjust goaling system, if at all (see message in thread asking for player feedback).
 - Investigate whether boss lair hinting includes both the "Defeat" hint as well as breath rewards. Ideally it should hint both.
 - Add location groups for gadget things and light gem doors (e.g. "Coastal Remains Light Gem Door", "Magma Falls Ball Gadget" etc.)
   - While there, clean up location group generation code, it's pretty ugly and repetitive currently.
