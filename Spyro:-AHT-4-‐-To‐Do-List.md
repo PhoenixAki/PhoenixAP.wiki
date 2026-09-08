@@ -11,10 +11,10 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Added 270 gems to gem logic which were missed in my research (9 horn diveable barrels & crates in Stormy Beach).
 - Redesigned and overhauled logging system, which now lets people choose one level of detail for the log.
 - Slight wording adjustment to `auto_corrections` to make explaining error situations a bit more cleanly.
+- `hint_boss_rewards` now hints both the "Defeat" boss checks as well as breath reward checks.
 
 ### To Be Done
 - Decide on how to adjust goaling system, if at all (see message in thread asking for player feedback).
-- Investigate whether boss lair hinting includes both the "Defeat" hint as well as breath rewards. Ideally it should hint both.
 - Add location groups for gadget things and light gem doors (e.g. "Coastal Remains Light Gem Door", "Magma Falls Ball Gadget" etc.)
   - While there, clean up location group generation code, it's pretty ugly and repetitive currently.
 - When shop randomization is on but gem logic is disabled, impossible seeds are very possible due to shop items all being in sphere 1. It didn't occur to me until now that the existing gem rules can be used to put those shop items all into logic at the end of the run instead of at the start, to prevent this situation from occurring, with some downsides to the logic capabilities of the shop.
