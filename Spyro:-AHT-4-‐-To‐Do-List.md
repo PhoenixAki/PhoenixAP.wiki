@@ -10,6 +10,7 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Added some extra error checking to client commands to ensure they don't try to access slot info if the client is not connected to a slot.
 - Added 270 gems to gem logic which were missed in my research (9 horn diveable barrels & crates in Stormy Beach).
 - Redesigned and overhauled logging system, which now lets people choose one level of detail for the log.
+- Slight wording adjustment to `auto_corrections` to make explaining error situations a bit more cleanly.
 
 ### To Be Done
 - Decide on how to adjust goaling system, if at all (see message in thread asking for player feedback).
