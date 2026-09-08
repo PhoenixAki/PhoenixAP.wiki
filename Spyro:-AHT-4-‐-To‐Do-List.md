@@ -12,13 +12,13 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Redesigned and overhauled logging system, which now lets people choose one level of detail for the log.
 - Slight wording adjustment to `auto_corrections` to make explaining error situations a bit more cleanly.
 - `hint_boss_rewards` now hints both the "Defeat" boss checks as well as breath reward checks.
+- Almost all locations have been renamed to be shorter and less verbose. They became that way in v2.0.0 because of adding a custom sorting method for locations in UT, which I've now partially rolled back so that the names don't need to be formatted that way anymore.
 
 ### To Be Done
 - Decide on how to adjust goaling system, if at all (see message in thread asking for player feedback).
 - Add location groups for gadget things and light gem doors (e.g. "Coastal Remains Light Gem Door", "Magma Falls Ball Gadget" etc.)
   - While there, clean up location group generation code, it's pretty ugly and repetitive currently.
 - When shop randomization is on but gem logic is disabled, impossible seeds are very possible due to shop items all being in sphere 1. It didn't occur to me until now that the existing gem rules can be used to put those shop items all into logic at the end of the run instead of at the start, to prevent this situation from occurring, with some downsides to the logic capabilities of the shop.
-- Consider re-doing the location sorting system to just focus on vanilla level order and that's it, as this would allow for majorly simplifying the names of locations.
 - Add ability to exclude a full level from gem logic if that level's location group is in exclude_locations.
 - Add support for a few traps (spam call, gem tax, reverse controls, maybe damaging Sparx?)
 - Investigate options creator. Does it work for AHT?
