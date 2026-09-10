@@ -17,6 +17,7 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 
 ### To Be Done
 - Decide on how to adjust goaling system, if at all (see message in thread asking for player feedback).
+- Allow for toggling deathlink mid-run.
 - When shop randomization is on but gem logic is disabled, impossible seeds are very possible due to shop items all being in sphere 1. It didn't occur to me until now that the existing gem rules can be used to put those shop items all into logic at the end of the run instead of at the start, to prevent this situation from occurring, with some downsides to the logic capabilities of the shop.
 - Add ability to exclude a full level from gem logic if that level's location group is in exclude_locations.
 - Add support for a few traps (spam call, gem tax, reverse controls, maybe damaging Sparx?)
