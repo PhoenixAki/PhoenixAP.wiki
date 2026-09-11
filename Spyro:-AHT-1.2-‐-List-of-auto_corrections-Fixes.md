@@ -14,6 +14,12 @@ This page is linked to within the YAML, so hello if you are coming from there! T
   - `major`: Mecha-Red will be added to `boss_goals` and become your only goal. This saves the seed from failure because there has to be *some* goal.
 ### If you enter all 4 bosses as well as "Random"
   - `minor`: "Random" will be removed from the list, as all 4 bosses are chosen already.
+## `light_gems_goal`
+### If `light_gems_goal` > 85 and `exclude_chest_items` has light gems excluded
+  - `minor`: `light_gems_goal` will be lowered by 15 to represent the 15 light gems checks that are now excluded.
+## `dragon_eggs_goal`
+### If `dragon_eggs_goal` > 64 and `exclude_chest_items` has dragon eggs excluded
+  - `minor`: `dragon_eggs_goal` will be lowered by 16 to represent the 16 dragon egg checks that are now excluded.
 ## `fireworks_goal`
 ### If you enable `fireworks_goal` but have `firework_checks` disabled:
   - `minor`: `firework_checks` will be enabled.
