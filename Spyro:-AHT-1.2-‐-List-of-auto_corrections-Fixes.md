@@ -26,7 +26,7 @@ This page is linked to within the YAML, so hello if you are coming from there! T
   - `minor`: `Generics` will be added to the filler list as your only filler item.
 ## `starting_breaths`
 ### If the list contains both "None" and at least one breath:
-  - `major`: The "None" will be discarded.
+  - `minor`: The "None" will be discarded.
 ## `starting_realms`
 ### If you start with only Icy Wilderness access and have `shop_randomization` disabled and no movement abilities randomized:
   - `major`: Your starting realm will be changed to Dragon Kingdom. This saves the seed from high likelihood of failure due to restrictive starts with these settings.
