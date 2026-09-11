@@ -12,6 +12,8 @@ This page is linked to within the YAML, so hello if you are coming from there! T
 ## `boss_goals`
 ### If none of your goal options are enabled:
   - `major`: Mecha-Red will be added to `boss_goals` and become your only goal. This saves the seed from failure because there has to be *some* goal.
+### If you enter all 4 bosses as well as "Random"
+  - `minor`: "Random" will be removed from the list, as all 4 bosses are chosen already.
 ## `fireworks_goal`
 ### If you enable `fireworks_goal` but have `firework_checks` disabled:
   - `minor`: `firework_checks` will be enabled.
