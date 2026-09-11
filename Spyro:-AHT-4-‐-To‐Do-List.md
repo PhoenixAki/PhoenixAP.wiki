@@ -14,17 +14,17 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - `hint_boss_rewards` now hints both the "Defeat" boss checks as well as breath reward checks.
 - Almost all locations have been renamed to be shorter and less verbose. They became that way in v2.0.0 because of adding a custom sorting method for locations in UT, which I've now partially rolled back so that the names don't need to be formatted that way anymore.
 - Added location groups for Light Gem doors (each one individually + "Light Gem Doors") and gadgets (each one individually + "All Gadgets")
+- The randomized shop system has been moderately redesigned to more fully integrate the gem logic system. The shop now uses gem logic either way to space out shop item purchases logically, meaning no more risk of difficult/impossible seeds due to them all being in sphere 1 on some seeds. To go with this, `gem_logic` is now called `shop_logic`.
+  - Secondarily, the number of shop items is now decoupled from `key_rings` and moved into its own option `shop_item_count`. Same maximum of 56, and with that, it is not possible to have too many items compared to locations, so there is no risk.
+- All locations have had their IDs remapped to better fit the above changes and the goal system redesign.
 
 ### To Be Done
 - Decide on how to adjust goaling system, if at all (see message in thread asking for player feedback).
-- Allow for toggling deathlink mid-run.
-- When shop randomization is on but gem logic is disabled, impossible seeds are very possible due to shop items all being in sphere 1. It didn't occur to me until now that the existing gem rules can be used to put those shop items all into logic at the end of the run instead of at the start, to prevent this situation from occurring, with some downsides to the logic capabilities of the shop.
+- Allow for toggling deathlink mid-run?
 - Add ability to exclude a full level from gem logic if that level's location group is in exclude_locations.
 - Add support for a few traps (spam call, gem tax, reverse controls, maybe damaging Sparx?)
-- Redo location IDs to reflect the new region design and goals (such as numbering Dark Gems together).
 - Add a "sent <item> to <player>" notification to the client similar to the one for receiving items or hints.
 - Redesign the item creation process. Far easier to maintain going forward if things are made manually instead of in the big loop.
-- Consider allowing direct control over how many randomized shop items there are, separate to key_rings.
 
 ## Whenever
 - Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
