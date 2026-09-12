@@ -9,38 +9,38 @@ These options work in a hierarchy. In other words, if you have `fix_minor` selec
 This page is linked to within the YAML, so hello if you are coming from there! The remainder of this page is dedicated to listing all of the known issues that can arise from YAML options in AHT AP, and how the `auto_corrections` feature reacts to them. It is all listed here because to list it in the YAML directly takes up a lot of space and distracts from the features themselves, when most of the time, players will not run into the YAML issues that necessitate this information, so it is best off going here instead.
 
 # Fixes Per-Option
-## `boss_goals`
+## boss_goals
 ### If none of your goal options are enabled:
   - `major`: Mecha-Red will be added to `boss_goals` and become your only goal. This saves the seed from failure because there has to be *some* goal.
 ### If you enter all 4 bosses as well as "Random"
   - `minor`: "Random" will be removed from the list, as all 4 bosses are chosen already.
-## `light_gems_goal`
+## light_gems_goal
 ### If `light_gems_goal` > 85 and `exclude_chest_items` has light gems excluded
   - `minor`: `light_gems_goal` will be lowered by 15 to represent the 15 light gems checks that are now excluded.
-## `dragon_eggs_goal`
+## dragon_eggs_goal
 ### If `dragon_eggs_goal` > 64 and `exclude_chest_items` has dragon eggs excluded
   - `minor`: `dragon_eggs_goal` will be lowered by 16 to represent the 16 dragon egg checks that are now excluded.
-## `fireworks_goal`
+## fireworks_goal
 ### If you enable `fireworks_goal` but have `firework_checks` disabled:
   - `minor`: `firework_checks` will be enabled.
-## `shop_items_goal`
+## shop_items_goal
 ### If `shop_items_goal > shop_item_count`:
   - `minor`: `shop_items_goal` will be lowered to match `shop_item_count`.
 ### If `shop_items_goal > 0` but `shop_randomization` is disabled:
   - `minor`: `shop_items_goal` will be disabled, to minimize impact on the seed.
-  - `major` `shop_randomization` will be enabled, having a large impact on the seed because this results in all other `shop_randomization`-related options becoming active as well
-## `filler_items`
+  - `major` `shop_randomization` will be enabled, having a large impact on the seed because this results in all other `shop_randomization`-related options becoming active as well.
+## filler_items
 ### If you leave the list empty:
   - `minor`: `Generics` will be added to the filler list as your only filler item.
-## `starting_breaths`
+## starting_breaths
 ### If the list contains both "None" and at least one breath:
   - `minor`: The "None" will be discarded.
-## `starting_realms`
+## starting_realms
 ### If you start with only Icy Wilderness access and have `shop_randomization` disabled and no movement abilities randomized:
   - `major`: Your starting realm will be changed to Dragon Kingdom. This saves the seed from high likelihood of failure due to restrictive starts with these settings.
-## `boss_lair_door_cost_min`, `boss_lair_door_cost_max`, `light_gem_door_cost_min`, `light_gem_door_cost_max`, `gadget_cost_min`, `gadget_cost_max`
+## boss_lair_door_cost_min, boss_lair_door_cost_max, light_gem_door_cost_min, light_gem_door_cost_max, gadget_cost_min, and gadget_cost_max
 ### If the value of each pair's `min` is > than the `max`:
   - `minor`: The `min` and `max` values will be swapped.
-## `teleport_across_realms`
+## teleport_across_realms
 ### If left disabled while using any form of `open_world_mode`:
   - `minor`: `teleport_across_realms` will be enabled as a preventative measure for potential softlocks from using open world mode without guaranteeing the ability to teleport to shops unlocked in other realms directly.
