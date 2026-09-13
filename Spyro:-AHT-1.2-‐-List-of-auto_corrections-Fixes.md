@@ -29,6 +29,9 @@ This page is linked to within the YAML, so hello if you are coming from there! T
 ### If `shop_items_goal > 0` but `shop_randomization` is disabled:
   - `minor`: `shop_items_goal` will be disabled, to minimize impact on the seed.
   - `major` `shop_randomization` will be enabled, having a large impact on the seed because this results in all other `shop_randomization`-related options becoming active as well.
+## elders_goal
+### If you enter all 4 elder NPCs as well as "Random"
+  - `minor`: "Random" will be removed from the list, as all 4 elders are chosen already.
 ## minigames_goal
 ### If you enter all 4 minigame NPCs as well as "Random"
   - `minor`: "Random" will be removed from the list, as all 4 minigames are chosen already.
