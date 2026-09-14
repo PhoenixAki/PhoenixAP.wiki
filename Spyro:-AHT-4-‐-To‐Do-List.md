@@ -10,21 +10,20 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Added some extra error checking to client commands to ensure they don't try to access slot info if the client is not connected to a slot.
 - Added 270 gems to gem logic which were missed in my research (9 horn diveable barrels & crates in Stormy Beach).
 - Redesigned and overhauled logging system, which now lets people choose one level of detail for the log.
-- Slight wording adjustment to `auto_corrections` to make explaining error situations a bit more cleanly.
 - `hint_boss_rewards` now hints both the "Defeat" boss checks as well as breath reward checks.
 - Almost all locations have been renamed to be shorter and less verbose. They became that way in v2.0.0 because of adding a custom sorting method for locations in UT, which I've now partially rolled back so that the names don't need to be formatted that way anymore.
 - Added location groups for Light Gem doors (each one individually + "Light Gem Doors") and gadgets (each one individually + "All Gadgets")
 - The randomized shop system has been moderately redesigned to more fully integrate the gem logic system. The shop now uses gem logic either way to space out shop item purchases logically, meaning no more risk of difficult/impossible seeds due to them all being in sphere 1 on some seeds. To go with this, `gem_logic` is now called `shop_logic`.
   - Secondarily, the number of shop items is now decoupled from `key_rings` and moved into its own option `shop_item_count`. Same maximum of 56, and with that, it is not possible to have too many items compared to locations, so there is no risk.
 - All locations have had their IDs remapped to better fit the above changes and the goal system redesign.
+- Goal system redesigned. Way too much changed front-end and back-end to be worth listing here, will figure out a way to summarize it for actual release notes.
+- Expanded `auto_corrections` to `fix_minor` and `fix_major`.
 
 ### To Be Done
-- Decide on how to adjust goaling system, if at all (see message in thread asking for player feedback).
-- Allow for toggling deathlink mid-run?
 - Add ability to exclude a full level from gem logic if that level's location group is in exclude_locations.
 - Add support for a few traps (spam call, gem tax, reverse controls, maybe damaging Sparx?)
 - Add a "sent <item> to <player>" notification to the client similar to the one for receiving items or hints.
-- Redesign the item creation process. Far easier to maintain going forward if things are made manually instead of in the big loop.
+- Refactor create_regions and create_items.
 
 ## Whenever
 - Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
