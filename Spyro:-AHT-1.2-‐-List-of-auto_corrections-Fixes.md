@@ -36,8 +36,11 @@ This page is linked to within the YAML, so hello if you are coming from there! T
 ### If you enter all 4 minigame NPCs as well as "Random"
   - `minor`: "Random" will be removed from the list, as all 4 minigames are chosen already.
 ## filler_items
-### If you leave the list empty:
-  - `minor`: `Generics` will be added to the filler list as your only filler item.
+### If `trap_percentage` is < 100 but `filler_items` is empty:
+  - `minor`: `Shinies` will be added to the filler list as your only filler item.
+## trap_items
+### If `trap_percentage` is > 0 but `trap_items` is empty:
+  - `minor`: `Spam Call` will be added to the trap list as your only trap item.
 ## starting_breaths
 ### If the list contains both "None" and at least one breath:
   - `minor`: The "None" will be discarded.
