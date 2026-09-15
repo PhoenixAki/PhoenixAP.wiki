@@ -18,10 +18,10 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - All locations have had their IDs remapped to better fit the above changes and the goal system redesign.
 - Goal system redesigned. Way too much changed front-end and back-end to be worth listing here, will figure out a way to summarize it for actual release notes.
 - Expanded `auto_corrections` to `fix_minor` and `fix_major`.
+- Trap support! Spam Call, Gem Tax, Reverse Controls, and Damage Sparx.
 
 ### To Be Done
 - Add ability to exclude a full level from gem logic if that level's location group is in exclude_locations.
-- Add support for a few traps (spam call, gem tax, reverse controls, maybe damaging Sparx?)
 - Add a "sent <item> to <player>" notification to the client similar to the one for receiving items or hints.
 - Refactor create_regions and create_items.
 
