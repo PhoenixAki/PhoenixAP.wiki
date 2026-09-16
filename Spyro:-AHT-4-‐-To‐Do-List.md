@@ -22,7 +22,6 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Refactored major chunks of the world class. The biggest part being create_items, but tons of other stuff too.
 
 ### To Be Done
-- Add ability to exclude a full level from gem logic if that level's location group is in exclude_locations.
 - Add a "sent <item> to <player>" notification to the client similar to the one for receiving items or hints.
 
 - Consider flipping `starting_breaths` so that you enter "Random" to get a random breath and leave list empty for none. Currently it's backwards (enter "None" to get none, leave empty to get random).
