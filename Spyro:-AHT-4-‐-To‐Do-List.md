@@ -31,9 +31,9 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 
 ## Whenever
 - Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
+- Lock cannon access?
+- Trick support. Would not include huge game-wide things like infinite jumps - would be limited to smaller things.
 - Figure out how to properly exit out of the connection attempt if there's a game ID or game mod version issue.
 - Explore ways to communicate world logic better. For example, custom rule explanations and a command to do so, and/or a command that details what regions are accessible.
-- Research what things in the game require only glide as opposed to DJ + glide to possibly loosen requirements in those spots.
 - Investigate if the mission menu text can be modified to reflect costs for Light Gem doors and other cost things.
-- Add support for tricks. Would not include huge game-wide things like infinite jumps - would be limited to smaller things.
 - Figure out how to get Git automatic testing to succeed (probably requires webhost and doc stuff being tweaked?)
