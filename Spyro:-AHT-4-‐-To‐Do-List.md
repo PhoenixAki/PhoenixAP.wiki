@@ -20,10 +20,9 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Expanded `auto_corrections` to `fix_minor` and `fix_major`.
 - Trap support! Spam Call, Gem Tax, Reverse Controls, and Damage Sparx.
 - Refactored major chunks of the world class. The biggest part being create_items, but tons of other stuff too.
+- Added "sent <item> to <player>: notification messages to the client.
 
 ### To Be Done
-- Add a "sent <item> to <player>" notification to the client similar to the one for receiving items or hints.
-
 - Consider flipping `starting_breaths` so that you enter "Random" to get a random breath and leave list empty for none. Currently it's backwards (enter "None" to get none, leave empty to get random).
 - Make updated logic spreadsheet or equivalent.
 - Add project-level unit testing. Will likely require a refactoring of the entire project.
