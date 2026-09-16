@@ -21,11 +21,11 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Trap support! Spam Call, Gem Tax, Reverse Controls, and Damage Sparx.
 - Refactored major chunks of the world class. The biggest part being create_items, but tons of other stuff too.
 - Added "sent <item> to <player>: notification messages to the client.
+- Made updated logic spreadsheet <link would go here IF I HAD ONE>
 
 ### To Be Done
 - Investigate map icon updating process (known issue with the event flags but is that related? can I replicate the issue from Discord?)
 - Consider flipping `starting_breaths` so that you enter "Random" to get a random breath and leave list empty for none. Currently it's backwards (enter "None" to get none, leave empty to get random).
-- Make updated logic spreadsheet or equivalent.
 - Add project-level unit testing. Will likely require a refactoring of the entire project.
 - Investigate why the client prevents collectibles from being added if it'd put them over the game's vanilla maximum count. Not sure why it's in place and if it's needed.
 
