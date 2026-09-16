@@ -23,6 +23,7 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Added "sent <item> to <player>: notification messages to the client.
 
 ### To Be Done
+- Investigate map icon updating process (known issue with the event flags but is that related? can I replicate the issue from Discord?)
 - Consider flipping `starting_breaths` so that you enter "Random" to get a random breath and leave list empty for none. Currently it's backwards (enter "None" to get none, leave empty to get random).
 - Make updated logic spreadsheet or equivalent.
 - Add project-level unit testing. Will likely require a refactoring of the entire project.
