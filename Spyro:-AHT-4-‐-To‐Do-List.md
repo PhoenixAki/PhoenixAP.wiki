@@ -19,11 +19,11 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Goal system redesigned. Way too much changed front-end and back-end to be worth listing here, will figure out a way to summarize it for actual release notes.
 - Expanded `auto_corrections` to `fix_minor` and `fix_major`.
 - Trap support! Spam Call, Gem Tax, Reverse Controls, and Damage Sparx.
+- Refactored major chunks of the world class. The biggest part being create_items, but tons of other stuff too.
 
 ### To Be Done
 - Add ability to exclude a full level from gem logic if that level's location group is in exclude_locations.
 - Add a "sent <item> to <player>" notification to the client similar to the one for receiving items or hints.
-- Refactor create_regions and create_items.
 
 ## Whenever
 - Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
