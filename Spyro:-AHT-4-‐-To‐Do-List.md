@@ -27,10 +27,10 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Make updated logic spreadsheet or equivalent.
 - Add project-level unit testing. Will likely require a refactoring of the entire project.
 - Investigate why the client prevents collectibles from being added if it'd put them over the game's vanilla maximum count. Not sure why it's in place and if it's needed.
-- Figure out how to properly exit out of the connection attempt if there's a game ID or game mod version issue.
 
 ## Whenever
 - Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
+- Figure out how to properly exit out of the connection attempt if there's a game ID or game mod version issue.
 - Explore ways to communicate world logic better. For example, custom rule explanations and a command to do so, and/or a command that details what regions are accessible.
 - Research what things in the game require only glide as opposed to DJ + glide to possibly loosen requirements in those spots.
 - Investigate if the mission menu text can be modified to reflect costs for Light Gem doors and other cost things.
