@@ -22,6 +22,8 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Refactored major chunks of the world class. The biggest part being create_items, but tons of other stuff too.
 - Added "sent <item> to <player>: notification messages to the client.
 - Made updated logic spreadsheet \<link would go here IF I HAD ONE\>
+- PAL support in game mod.
+- Fixed a tiny inconsequential logic bug in Magma Falls Bottom. Like, literally it does not matter in any run, but was technically a bug, so 🤷‍♂️
 
 ### To Be Done
 - Investigate map icon updating process (known issue with the event flags but is that related? can I replicate the issue from Discord?)
