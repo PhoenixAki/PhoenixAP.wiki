@@ -24,9 +24,7 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Made updated logic spreadsheet \<link would go here IF I HAD ONE\>
 - PAL support in game mod.
 - Fixed a tiny inconsequential logic bug in Magma Falls Bottom. Like, literally it does not matter in any run, but was technically a bug, so 🤷‍♂️
-
-### To Be Done
-- Investigate map icon updating process (known issue with the event flags but is that related? can I replicate the issue from Discord?)
+- Map icons updated to be red = unreachable, yellow = reachable, green = checked.
 
 ## Whenever
 - Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
