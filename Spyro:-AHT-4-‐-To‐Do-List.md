@@ -26,11 +26,11 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 ### To Be Done
 - Investigate map icon updating process (known issue with the event flags but is that related? can I replicate the issue from Discord?)
 - Consider flipping `starting_breaths` so that you enter "Random" to get a random breath and leave list empty for none. Currently it's backwards (enter "None" to get none, leave empty to get random).
-- Add project-level unit testing. Will likely require a refactoring of the entire project.
 
 ## Whenever
 - Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
 - Lock cannon access?
+- Add unit testing of some sort?
 - Trick support. Would not include huge game-wide things like infinite jumps - would be limited to smaller things.
 - Figure out how to properly exit out of the connection attempt if there's a game ID or game mod version issue.
 - Figure out how to detect offline vs. online items received so that offline traps can be ignored (or left up to an option).
