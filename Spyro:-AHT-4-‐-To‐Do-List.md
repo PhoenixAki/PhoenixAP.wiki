@@ -35,5 +35,6 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 - Figure out how to properly exit out of the connection attempt if there's a game ID or game mod version issue.
 - Figure out how to detect offline vs. online items received so that offline traps can be ignored (or left up to an option).
 - Explore ways to communicate world logic better. For example, custom rule explanations and a command to do so, and/or a command that details what regions are accessible.
+- Allow for toggling deathlink in the client?
 - Investigate if the mission menu text can be modified to reflect costs for Light Gem doors and other cost things.
 - Figure out how to get Git automatic testing to succeed (probably requires webhost and doc stuff being tweaked?)
