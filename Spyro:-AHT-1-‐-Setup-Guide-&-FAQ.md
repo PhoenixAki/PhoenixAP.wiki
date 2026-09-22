@@ -38,7 +38,9 @@ Congratulations, and good luck & have fun playing!
 AHT has an infamous bug in the coding of movement that results in this. See the "Steps to Set Up Dolphin" section above for how to patch this.
 
 ## I goaled early, what gives?
-This should only be possible if your seed allows the use of `!collect`. `!collect` works by a player auto-checking locations in other games once they goal, to pre-collect their remaining items. Since all of AHT's goals are programmed to work based on completing AHT checks, a badly timed `!collect` can result in AHT registering goal(s) as "done" early. For example, if you had only 1 Firework left to flame for the "Fireworks" goal and someone in your multiworld uses `!collect` leading to one of their items being collected from your final Firework check, then your AHT client will register goal then.
+Short answer: this should only be possible as a result of someone using `!collect` in a multiworld which contains AHT. This is entirely avoidable if you do not allow the use of `!collect`.
+
+More detail: goals in AHT are registered by completing a certain number of AHT checks, whatever you specified in your YAML. This approach was chosen for a few reasons, but it does have one notable downside of being susceptible to early goals via the use of `!collect`. When someone uses `!collect`, it is equivalent to having locations in other games get forcibly checked early. The problem with this is the AHT client has no way to tell the difference between locations which were checked by the AHT player and those that were checked because someone used `!collect`. As a result, they are all treated as if the AHT player did them. As an example, imagine the AHT player only has 1 Dragon Egg location left to check in order to goal. If someone else uses `!collect` and this results in at least one Dragon Egg location being checked, the AHT client will see that as +1 towards the Dragon Egg goal and thus consider the goal copmleted.
 
 ## Are there item groups?
 Yes! Currently, the following item groups are available for use:
