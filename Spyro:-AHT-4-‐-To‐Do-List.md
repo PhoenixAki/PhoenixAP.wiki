@@ -6,6 +6,7 @@ As of the writing of this paragraph, the 2.0.0 update has been out for a few day
 
 ## Whenever
 - Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
+  - Expand this into per-realm lockpicks too? And also per-realm key rings?
 - Lock cannon access?
 - AP items that unlock boss lair doors, light gem doors, and gadgets?
 - Add unit testing of some sort?
