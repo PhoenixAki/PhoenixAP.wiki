@@ -1,12 +1,10 @@
 # Automatic YAML Fixes
-AHT AP offers the `auto_corrections` option, which as of the v2.2 update (which is not released yet as of the time of typing this) has 3 settings.
-1) `halt`: generation will be halted if your YAML choices have incompatibilities in any way. This is the "player wants to have 100% complete control over settings" setting.
-2) `fix_minor`: minor YAML issues will be fixed. "Minor" is subjective, but my philosophy focuses on if there is a reasonably deducible solution that doesn't have a major impact on the seed. This is the "player is OK with small fixes, but not everything" setting.
-3) `fix_major`: All YAML issues will be fixed, even if it results in a major impact on the seed or saves a seed from a deadly combination of options. This is the "player just wants the generation to succeed no matter what" setting.
+AHT AP offers the `auto_corrections` option, which has 3 settings.
+1) `halt`: generation will be halted if your YAML choices have incompatibilities in any way.
+2) `fix_minor`: minor YAML issues will be fixed. "Minor" is subjective, but in this context refers to fixes that can be reasonably deduced, or otherwise don't have a major impact on the seed.
+3) `fix_major`: All known YAML issues will be fixed, even if it results in a major impact on the seed.
 
 These options work in a hierarchy. In other words, if you have `fix_minor` selected, only fixes labelled as `minor` will happen. If you select `fix_major`, fixes labelled as `minor` will still happen, but `major` ones will as well. If a specific scenario has multiple fixes available, it will choose the one that matches your setting.
-
-This page is linked to within the YAML, so hello if you are coming from there! The remainder of this page is dedicated to listing all of the known issues that can arise from YAML options in AHT AP, and how the `auto_corrections` feature reacts to them. It is all listed here because to list it in the YAML directly takes up a lot of space and distracts from the features themselves, when most of the time, players will not run into the YAML issues that necessitate this information, so it is best off going here instead.
 
 # Fixes Per-Option
 ## boss_goals
@@ -33,8 +31,10 @@ This page is linked to within the YAML, so hello if you are coming from there! T
 ### If you enter all 4 elder NPCs as well as "Random"
   - `minor`: "Random" will be removed from the list, as all 4 elders are chosen already.
 ## minigames_goal
-### If you enter all 4 minigame NPCs as well as "Random"
-  - `minor`: "Random" will be removed from the list, as all 4 minigames are chosen already.
+### If "0", "1", etc. up to "8" are entered instead of 0, 1, etc. (strings instead of ints)
+  - `minor`: The string number will be converted to an int. "0" -> 0, "3" -> 3, etc.
+### If something besides 0-8, "random-off", or "random-on" is entered for a minigame type
+  - `minor`: That minigame will default to being off (entry will be replaced with 0).
 ## filler_items
 ### If `trap_percentage` is < 100 but `filler_items` is empty:
   - `minor`: `Shinies` will be added to the filler list as your only filler item.
