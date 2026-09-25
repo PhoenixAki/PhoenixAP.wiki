@@ -14,4 +14,4 @@ In an ideal world, all bug reports will contain all of the following information
 2) Screenshot(s) of the error, if it is something screenshottable. This could be the text of an error in the client, a map icon being incorret, etc.
 3) If this is a logic issue involving specific location(s), and you have Universal Tracker installed, please open it and run the command `/explain location_name_here`. This command outputs the logical rule that is being evaluated for that location. For example, `/explain DV: Dark Gem above Sgt. Byrd` would output what items you need, as well as what logical regions you need, in order to break that Dark Gem.
 
-A master list of all locations in the game can be found [here](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3.1-%E2%80%90-Extra-Location-Info), sorted by level and area. Also, a master list of every single logical rule in AHT AP can be found [here](https://tinyurl.com/ahtapsheet).
+A master list of every single logical rule (along with all region and location names) in AHT AP can be found [here](https://tinyurl.com/ahtapsheet).
