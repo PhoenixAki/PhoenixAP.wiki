@@ -42,6 +42,4 @@ gem_total = 46,831.6
 base_shop_price = 1,614.88
 ```
 - If `gem_logic = unordered`, your shop prices would all be `1,614`.
-` If `gem_logic = ordered`, your shop prices would be [0, 1614, 3229, 4844, 6459, 8074, 9689, ..., 43601, 45216, 46831]
-
-If you did this with gem logic disabled, your shop items would all be priced at 2,774. If you did this with gem logic enabled, the prices would be 2,774 -> 5,549 -> 8,323 -> 11,098 -> etc. -> 47,167 for the last item.
+- If `gem_logic = ordered`, your shop prices would be [0, 1614, 3229, 4844, 6459, 8074, 9689, ..., 43601, 45216, 46831]
