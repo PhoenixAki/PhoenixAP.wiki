@@ -31,6 +31,8 @@ In order to play an Archipelago seed, it must be hosted over a network so the AH
 2) Once at the main menu, enter the server address in the text box at the top of the client. This will either be `archipelago.gg:xxxxx` or `localhost:xxxxx` most likely, depending on how you hosted the seed. After, click "connect". If successful, the game will say "Settings initialized."
 3) If this is the first time for this seed, start a new game and begin playing! If returning to an existing seed, load the save you were using before.
 
+### **NOTE**: You must have the game at the title screen when you connect. After connection, the client will immediately try to determine whether you are in-game or not, and this will result in a "Cannot read memory" error if the game is not running at that point.
+
 # Frequently Asked Questions (FAQ)
 ## I goaled early, what gives?
 Short answer: this should only be possible as a result of someone using `!collect` in a multiworld which contains AHT. This is entirely avoidable if you do not allow the use of `!collect`.
