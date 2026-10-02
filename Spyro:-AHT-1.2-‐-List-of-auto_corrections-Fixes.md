@@ -50,6 +50,11 @@ These options work in a hierarchy. In other words, if you have `fix_minor` selec
 ## boss_lair_door_cost_min, boss_lair_door_cost_max, light_gem_door_cost_min, light_gem_door_cost_max, gadget_cost_min, and gadget_cost_max
 ### If the value of each pair's `min` is > than the `max`:
   - `minor`: The `min` and `max` values will be swapped.
-## teleport_across_realms
-### If left disabled while using any form of `open_world_mode`:
-  - `minor`: `teleport_across_realms` will be enabled as a preventative measure for potential softlocks from using open world mode without guaranteeing the ability to teleport to shops unlocked in other realms directly.
+## auto_hinting
+### If something other than "on", "off", or "random" was entered for any of the settings:
+  - `minor`: The setting will default to "off".
+## time_savers
+### If something other than "on", "off", or "random" was entered for any of the settings:
+  - `minor`: The setting will default to "off".
+### If `Teleport Across Realms` is "off" while using any form of `open_world_mode`:
+  - `minor`: `Teleport Across Realms` will be enabled as a preventative measure for potential softlocks from using open world mode without guaranteeing the ability to teleport to shops unlocked in other realms directly.
