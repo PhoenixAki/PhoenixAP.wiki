@@ -1,8 +1,9 @@
 # Automatic YAML Fixes
 AHT AP offers the `auto_corrections` option, which has 3 settings.
 1) `halt`: generation will be halted if your YAML choices have incompatibilities in any way.
-2) `fix_minor`: minor YAML issues will be fixed. "Minor" is subjective, but in this context refers to fixes that can be reasonably deduced, or otherwise don't have a major impact on the seed.
-3) `fix_major`: All known YAML issues will be fixed, even if it results in a major impact on the seed.
+2) `chaos`: generation will continue, even if a problem is identified. In nearly all problematic cases, this guarantees generation will fail. But because some issues that get auto-fixed don't *always* fail to generate, this option was introduced so that people can spam generate until a successful one, in such situations, if they want.
+3) `fix_minor`: minor YAML issues will be fixed. "Minor" is subjective, but in this context refers to fixes that can be reasonably deduced, or otherwise don't have a major impact on the seed.
+4) `fix_major`: All known YAML issues will be fixed, even if it results in a major impact on the seed.
 
 These options work in a hierarchy. In other words, if you have `fix_minor` selected, only fixes labelled as `minor` will happen. If you select `fix_major`, fixes labelled as `minor` will still happen, but `major` ones will as well. If a specific scenario has multiple fixes available, it will choose the one that matches your setting.
 
