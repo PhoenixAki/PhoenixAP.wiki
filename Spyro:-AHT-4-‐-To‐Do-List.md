@@ -2,6 +2,7 @@
 *This list is not exhaustive and may not contain everything I am considering doing. It may be outdated depending on how often I think about updating it. Any labels (such as if one thing is labelled as part of a specific upcoming update) are not final and the contents of each update may change depending on other circumstances. This is purely a place for me to list all the ideas I feel are worth noting here, for my own organization purposes as well as for people to weigh in each idea. I am always open to new ideas being added here!*
 
 ## v2.3
+- Refactor code for /list_options, it be uuuuuuuugly
 - Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
   - Expand this into per-realm lockpicks too? And also per-realm key rings?
 - Lock cannon access?
