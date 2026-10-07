@@ -2,7 +2,7 @@
 *This list is not exhaustive and may not contain everything I am considering doing. It may be outdated depending on how often I think about updating it. Any labels (such as if one thing is labelled as part of a specific upcoming update) are not final and the contents of each update may change depending on other circumstances. This is purely a place for me to list all the ideas I feel are worth noting here, for my own organization purposes as well as for people to weigh in each idea. I am always open to new ideas being added here!*
 
 ## v2.3
-- Bundling of collectibles (5 Dark Gems, 12 Light Gems, etc.)
+- Bundling of collectibles (5 Dark Gems, 12 Light Gems, etc.) Useful for multiworlds where the size of AHT's item pool needs further tweaking to be smaller by bundling things together
 - Update client to set bitfield collected bits for checked locations (fixes map icons whenever a new save file is needed mid-seed)
 - Tweak MFt logic to allow for Ball Gadget area access via the chest above MFtCenter
 - Refactor code for /list_options, it be uuuuuuuugly
