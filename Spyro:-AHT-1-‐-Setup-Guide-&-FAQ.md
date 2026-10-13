@@ -27,7 +27,7 @@ In order to play an Archipelago seed, it must be hosted over a network so the AH
 2) Right click on "Spyro: A Hero's Tail" in the game list, and click `Properties`:
 - 2a) In the `AR Codes` tab, click `Add New Code` and create one called `AP` or similar. Copy and paste the contents of whichever game mod file you downloaded (NTSC or PAL). **Make sure you then check it in the list of AR codes so that it is enabled!**
 - 2b) [OPTIONAL, NTSC ONLY] AHT has an infamous "spinning" bug which forces Spyro to spin at frequently awkward times. If you want to fix this, set up a new AR code entry titled something like "fix spinning" and paste in the line `04059940 60000000`.
-- 2c) [OPTIONAL] In the `Game Config` tab, uncheck `Emulate Disc Speed`. This setting can speed up load times at the risk of game instability. Thankfully, AHT is not known to have issues with this, so it should be safe to do to get faster loading.
+- 2c) [OPTIONAL] In the `Game Config` tab, uncheck `Emulate Disc Speed`, which helps boost loading times.
 
 ## Connecting to Your Seed
 0) Complete all above steps to generate and host a seed, as well as prepare Dolphin.
