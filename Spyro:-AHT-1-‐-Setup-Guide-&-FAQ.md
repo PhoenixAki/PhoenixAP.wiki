@@ -20,10 +20,11 @@ In order to play an Archipelago seed, it must be hosted over a network so the AH
 ## Steps to Set Up Dolphin
 1) Go to Options -> Configuration -> General and check `Enable Cheats`.
 2) Right click on "Spyro: A Hero's Tail" in your game list and go to `Properties -> AR Codes`. Then, click `Add New Code` and create one called `AP` or similar. Copy and paste the contents of whichever game mod file you downloaded. **Make sure you check it in the list of AR Codes so that it is enabled!**
-3) [OPTIONAL] Dolphin has some issues with rendering underwater graphics. You have 2 options for fixing this:
+3) Ensure the "Enable Emulated Memory Size Override" setting in Dolphin Settings -> Advanced is DISABLED (unchecked). Some other AP games require this on, but AHT requires it off for the addresses hardcoded in the client to be valid.
+4) [OPTIONAL] Dolphin has some issues with rendering underwater graphics. You have 2 options for fixing this:
 - A) Go to `Options -> Graphics Settings -> Hacks` and disable both "Store EFB Copies to Texture Only" and "Defer EFB Copies to RAM". This can have an impact on performance, so some may prefer...
 - B) Go to `Options -> Graphics Settings -> Enhancements`, and check "Disable Fog". This works well, at the cost of disabling *all* fog.
-4) [OPTIONAL, NTSC ONLY] AHT has an infamous "spinning" bug which forces Spyro to spin at frequently awkward times. If you want to fix this, set up a new AR code entry titled something like "fix spinning" and paste in the line `04059940 60000000`.
+5) [OPTIONAL, NTSC ONLY] AHT has an infamous "spinning" bug which forces Spyro to spin at frequently awkward times. If you want to fix this, set up a new AR code entry titled something like "fix spinning" and paste in the line `04059940 60000000`.
 
 ## Connecting to Your Seed
 0) Complete all above steps to generate and host a seed, as well as prepare Dolphin.
