@@ -18,13 +18,16 @@ In order to play an Archipelago seed, it must be hosted over a network so the AH
 - B) Navigate to the [Archipelago website](https://archipelago.gg/uploads) and upload your random seed there. Archipelago will host the seed in an online room. This will take the form of `archipelago.gg:xxxxx` with `xxxxx` being 5 numbers that identify your specific seed's room.
 
 ## Steps to Set Up Dolphin
-1) Go to Options -> Configuration -> General and check `Enable Cheats`.
-2) Also go to Options -> Configuration -> Advanced and uncheck `Enable Emulated Memory Size Override`, if it's checked. Some other AP games require this checked, but AHT requires it UNCHECKED.
-3) Right click on "Spyro: A Hero's Tail" in your game list and go to `Properties -> AR Codes`. Then, click `Add New Code` and create one called `AP` or similar. Copy and paste the contents of whichever game mod file you downloaded. **Make sure you check it in the list of AR Codes so that it is enabled!**
-4) [OPTIONAL] Dolphin has some issues with rendering underwater graphics. You have 2 options for fixing this:
-- A) Go to `Options -> Graphics Settings -> Hacks` and disable both "Store EFB Copies to Texture Only" and "Defer EFB Copies to RAM". This can have an impact on performance, so some may prefer...
-- B) Go to `Options -> Graphics Settings -> Enhancements`, and check "Disable Fog". This works well, at the cost of disabling *all* fog.
-5) [OPTIONAL, NTSC ONLY] AHT has an infamous "spinning" bug which forces Spyro to spin at frequently awkward times. If you want to fix this, set up a new AR code entry titled something like "fix spinning" and paste in the line `04059940 60000000`.
+1) Go to `Options` -> `Configuration`:
+- 1a) In the `General` tab, check `Enable Cheats`.
+- 1b) Uncheck `Enabled Emulated Memory Size Override`, if it's checked.
+- 1c) [OPTIONAL] Dolphin has some issues with rendering underwater graphics. To fix this, you have 2 options:
+  * In the `Graphics` tab, go to `Hacks` and disable both `Store EFB Copies to Texture Only` and `Defer EFB Copies to RAM`. This can have an impact on performance, so some may prefer...
+  * In the `Graphics` tab, go to `Enhancements` and check "Disable Fog". This works well, but at the downside of disabling *all* fog.
+2) Right click on "Spyro: A Hero's Tail" in the game list, and click `Properties`:
+- 2a) In the `AR Codes` tab, click `Add New Code` and create one called `AP` or similar. Copy and paste the contents of whichever game mod file you downloaded (NTSC or PAL). **Make sure you then check it in the list of AR codes so that it is enabled!**
+- 2b) [OPTIONAL, NTSC ONLY] AHT has an infamous "spinning" bug which forces Spyro to spin at frequently awkward times. If you want to fix this, set up a new AR code entry titled something like "fix spinning" and paste in the line `04059940 60000000`.
+- 2c) [OPTIONAL] In the `Game Config` tab, uncheck `Emulate Disc Speed`. This setting can speed up load times at the risk of game instability. Thankfully, AHT is not known to have issues with this, so it should be safe to do to get faster loading.
 
 ## Connecting to Your Seed
 0) Complete all above steps to generate and host a seed, as well as prepare Dolphin.
