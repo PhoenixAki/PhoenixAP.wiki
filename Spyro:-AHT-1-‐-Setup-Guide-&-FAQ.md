@@ -20,7 +20,7 @@ In order to play an Archipelago seed, it must be hosted over a network so the AH
 ## Steps to Set Up Dolphin
 1) Go to `Options` -> `Configuration`:
 - 1a) In the `General` tab, check `Enable Cheats`.
-- 1b) Uncheck `Enabled Emulated Memory Size Override`, if it's checked.
+- 1b) In the `Advanced` tab, uncheck `Enabled Emulated Memory Size Override`, if it's checked.
 - 1c) [OPTIONAL] Dolphin has some issues with rendering underwater graphics. To fix this, you have 2 options:
   * In the `Graphics` tab, go to `Hacks` and disable both `Store EFB Copies to Texture Only` and `Defer EFB Copies to RAM`. This can have an impact on performance, so some may prefer...
   * In the `Graphics` tab, go to `Enhancements` and check "Disable Fog". This works well, but at the downside of disabling *all* fog.
