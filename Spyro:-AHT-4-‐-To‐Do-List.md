@@ -15,7 +15,7 @@
   - Shop items that were already bought from previous save files on this seed will start as already bought in new files
 - Vanilla level order has Sunken Ruins -> Cloudy Domain, but parts of AHT AP had it backwards. Now fixed, shouldn't be particularly noticeable outside of the tracker page now listing SR before CD, and maybe 1 or 2 other misc. things
 
-### To Be Done
+### To Be Done or Researched
 - Tweak MFt logic to allow for Ball Gadget area access via the chest above MFtCenter.
 - Trick support:
   - Would not include huge game-wide things like infinite jumps - would be limited to smaller things.
