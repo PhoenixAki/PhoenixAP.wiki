@@ -7,6 +7,7 @@
 - Bugfix for passworded rooms
 - hide_shop_item_names -> disguise_shop_items
 - Dark Gem, Light Gem, and Lockpick bundling
+- Refactoring (item data & client item handling)
 
 ### To Be Done
 - Update client to set bitfield collected bits for checked locations (fixes map icons whenever a new save file is needed mid-seed)
