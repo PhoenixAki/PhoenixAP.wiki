@@ -10,7 +10,9 @@
 - Refactoring (item data & client item handling)
 - Breath bombs in the randomized shop now use their vanilla models (before, only the full breaths did)
 - Client-side toggling of DeathLink (only if it's enabled for that seed)
-- Updated client map icon logic to forcibly update checked locations icons. This is a safety measure to ensure that, in the event of a new save file mid-seed, those icons still get updated and shown as checked
+- Improvements to "what if I need a new save file":
+  - Updated client map icon logic to forcibly update checked locations icons. This is a safety measure to ensure that, in the event of a new save file mid-seed, those icons still get updated and shown as checked
+  - Shop items that were already bought from previous save files on this seed will start as already bought in new files
 - Vanilla level order has Sunken Ruins -> Cloudy Domain, but parts of AHT AP had it backwards. Now fixed, shouldn't be particularly noticeable outside of the tracker page now listing SR before CD, and maybe 1 or 2 other misc. things
 
 ### To Be Done
