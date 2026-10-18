@@ -8,7 +8,10 @@
 - hide_shop_item_names -> disguise_shop_items
 - Dark Gem, Light Gem, and Lockpick bundling
 - Refactoring (item data & client item handling)
+- Breath bombs in the randomized shop now use their vanilla models (before, only the full breaths did)
 - Client-side toggling of DeathLink (only if it's enabled for that seed)
+- Updated client map icon logic to forcibly update checked locations icons. This is a safety measure to ensure that, in the event of a new save file mid-seed, those icons still get updated and shown as checked
+- Vanilla level order has Sunken Ruins -> Cloudy Domain, but parts of AHT AP had it backwards. Now fixed, shouldn't be particularly noticeable outside of the tracker page now listing SR before CD, and maybe 1 or 2 other misc. things
 
 ### To Be Done
 - Update client to set bitfield collected bits for checked locations (fixes map icons whenever a new save file is needed mid-seed)
