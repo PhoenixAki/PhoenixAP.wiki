@@ -14,9 +14,10 @@
   - Updated client map icon logic to forcibly update checked locations icons. This is a safety measure to ensure that, in the event of a new save file mid-seed, those icons still get updated and shown as checked
   - Shop items that were already bought from previous save files on this seed will start as already bought in new files
 - Vanilla level order has Sunken Ruins -> Cloudy Domain, but parts of AHT AP had it backwards. Now fixed, shouldn't be particularly noticeable outside of the tracker page now listing SR before CD, and maybe 1 or 2 other misc. things
+- Added logical connection from MFt shop area -> MFt Ball Gadget area via jumping up to the chest and then over to ball gadget area.
+  - Previously, logic would only have you go from the shop area to ball gadget area via traversing through the lower center of the room, which requires (water or ice). This new method only requires Double Jump.
 
 ### To Be Done or Researched
-- Tweak MFt logic to allow for Ball Gadget area access via the chest above MFtCenter.
 - Trick support:
   - Would not include huge game-wide things like infinite jumps - would be limited to smaller things.
   - Would include presets if there's enough variety in tricks to justify it as opposed to a single list entry for them all.
