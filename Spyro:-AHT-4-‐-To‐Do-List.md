@@ -13,7 +13,6 @@
 ### To Be Done
 - Update client to set bitfield collected bits for checked locations (fixes map icons whenever a new save file is needed mid-seed)
 - Tweak MFt logic to allow for Ball Gadget area access via the chest above MFtCenter
-- Refactor code for /list_options, it be uuuuuuuugly
 - Per-level lockpicks? This would be an in-between of lockpicks (generalized) and key rings. For example, the item pool would have 3 "Dragon Village Lockpick" and once all 3 are gotten, the 3 chests come into logic. Is an in-between because the item pool would have 52 lockpicks still (ideal if someone wants to maximize the item count) but without the drawback of needing all 52 for chests to enter logic.
   - Expand this into per-realm lockpicks too? And also per-realm key rings?
 - Lock cannon access?
