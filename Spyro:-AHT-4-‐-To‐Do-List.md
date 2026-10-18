@@ -3,12 +3,12 @@
 
 ## v2.3
 ### Done in AHTDev Branch
-- Implement game mod's minigame config into the client
+- Implemented game mod's minigame config into the client
 - Bugfix for passworded rooms
 - hide_shop_item_names -> disguise_shop_items
+- Dark Gem, Light Gem, and Lockpick bundling
 
 ### To Be Done
-- Bundling of collectibles (5 Dark Gems, 12 Light Gems, etc.) Useful for multiworlds where the size of AHT's item pool needs further tweaking to be smaller by bundling things together
 - Update client to set bitfield collected bits for checked locations (fixes map icons whenever a new save file is needed mid-seed)
 - Tweak MFt logic to allow for Ball Gadget area access via the chest above MFtCenter
 - Refactor code for /list_options, it be uuuuuuuugly
