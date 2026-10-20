@@ -14,6 +14,7 @@
 - A few parts of the generator and client had Cloudy Domain appear before Sunken Ruins, even though the vanilla game refers to Sunken Ruins as the 2nd level in Lost Cities, before Cloudy Domain. This is now fixed, and makes extremely little practical impact.
   - The only notable one I can think of is that the tracker page in the client will now list Sunken Ruins locations before Cloudy Domain locations.
 - Logic now supports going directly from the MFt shop to the MFt Ball Gadget area without needing water or ice breath via Double Jumping up to the chest and then down to the Ball Gadget area.
+- `chest_keys` has replaced `key_rings`. It is a slightly generalized form which now allows for per-realm key rings too (e.g. "Dragon Kingdom Key Ring") which function equivalently to getting all key rings for that realm.
 
 ### To Be Done or Researched
 - Trick support:
@@ -23,7 +24,6 @@
   - Mod requirements to make this a reality: need the ability to add lockpicks that only work on certain chests (at minimum, per-level, but ideally also per-realm maybe)
   - Per-level lockpicks i.e. having 3 "Dragon Village Lockpick" in the pool, 8 "Sunken Ruin Lockpick", etc. so that chests can come into logic before needing all 52 lockpicks (instead it'd be once all for a given level are had)
     - Could then probably also do per-realm lockpicks? In practice, probably not as much of a help logically since there's 8, 14, 13, and 17 lockpicks respectively, but if per-level is supported, then it'd be basically free to also include this, so why not?
-  - Per-realm key rings e.g. "Dragon Kingdom key ring" to unlock all 8 chests there at once
 - Lock cannon access:
   - Mod requirements to make this a reality: ability to prevent Spyro from using cannons (on an individual basis, ideally) until the client allows it.
   - Would require brief bit of research to see how many cannons there are and where, to determine if individual cannon unlocks would be best, or full levels at a time. Could then lock gems and some items behind cannon unlocks.
