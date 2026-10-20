@@ -22,17 +22,16 @@
   - Would not include huge game-wide things like infinite jumps - would be limited to smaller things.
   - Would include presets if there's enough variety in tricks to justify it as opposed to a single list entry for them all.
 - Lockpick and key ring expansions:
-  - Mod requirements to make this a reality: need the ability to add lockpicks that only work on certain chests (at minimum, per-level, but ideally also per-realm maybe)
-  - Per-level lockpicks i.e. having 3 "Dragon Village Lockpick" in the pool, 8 "Sunken Ruin Lockpick", etc. so that chests can come into logic before needing all 52 lockpicks (instead it'd be once all for a given level are had)
-    - Could then probably also do per-realm lockpicks? In practice, probably not as much of a help logically since there's 8, 14, 13, and 17 lockpicks respectively, but if per-level is supported, then it'd be basically free to also include this, so why not?
+  - Per-level lockpicks i.e. having 3 "Dragon Village Lockpick" in the pool, 8 "Sunken Ruin Lockpick", etc. so that chests can come into logic sooner without needing all 52 of them. Could probably easily do per-realm lockpicks then as well?
+  - Mod requirements to make this a reality: need the ability to add lockpicks that only work on chests in a specific level, and potentially a realm.
 - Lock cannon access:
-  - Mod requirements to make this a reality: ability to prevent Spyro from using cannons (on an individual basis, ideally) until the client allows it.
   - Would require brief bit of research to see how many cannons there are and where, to determine if individual cannon unlocks would be best, or full levels at a time. Could then lock gems and some items behind cannon unlocks.
-- AP items that individually unlock boss lairs, light gem doors, and gadgets?
+  - Mod requirements to make this a reality: ability to prevent Spyro from using cannons (on an individual basis, ideally) until the client allows it.
+- AP items that individually unlock boss lairs, light gem doors, and gadgets? Most likely a small minority of people would want this, but I don't see that as a reason not to do something, if it's not too much trouble. Would allow for extreme minimalism of the item pool, which people sometimes want.
   - Mod requirements to make this a reality: ability to unlock boss lairs, light gem doors, and gadgets on an individual basis as opposed to them being tied to collectible amounts.
-  - Would probably only be of interest to those who like extreme minimalism of the item pool, as Dark Gems and Light Gems would no longer have any value.
 - Investigate if the mission menu text can be modified to reflect costs for Light Gem doors and other cost things.
   - Mod requirements to make this a reality: ability for the client to set the requirement text values for whichever of these getss covered.
+
 - Look into why the client generates a blank Spyro file in the logs folder.
 - Figure out how to properly exit out of the connection attempt if there's a game ID or game mod version issue.
 - Figure out how to run AP unit tests locally, possibly define project-level custom tests, and look into GitHub automatic tests.
