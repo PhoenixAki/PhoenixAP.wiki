@@ -7,7 +7,7 @@
 - Fixed a client memory access error that would occur if connecting to an AP room that is password protected.
 - `disguise_shop_items` has replaced `hide_shop_item_names` and allows for more disguising of shop items. Can now individually hide the item name, the receiving player's name, and force all items to use the same 3D model (lockpick).
 - `item_bundles` allows for bundling Dark Gems, Light Gems, and Lockpicks so you get multiple at a time from AP items. Can set them to a maximum of 40, 100, and 52 respectively.
-- Ton of code refactoring, mostly related to client-side handling and processing of items, but item creation during generation was also impacted a bit.
+- Ton of code refactoring, mostly related to client-side handling and processing of items and goals, but item creation during generation was also impacted a bit.
 - Breath bombs in the randomized shop now use their vanilla models. Before, they used the lockpick model.
 - DeathLink can now be toggled in the client, but only if it's enabled for that seed, using `/toggle_deathlink incoming` or `/toggle_deathlink outgoing`. In other words, if DeathLink was off in the YAML, it can't be turned on using this command, but if it was on in the YAML, it can be toggled off and on however many times as wanted for that seed.
 - In the event that a new save file is needed mid-seed, map icons on the new file will correctly reflect the status of that seed (i.e. previously checked icons will appear checked). Similarly, shop items that were already bought on the previous file will appear as bought on new files.
@@ -15,6 +15,7 @@
   - The only notable one I can think of is that the tracker page in the client will now list Sunken Ruins locations before Cloudy Domain locations.
 - Logic now supports going directly from the MFt shop to the MFt Ball Gadget area without needing water or ice breath via Double Jumping up to the chest and then down to the Ball Gadget area.
 - `chest_keys` has replaced `key_rings`. It is a slightly generalized form which now allows for per-realm key rings too (e.g. "Dragon Kingdom Key Ring") which function equivalently to getting all key rings for that realm.
+- Fixed an extremely niche issue where, in the event no goals are enabled and auto_corrections forces Mecha-Red as goal, the client would not get the memo about it correctly. It should now work.
 
 ### To Be Done or Researched
 - Trick support:
