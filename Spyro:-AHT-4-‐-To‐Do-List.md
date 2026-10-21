@@ -33,6 +33,7 @@
 - Investigate if the mission menu text can be modified to reflect costs for Light Gem doors and other cost things.
   - Mod requirements to make this a reality: ability for the client to set the requirement text values for whichever of these getss covered.
 
+- YAML presets?
 - Look into why the client generates a blank Spyro file in the logs folder.
 - Figure out how to properly exit out of the connection attempt if there's a game ID or game mod version issue.
 - Figure out how to run AP unit tests locally, possibly define project-level custom tests, and look into GitHub automatic tests.
