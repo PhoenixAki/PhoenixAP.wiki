@@ -16,6 +16,7 @@
 - Logic now supports going directly from the MFt shop to the MFt Ball Gadget area without needing water or ice breath via Double Jumping up to the chest and then down to the Ball Gadget area.
 - `chest_keys` has replaced `key_rings`. It is a slightly generalized form which now allows for per-realm key rings too (e.g. "Dragon Kingdom Key Ring") which function equivalently to getting all key rings for that realm.
 - Fixed an extremely niche issue where, in the event no goals are enabled and auto_corrections forces Mecha-Red as goal, the client would not get the memo about it correctly. It should now work.
+- Fixed a few client memory errors that stemmed from not checking if the game is hooked onto before doing some startup and shutdown tasks.
 
 ### To Be Done or Researched
 - Trick support:
