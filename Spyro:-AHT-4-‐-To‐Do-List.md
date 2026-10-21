@@ -17,6 +17,9 @@
 - `chest_keys` has replaced `key_rings`. It is a slightly generalized form which now allows for per-realm key rings too (e.g. "Dragon Kingdom Key Ring") which function equivalently to getting all key rings for that realm.
 - Fixed an extremely niche issue where, in the event no goals are enabled and auto_corrections forces Mecha-Red as goal, the client would not get the memo about it correctly. It should now work.
 - Fixed a few client memory errors that stemmed from not checking if the game is hooked onto before doing some startup and shutdown tasks.
+- Fixed a small logic issue in Red's Lab. The first southeast room only required Charge even though (ice or electric) is also needed to kill the armored middle gnorc outside it.
+- Expanded "Breath Bombs" filler category into 4 individual items that can be toggled (the 4 types).
+- Removed some code that forced a diverse selection process for Shinies, because the code doing it was refactored and it wasn't a justifiable edge case to carve out in the new code.
 
 ### To Be Done or Researched
 - Trick support:
