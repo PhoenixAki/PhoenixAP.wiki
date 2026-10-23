@@ -13,7 +13,8 @@ AHT AP is a result of many contributions on the .apworld side and game modding s
 - Page 2: [Features (Overview)](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-2-%E2%80%90-Features-(Overview))
 - Page 2.1: [Features (Shop Randomization)](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-2.1-%E2%80%90-Features-(Shop-Randomization))
 - Page 2.2: [Features (Open World Mode)](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-2.2-%E2%80%90-Features-(Open-World-Mode))
-- Page 3: [Extra Gem Logic Information](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3-%E2%80%90-Extra-Gem-Logic-Information)
+- Page 3.1: [List of Tricks](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3.1-%E2%80%90-List-of-Tricks)
+- Page 3.2: [Extra Gem Logic Information](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3.2-%E2%80%90-Extra-Gem-Logic-Information)
 - Page 4: [To-Do List](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-4-%E2%80%90-To%E2%80%90Do-List)
 
 # Supported Game Versions
