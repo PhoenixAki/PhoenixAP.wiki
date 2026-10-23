@@ -3,6 +3,7 @@
 
 ## v2.3
 ### Done in AHTDev Branch
+- Support for a variety of logical tricks (currently only a few added with the base of the code for it all, more will come as more research is done, contribute in the Discord thread!)
 - `minigame_checks` has replaced `vanilla_minigame_rewards` and allows for customizing each type of minigame to either normal, easy only, or disabled.
 - Fixed a client memory access error that would occur if connecting to an AP room that is password protected.
 - `disguise_shop_items` has replaced `hide_shop_item_names` and allows for more disguising of shop items. Can now individually hide the item name, the receiving player's name, and force all items to use the same 3D model (lockpick).
