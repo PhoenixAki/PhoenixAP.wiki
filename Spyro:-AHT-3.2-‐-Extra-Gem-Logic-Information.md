@@ -3,7 +3,7 @@ This page only exists to document some notes I made to myself while doing the ge
 
 * The orange crabs and metal chests in Otto's Pool in Coastal Remains aren't considered accessible until you have the pool filled, because to assume otherwise would risk them becoming missable gems if you don't have swim before filling the pool.
 * In all cases, I assumed the player would not use double jump to harm or kill enemies, even if they are frozen with ice breath first. Enemies require only a combination of breaths and charge, ever. Containers (baskets, chests, etc.) utilize any valid move, including double jumping to break them.
-- * There are some oddball cases of containers you can't break with double jump (due to a ceiling) but could break with shockwave, but shockwave is not accounted for in any gem access rules.
+- There are some oddball cases of containers you can't break with double jump (due to a ceiling) but could break with shockwave, but shockwave is not accounted for in any gem access rules.
 * Supercharge is never used as an expected method for killing enemies. It is only ever used to break armored chests and things behind reinforced doors.
 * All instances of fire imps which appear in the game expect the player to have water or ice breath to deal with them, even if they could be double jumped over or gone under. This was to be consistent, since the majority of fire imps are quite hard for a casual player to avoid using water/ice on.
 * Some enemies in Icy Wilderness are very inconsistent in how many gems they drop when killed. The primary offender to this are yeti. The ice monster near the drawbridge in Ice Citadel and some skeletons in Gloomy Glacier are also quite inconsistent. I calculated an average and used those.
