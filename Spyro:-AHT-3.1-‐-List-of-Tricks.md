@@ -48,7 +48,7 @@ With a very delayed `Double Jump`, you can skip needing `Glide` to get into Molt
 ## [Pre-production Dark Gem Breathless]()
 **Difficulty**: hard
 
-Pretty self-explanatory. There's 2 huge robo-gnorcs guarding this Dark Gem. Default logic expects you to have ice breath (to freeze them) or the ability to kill them. It's possible to ignore them and break the Dark Gem anyways, but you are virtually guaranteed to take at least 2-3 hits of damage doing so, making this a high risk of death trick.
+Pretty self-explanatory. There's 2 huge robo-gnorcs guarding this Dark Gem. Default logic expects you to have ice or electric breath, to freeze or kill them. It's possible to ignore them and break the Dark Gem anyways, but you are virtually guaranteed to take at least 2-3 hits of damage doing so, making this a high risk of death trick.
 ## [Fire Breath Idle Animation](https://www.youtube.com/watch?v=kCOL-5O1WBY)
 **Difficulty**: other
 
