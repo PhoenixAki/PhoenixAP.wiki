@@ -29,6 +29,10 @@ You can complete the entirety of the Toxic Rise room (the one with the rising st
 **Difficulty**: medium
 
 You can skip needing `Charge` to access a Dark Gem and Dragon Egg above Sgt. Byrd in Dragon Village with a well-timed `Double Jump` up to one of the wooden platforms. It's a bit finicky and requires fairly specific timing on when to do the second jump (I personally find it easier if I pull back on the control stick briefly right as I do the second jump) but isn't too hard. Only in medium because it's not free, and even I sometimes take a full minute of attempts to get it.
+## [Molten Mount Glideless Entry](https://www.youtube.com/watch?v=5I9uAt4p8Eg)
+**Difficulty**: medium
+
+With a very delayed `Double Jump`, you can skip needing `Glide` to get into Molten Mount via Stormy Beach. A bit tight and has easy risk of death if failed, so it's in medium.
 ## [Fire Breath Idle Animation](https://www.youtube.com/watch?v=kCOL-5O1WBY)
 **Difficulty**: other
 
