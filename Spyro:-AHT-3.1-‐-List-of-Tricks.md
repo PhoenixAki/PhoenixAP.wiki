@@ -13,10 +13,22 @@ AHT AP supports a variety of "tricks", which in this context refers to alternati
 **Other**: Any trick that didn't otherwise fit neatly into one of the other categories. This mostly refers to things that may be easy/medium/hard but notably tedious or time-consuming to do (such as potentially waiting multiple minutes for a specific idle animation), or require even more specialized knowledge about the game and its movement than the things in the "Hard" preset.
 
 # List of Tricks
+## [Dark Mine Death Abuse](https://www.youtube.com/watch?v=eEkq9nWReNU)
+**Difficulty**: easy
+
+You can skip needing `Wall Kick` to get to the green pole spin area of Dark Mine by double jumping up towards Zoe (she is above the `Wall Kick` point), letting her zap you, and then death abusing. You will respawn next to her :)
+## [Early Coastal Remains Egg](https://www.youtube.com/watch?v=dEMwyClofgg)
+**Difficulty**: easy
+
+This enables getting the dragon egg in southern Coastal Remains using only `Double Jump`. Default logic expects you to break the nearby Dark Gem (via cannon area) and then glide over, or glide over from the nearby Light Gem (via water breath platform). To skip all that, you can just `Double Jump` up the side of the platforms sticking out of the water to get up there.
 ## [Glide Above Elder Astor](https://www.youtube.com/watch?v=dw_9ODP27o8)
 **Difficulty**: easy
 
 After you break the Dark Gem above Elder Astor in Ice Citadel, normally you get stuck next to him unless you have `Wall Kick`. You can bypass the requirement for `Wall Kick` by instead teleporting out through either of the 2 pause menu patches, returning to Ice Citadel, and gliding down the pit to land above the `Wall Kick` spot.
+## [Ice Citadel Platform Jump](https://www.youtube.com/watch?v=CJ24VqrxrgY)
+**Difficulty**: easy
+
+This lets you get to the upper part of Ice Citadel's courtyard, and potentially the hallway after, without `Double Jump`. The only tricky part is jumping from the vertical elevator platform over to the upper courtyard ledge, which you can just barely reach and have Spyro ledge grab and climb up onto. A kind of tight single jump, but not much danger to it, hence being marked as easy.
 ## [Shockwave Rock Monsters](https://www.youtube.com/watch?v=BLWVkzB59zM)
 **Difficulty**: easy
 
@@ -33,6 +45,10 @@ You can skip needing `Charge` to access a Dark Gem and Dragon Egg above Sgt. Byr
 **Difficulty**: medium
 
 With a very delayed `Double Jump`, you can skip needing `Glide` to get into Molten Mount via Stormy Beach. A bit tight and has easy risk of death if failed, so it's in medium.
+## [Pre-production Dark Gem Breathless]()
+**Difficulty**: hard
+
+Pretty self-explanatory. There's 2 huge robo-gnorcs guarding this Dark Gem. Default logic expects you to have ice breath (to freeze them) or the ability to kill them. It's possible to ignore them and break the Dark Gem anyways, but you are virtually guaranteed to take at least 2-3 hits of damage doing so, making this a high risk of death trick.
 ## [Fire Breath Idle Animation](https://www.youtube.com/watch?v=kCOL-5O1WBY)
 **Difficulty**: other
 
