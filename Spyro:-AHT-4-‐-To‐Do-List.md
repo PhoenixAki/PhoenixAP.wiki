@@ -3,7 +3,7 @@
 
 ## v2.3
 ### Done in AHTDev Branch
-- Trick support! [See the wiki page here](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3.1-%E2%80%90-List-of-Tricks)
+- Trick support! [See the wiki page here](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3.1-%E2%80%90-List-of-Tricks). Work in progress as of 10/26, but the initial phase of trick support should be done getting entered in within a few days.
 - `minigame_checks` has replaced `vanilla_minigame_rewards` and allows for customizing each type of minigame to either normal, easy only, or disabled.
 - Fixed a client memory access error that would occur if connecting to an AP room that is password protected.
 - `disguise_shop_items` has replaced `hide_shop_item_names` and allows for more disguising of shop items. Can now individually hide the item name, the receiving player's name, and force all items to use the same 3D model (lockpick).
@@ -23,9 +23,6 @@
 - Removed some code that forced a diverse selection process for Shinies, because the code doing it was refactored and it wasn't a justifiable edge case to carve out in the new code.
 
 ### To Be Done or Researched
-- Trick support:
-  - Would not include huge game-wide things like infinite jumps - would be limited to smaller things.
-  - Would include presets if there's enough variety in tricks to justify it as opposed to a single list entry for them all.
 - Lockpick and key ring expansions:
   - Per-level lockpicks i.e. having 3 "Dragon Village Lockpick" in the pool, 8 "Sunken Ruin Lockpick", etc. so that chests can come into logic sooner without needing all 52 of them. Could probably easily do per-realm lockpicks then as well?
   - Mod requirements to make this a reality: need the ability to add lockpicks that only work on chests in a specific level, and potentially a realm.
@@ -34,11 +31,11 @@
   - Mod requirements to make this a reality: ability to prevent Spyro from using cannons (on an individual basis, ideally) until the client allows it.
 - AP items that individually unlock boss lairs, light gem doors, and gadgets? Most likely a small minority of people would want this, but I don't see that as a reason not to do something, if it's not too much trouble. Would allow for extreme minimalism of the item pool, which people sometimes want.
   - Mod requirements to make this a reality: ability to unlock boss lairs, light gem doors, and gadgets on an individual basis as opposed to them being tied to collectible amounts.
-- Investigate if the mission menu text can be modified to reflect costs for Light Gem doors and other cost things.
+- Investigate if the mission menu text can be modified to reflect costs for Light Gem doors and other cost things. Definitely the lowest priority and importance of all these.
   - Mod requirements to make this a reality: ability for the client to set the requirement text values for whichever of these getss covered.
 
 - YAML presets?
-- Look into why the client generates a blank Spyro file in the logs folder.
+- Fake shop items that display seed info (a la Lego Star Wars TCS shop hints)?
 - Figure out how to properly exit out of the connection attempt if there's a game ID or game mod version issue.
 - Figure out how to run AP unit tests locally, possibly define project-level custom tests, and look into GitHub automatic tests.
 
