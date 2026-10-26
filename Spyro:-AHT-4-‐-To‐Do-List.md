@@ -3,12 +3,12 @@
 
 ## v2.3
 ### Done in AHTDev Branch
-- Support for a variety of logical tricks (currently only a few added with the base of the code for it all, more will come as more research is done, contribute in the Discord thread!)
+- Trick support! [See the wiki page here](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3.1-%E2%80%90-List-of-Tricks)
 - `minigame_checks` has replaced `vanilla_minigame_rewards` and allows for customizing each type of minigame to either normal, easy only, or disabled.
 - Fixed a client memory access error that would occur if connecting to an AP room that is password protected.
 - `disguise_shop_items` has replaced `hide_shop_item_names` and allows for more disguising of shop items. Can now individually hide the item name, the receiving player's name, and force all items to use the same 3D model (lockpick).
 - `item_bundles` allows for bundling Dark Gems, Light Gems, and Lockpicks so you get multiple at a time from AP items. Can set them to a maximum of 40, 100, and 52 respectively.
-- Ton of code refactoring, mostly related to client-side handling and processing of items and goals, but item creation during generation was also impacted a bit.
+- TON of code refactoring. Initially this was focused on client-side handling of of items and goals, but the item creation process was impacted a bit. Client logging was then updated (and fixed, it was not outputting it to a .txt file). Also, `/list_options` got a complete overhaul in its code, cutting out 150 lines of garbage code.
 - Breath bombs in the randomized shop now use their vanilla models. Before, they used the lockpick model.
 - DeathLink can now be toggled in the client, but only if it's enabled for that seed, using `/toggle_deathlink incoming` or `/toggle_deathlink outgoing`. In other words, if DeathLink was off in the YAML, it can't be turned on using this command, but if it was on in the YAML, it can be toggled off and on however many times as wanted for that seed.
 - In the event that a new save file is needed mid-seed, map icons on the new file will correctly reflect the status of that seed (i.e. previously checked icons will appear checked). Similarly, shop items that were already bought on the previous file will appear as bought on new files.
