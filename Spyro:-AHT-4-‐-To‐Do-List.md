@@ -4,6 +4,7 @@
 ## v2.3
 ### Done in AHTDev Branch
 - Trick support! [See the wiki page here](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3.1-%E2%80%90-List-of-Tricks). Work in progress as of 10/26, but the initial phase of trick support should be done getting entered in within a few days.
+  - This includes support for glitched logic on the tracker page. Things that are possible to do, but only through the usage of a trick you do not have enabled, will display as "glitched".
 - `minigame_checks` has replaced `vanilla_minigame_rewards` and allows for customizing each type of minigame to either normal, easy only, or disabled.
 - Fixed a client memory access error that would occur if connecting to an AP room that is password protected.
 - `disguise_shop_items` has replaced `hide_shop_item_names` and allows for more disguising of shop items. Can now individually hide the item name, the receiving player's name, and force all items to use the same 3D model (lockpick).
