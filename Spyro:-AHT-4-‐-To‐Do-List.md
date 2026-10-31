@@ -22,6 +22,7 @@
 - Fixed a small logic issue in Red's Lab. The first southeast room only required Charge even though (ice or electric) is also needed to kill the armored middle gnorc outside it.
 - Expanded "Breath Bombs" filler category into 4 individual items that can be toggled (the 4 types).
 - Removed some code that forced a diverse selection process for Shinies, because the code doing it was refactored and it wasn't a justifiable edge case to carve out in the new code.
+- Fixed a longstanding client shortcoming where game ID or mod version mismatches would not prevent the client from continuing to try to patch the game anyways. It should now properly prevent continuing until the client is disconnected and reconnected.
 
 ### To Be Done or Researched
 - Lock cannon access:
@@ -29,9 +30,6 @@
   - Mod requirements to make this a reality: ability to prevent Spyro from using cannons (on an individual basis, ideally) until the client allows it.
 - AP items that individually unlock boss lairs, light gem doors, and gadgets? Most likely a small minority of people would want this, but I don't see that as a reason not to do something, if it's not too much trouble. Would allow for extreme minimalism of the item pool, which people sometimes want.
   - Mod requirements to make this a reality: ability to unlock boss lairs, light gem doors, and gadgets on an individual basis as opposed to them being tied to collectible amounts.
-- Investigate if the mission menu text can be modified to reflect costs for Light Gem doors and other cost things. Definitely the lowest priority and importance of all these.
-  - Mod requirements to make this a reality: ability for the client to set the requirement text values for whichever of these getss covered.
-- Fixed a longstanding client shortcoming where game ID or mod version mismatches would not prevent the client from continuing to try to patch the game anyways. It should now properly prevent continuing until the client is disconnected and reconnected.
 
 - YAML presets?
 - Figure out how to run AP unit tests locally, possibly define project-level custom tests, and look into GitHub automatic tests.
