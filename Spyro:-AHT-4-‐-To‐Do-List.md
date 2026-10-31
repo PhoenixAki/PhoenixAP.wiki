@@ -34,10 +34,9 @@
   - Mod requirements to make this a reality: ability to unlock boss lairs, light gem doors, and gadgets on an individual basis as opposed to them being tied to collectible amounts.
 - Investigate if the mission menu text can be modified to reflect costs for Light Gem doors and other cost things. Definitely the lowest priority and importance of all these.
   - Mod requirements to make this a reality: ability for the client to set the requirement text values for whichever of these getss covered.
+- Fixed a longstanding client shortcoming where game ID or mod version mismatches would not prevent the client from continuing to try to patch the game anyways. It should now properly prevent continuing until the client is disconnected and reconnected.
 
 - YAML presets?
-- Fake shop items that display seed info (a la Lego Star Wars TCS shop hints)?
-- Figure out how to properly exit out of the connection attempt if there's a game ID or game mod version issue.
 - Figure out how to run AP unit tests locally, possibly define project-level custom tests, and look into GitHub automatic tests.
 
 ## Some Point in the Future
