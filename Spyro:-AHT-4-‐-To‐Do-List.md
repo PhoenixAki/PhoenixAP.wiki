@@ -16,7 +16,7 @@
 - A few parts of the generator and client had Cloudy Domain appear before Sunken Ruins, even though the vanilla game refers to Sunken Ruins as the 2nd level in Lost Cities, before Cloudy Domain. This is now fixed, and makes extremely little practical impact.
   - The only notable one I can think of is that the tracker page in the client will now list Sunken Ruins locations before Cloudy Domain locations.
 - Logic now supports going directly from the MFt shop to the MFt Ball Gadget area without needing water or ice breath via Double Jumping up to the chest and then down to the Ball Gadget area.
-- `chest_keys` has replaced `key_rings`. It is a slightly generalized form which now allows for per-realm key rings too (e.g. "Dragon Kingdom Key Ring") which function equivalently to getting all key rings for that realm.
+- `chest_keys` has replaced `key_rings`. It is a slightly generalized form which now allows for per-realm key rings too (e.g. "Dragon Kingdom Key Ring") which function equivalently to getting all key rings for that realm. It also allowed for per-level lockpicks (e.g. "Dragon Village Lockpick") to make chests come into logic quicker while still being a lockpick-based system instead of key rings. OG lockpicks are renamed to "global lockpick" to differentiate now.
 - Fixed an extremely niche issue where, in the event no goals are enabled and auto_corrections forces Mecha-Red as goal, the client would not get the memo about it correctly. It should now work.
 - Fixed a few client memory errors that stemmed from not checking if the game is hooked onto before doing some startup and shutdown tasks.
 - Fixed a small logic issue in Red's Lab. The first southeast room only required Charge even though (ice or electric) is also needed to kill the armored middle gnorc outside it.
@@ -24,9 +24,6 @@
 - Removed some code that forced a diverse selection process for Shinies, because the code doing it was refactored and it wasn't a justifiable edge case to carve out in the new code.
 
 ### To Be Done or Researched
-- Lockpick and key ring expansions:
-  - Per-level lockpicks i.e. having 3 "Dragon Village Lockpick" in the pool, 8 "Sunken Ruin Lockpick", etc. so that chests can come into logic sooner without needing all 52 of them. Could probably easily do per-realm lockpicks then as well?
-  - Mod requirements to make this a reality: need the ability to add lockpicks that only work on chests in a specific level, and potentially a realm.
 - Lock cannon access:
   - Would require brief bit of research to see how many cannons there are and where, to determine if individual cannon unlocks would be best, or full levels at a time. Could then lock gems and some items behind cannon unlocks.
   - Mod requirements to make this a reality: ability to prevent Spyro from using cannons (on an individual basis, ideally) until the client allows it.
