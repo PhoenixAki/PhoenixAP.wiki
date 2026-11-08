@@ -3,6 +3,8 @@
 
 ## v2.3
 ### Done in AHTDev Branch
+- Added support for random choices to a variety of options that didn't have it before, and tweaked how some do their randomness.
+- Added 11 YAML presets (can be found in Players -> Templates -> Presets after generating template options). Not just a few, but not overkill either, just enough to give a decent variety of runs that can be started with.
 - Trick support! [See the wiki page here](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-3.1-%E2%80%90-List-of-Tricks). 31 tricks are supported right out of the gate here, was not at all expecting that many to come up but woo!
   - This includes support for glitched logic on the tracker page. Things that are possible to do, but only through the usage of a trick you do not have enabled, will display as "glitched".
 - The 6 YAML options that decided the min and max of the random cost ranges have now been condensed into a single option called `random_costs` to save a ton of space and repetition in the YAML. Only downside is that this type of option always sorts the settings alphabetically, so max appears before min for each, out of my control.
@@ -31,12 +33,6 @@
 - Removed some code that forced a diverse selection process for Shinies, because the code doing it was refactored and it wasn't a justifiable edge case to carve out in the new code.
 - Fixed a longstanding client shortcoming where game ID or mod version mismatches would not prevent the client from continuing to try to patch the game anyways. It should now properly prevent continuing until the client is disconnected and reconnected.
 
-### To Be Done or Researched
+## Some Point in the Future
 - AP items that individually unlock boss lairs, light gem doors, and gadgets? Most likely a small minority of people would want this, but I don't see that as a reason not to do something, if it's not too much trouble. Would allow for extreme minimalism of the item pool, which people sometimes want.
   - Mod requirements to make this a reality: ability to unlock boss lairs, light gem doors, and gadgets on an individual basis as opposed to them being tied to collectible amounts.
-
-- YAML presets?
-- Figure out how to run AP unit tests locally, possibly define project-level custom tests, and look into GitHub automatic tests.
-
-## Some Point in the Future
-***Empty***
