@@ -36,3 +36,4 @@
 ## Some Point in the Future
 - AP items that individually unlock boss lairs, light gem doors, and gadgets? Most likely a small minority of people would want this, but I don't see that as a reason not to do something, if it's not too much trouble. Would allow for extreme minimalism of the item pool, which people sometimes want.
   - Mod requirements to make this a reality: ability to unlock boss lairs, light gem doors, and gadgets on an individual basis as opposed to them being tied to collectible amounts.
+- Game Speed trap
