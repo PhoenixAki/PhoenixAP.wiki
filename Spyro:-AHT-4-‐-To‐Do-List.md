@@ -32,9 +32,6 @@
 - Fixed a longstanding client shortcoming where game ID or mod version mismatches would not prevent the client from continuing to try to patch the game anyways. It should now properly prevent continuing until the client is disconnected and reconnected.
 
 ### To Be Done or Researched
-- Lock cannon access:
-  - Would require brief bit of research to see how many cannons there are and where, to determine if individual cannon unlocks would be best, or full levels at a time. Could then lock gems and some items behind cannon unlocks.
-  - Mod requirements to make this a reality: ability to prevent Spyro from using cannons (on an individual basis, ideally) until the client allows it.
 - AP items that individually unlock boss lairs, light gem doors, and gadgets? Most likely a small minority of people would want this, but I don't see that as a reason not to do something, if it's not too much trouble. Would allow for extreme minimalism of the item pool, which people sometimes want.
   - Mod requirements to make this a reality: ability to unlock boss lairs, light gem doors, and gadgets on an individual basis as opposed to them being tied to collectible amounts.
 
