@@ -4,52 +4,29 @@
 AHT AP supports a variety of "tricks", which in this context refers to alternative ways to access parts of levels or complete checks which differ from default logic. Default logic strives to be as close to vanilla AHT logic as possible, with anything potentially non-traditional to the average player being instead supported as a trick. `enabled_tricks` lets you choose which tricks you want to be potentially part of your seed. You can also choose from a few presets which automatically enable a chunk of tricks together.
 
 # Preset Descriptions
-**Easy**: Things that are on the border of being reasonable for an average player to think to do, or things that are easy to do once with minimal risk of damage/death when knowing how. Generally doesn't require super precise movement.
+**Easy**: Things that are on the border of being reasonable for an average player to think to do, or things that are easy to do with minimal risk of damage/death when knowing how. Generally doesn't require super precise movement.
 
 **Medium**: Things that are more obscure, are a bit harder to do, or come at a risk of damage/death while attempting it. Most require more precise movement, or very lately delayed jumps/double jumps to cross bigger gaps.
 
-**Hard**: Fairly self-explanatory: things that are even harder to do, even to someone who knows exactly what they're doing.
+**Hard**: Fairly self-explanatory: things that are even harder to do, even to someone who knows exactly what they're doing, or have a high risk of damage/death.
 
-**Other**: Any trick that didn't otherwise fit neatly into one of the other categories. This mostly refers to things that may be easy/medium/hard but notably tedious or time-consuming to do (such as potentially waiting multiple minutes for a specific idle animation), or require even more specialized knowledge about the game and its movement than the things in the "Hard" preset.
-
-# List of Tricks
-## [Dark Mine Death Abuse](https://www.youtube.com/watch?v=eEkq9nWReNU)
-**Difficulty**: easy
-
-You can skip needing `Wall Kick` to get to the green pole spin area of Dark Mine by double jumping up towards Zoe (she is above the `Wall Kick` point), letting her zap you, and then death abusing. You will respawn next to her :)
-## [Early Coastal Remains Egg](https://www.youtube.com/watch?v=dEMwyClofgg)
-**Difficulty**: easy
-
-This enables getting the dragon egg in southern Coastal Remains using only `Double Jump`. Default logic expects you to break the nearby Dark Gem (via cannon area) and then glide over, or glide over from the nearby Light Gem (via water breath platform). To skip all that, you can just `Double Jump` up the side of the platforms sticking out of the water to get up there.
-## [Glide Above Elder Astor](https://www.youtube.com/watch?v=dw_9ODP27o8)
-**Difficulty**: easy
-
-After you break the Dark Gem above Elder Astor in Ice Citadel, normally you get stuck next to him unless you have `Wall Kick`. You can bypass the requirement for `Wall Kick` by instead teleporting out through either of the 2 pause menu patches, returning to Ice Citadel, and gliding down the pit to land above the `Wall Kick` spot.
-## [Ice Citadel Platform Jump](https://www.youtube.com/watch?v=CJ24VqrxrgY)
-**Difficulty**: easy
-
-This lets you get to the upper part of Ice Citadel's courtyard, and potentially the hallway after, without `Double Jump`. The only tricky part is jumping from the vertical elevator platform over to the upper courtyard ledge, which you can just barely reach and have Spyro ledge grab and climb up onto. A kind of tight single jump, but not much danger to it, hence being marked as easy.
-## [Shockwave Rock Monsters](https://www.youtube.com/watch?v=BLWVkzB59zM)
-**Difficulty**: easy
-
-If you have `Shockwave`, you can use a series of horn dives to knock the rock monsters in Molten Mount & Magma Falls Top away without needing `Charge`. If this trick is enabled, `Shockwave` becomes a progression item, instead of useful.
-## Toxic Rise Without Electric
-**Difficulty**: easy
-
-You can complete the entirety of the Toxic Rise room (the one with the rising statue) in Sunken Ruins without needing `Electric Breath`. You still need `Double Jump` and `Glide` even with this enabled. The strat is to `Double Jump` off the back of the electric platform to get to the lower perimeter, then maneuver over to the locked chest and `Double Jump` to the upper perimeter from on top of it. Then, you can just barely reach the 4 pole spin rods with `Double Jump` and `Glide` to horn dive the 4 switches.
-## [Dragon Village Skip Charge](https://www.youtube.com/watch?v=SvbU2QX8XQs)
-**Difficulty**: medium
-
-You can skip needing `Charge` to access a Dark Gem and Dragon Egg above Sgt. Byrd in Dragon Village with a well-timed `Double Jump` up to one of the wooden platforms. It's a bit finicky and requires fairly specific timing on when to do the second jump (I personally find it easier if I pull back on the control stick briefly right as I do the second jump) but isn't too hard. Only in medium because it's not free, and even I sometimes take a full minute of attempts to get it.
-## [Molten Mount Glideless Entry](https://www.youtube.com/watch?v=5I9uAt4p8Eg)
-**Difficulty**: medium
-
-With a very delayed `Double Jump`, you can skip needing `Glide` to get into Molten Mount via Stormy Beach. A bit tight and has easy risk of death if failed, so it's in medium.
-## [Pre-production Dark Gem Breathless]()
-**Difficulty**: hard
-
-Pretty self-explanatory. There's 2 huge robo-gnorcs guarding this Dark Gem. Default logic expects you to have ice or electric breath, to freeze or kill them. It's possible to ignore them and break the Dark Gem anyways, but you are virtually guaranteed to take at least 2-3 hits of damage doing so, making this a high risk of death trick.
-## [Fire Breath Idle Animation](https://www.youtube.com/watch?v=kCOL-5O1WBY)
-**Difficulty**: other
-
-If you wait long enough without moving Spyro or the camera, Spyro eventually does a fire breath idle animation. This animation has a hitbox like the real `Fire Breath`, meaning it can be used to satisfy requirements for Fire Breath. This trick enables completing all 22 firework checks, getting gems from all fireworks baskets, and flaming all of the boilers in Ice Citadel (and in turn, getting the reward from the Ice Princess).
+**Other**: Any trick that didn't otherwise fit neatly into one of the other categories. Currently, this only contains 1 trick, and may or may not get more added to it in the future.
+# Easy Tricks (all included in the "Easy" preset)
+## [CS Poleless Tree](https://www.youtube.com/watch?v=XOdtHoh4eVc&list=PLRvY8ADjsGp0&index=1)
+You can access almost all of the Elder's tree in CS with just Double Jump, by jumping off scenery below and then doing a somewhat precisely timed curved  Double Jump around the pole heading towards the side ledge.
+## [CS Chargeless Tree Ledge](https://www.youtube.com/watch?v=8zcXXhtVEt8&list=PLRvY8ADjsGp0&index=2)
+**NOTE**: this used to be supported in default logic, but is now housed in this trick.
+By using `Glide`, you can skip needing `Charge` to break open the breakable part of the Elder's tree in CS, granting access to the Dragon Egg and firework there.
+## [DF Swimless Light Gem](https://www.youtube.com/watch?v=Qdo2nsohlWc&list=PLRvY8ADjsGp0&index=3)
+This skips needing to have swim in order to get DF's Light Gem behind the semi-underwater chargeable wall by the Elder statue.
+## [CR Early Southern Egg](https://www.youtube.com/watch?v=dEMwyClofgg&list=PLRvY8ADjsGp0&index=4)
+**NOTE**: this used to be supported in default logic, but is now housed in this trick.
+By doing some slight `Double Jump` parkouring, you can get up onto the moving shells immediately upon access to the area, rather than needing to glide over from the Dark Gem nearby.
+## [CR Skip Pool Poles](https://www.youtube.com/watch?v=jpaDymKMTlw&list=PLRvY8ADjsGp0&index=5)
+This uses a moderately precise ledge grab to get up and over to Blink's area of CR early. This can be used to fill Otto's pool halfway using the second water wheel, which is actually enough for him to be satisfied and give you his Light Gem.
+## [SR Depths Skip Invincibility](https://www.youtube.com/watch?v=BNJgYlpS3nk&list=PLRvY8ADjsGp0&index=6)
+Similarly, this uses a ledge grab and some `Double Jump`ing to get up to the upper perimeter of The Depths in SR, which normally requires the invincibility gadget as well as `Wall Kick`.
+## [SR Fish Statue Jump](https://www.youtube.com/watch?v=jMPQjbA-X8Q&list=PLRvY8ADjsGp0&index=7)
+This one's pretty self explanatory: you can skip needing `Electric Breath` to progress past the fish statue room in SR by `Double Jump`ing up and off of one of the fish statue's tails.
+## [IC Glide Above Elder](https://www.youtube.com/watch?v=dw_9ODP27o8&list=PLRvY8ADjsGp0&index=8)
+Once you fall down the pit to Elder Astor, there's nothing stopping you (courtesy of `pause_menu_patch`) from teleporting back elsewhere, and then return to the bit, but this time you'll have control over Spyro's descent. 
