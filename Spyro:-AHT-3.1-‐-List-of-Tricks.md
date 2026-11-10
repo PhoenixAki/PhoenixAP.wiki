@@ -14,29 +14,40 @@ AHT AP supports a variety of "tricks", which in this context refers to alternati
 # Easy Tricks
 ## [CS Poleless Tree](https://www.youtube.com/watch?v=XOdtHoh4eVc&list=PLRvY8ADjsGp0&index=1)
 **Region Requirements**: The elder's tree in Crocovile Swamp.
+
 **Item Requirements**: `Double Jump` initially, then additionally `Glide`.
 ## [CS Chargeless Tree Ledge](https://www.youtube.com/watch?v=8zcXXhtVEt8&list=PLRvY8ADjsGp0&index=2)
 **Region Requirements**: The middle ledge of the elder's tree in Crocovile Swamp.
+
 **Item Requirements**: `Glide`.
+
 **NOTES**: this used to be supported in default logic, but is now housed in this trick. The ledge in question can also be reached using another trick below (Horn Dive Walls).
 ## [DF Swimless Light Gem](https://www.youtube.com/watch?v=Qdo2nsohlWc&list=PLRvY8ADjsGp0&index=3)
 **Region Requirements**: The elder statue in Dragonfly Falls.
+
 **Item Requirements**: `Charge`.
 ## [CR Early Southern Egg](https://www.youtube.com/watch?v=dEMwyClofgg&list=PLRvY8ADjsGp0&index=4)
 **Region Requirements**: The southern beach in Coastal Remains.
+
 **Item Requirements**: `Double Jump`.
 **NOTE**: this used to be supported in default logic, but is now housed in this trick.
 ## [CR Skip Pool Poles](https://www.youtube.com/watch?v=jpaDymKMTlw&list=PLRvY8ADjsGp0&index=5)
 **Region Requirements**: Otto's pool in Coastal Remains.
+
 **Item Requirements**: `Double Jump`.
+
 **NOTE**: This trick lets you get the Light Gem from Otto for filling his pool early, because he only actually checks if you've done the second water wheel, which is what this trick grants you access to.
 ## [SR Depths Skip Invincibility](https://www.youtube.com/watch?v=BNJgYlpS3nk&list=PLRvY8ADjsGp0&index=6)
 **Region Requirements**: The room with the hot wall kick pipes in Sunken Ruins (near The Depths shop pad).
+
 **Item Requirements**: `Double Jump`.
 ## [SR Fish Statue Jump](https://www.youtube.com/watch?v=jMPQjbA-X8Q&list=PLRvY8ADjsGp0&index=7)
 **Region Requirements**: The room with the spitting fish statues in Sunken Ruins.
+
 **Item Requirements**: `Double Jump`.
 ## [IC Glide Above Elder](https://www.youtube.com/watch?v=dw_9ODP27o8&list=PLRvY8ADjsGp0&index=8)
 **Region Requirements**: Elder Astor in Ice Citadel.
+
 **Item Requirements**: `Glide`.
+
 **NOTE**: This trick works regardless of which pause menu patch you have active, since this trick only requires you to be able to teleport out of Elder Astor's pit, and both patches let you do this.
