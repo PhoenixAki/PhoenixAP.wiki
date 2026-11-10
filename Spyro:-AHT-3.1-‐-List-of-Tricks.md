@@ -1,9 +1,11 @@
 # TRICKS ARE NOT SUPPORTED YET UNTIL v2.3 IS RELEASED. This page only exists because there is no way to create a Wiki page but have it be hidden, and I wanted to create this page and its contents now while I'm doing v2.3 dev work.
 
 # Trick Support
-AHT AP supports a variety of "tricks", which in this context refers to alternative ways to access parts of levels or complete checks which differ from default logic. Default logic strives to be as close to vanilla AHT logic as possible, with anything potentially non-traditional to the average player being instead supported as a trick. `enabled_tricks` lets you choose which tricks you want to be potentially part of your seed. You can also choose from a few presets which automatically enable a chunk of tricks together. Enter the names into your YAML **exactly as shown below**.
+AHT AP supports a variety of "tricks", which means alternative ways to access parts of levels or complete checks which differ from default logic. Default logic strives to be as close to vanilla AHT logic as possible, with anything potentially non-traditional to the average player being instead supported as a trick. `enabled_tricks` lets you choose which tricks you want to be potentially part of your seed. You can also choose from a few presets which automatically enable a number of tricks together. Enter their names into your YAML **exactly as shown below**.
 
-# Preset Descriptions
+Each trick listed below links to a video of me performing it in-game. I also include **Region Requirements**, which means what part of the game you need access to, and **Item Requirements**, which are what AP items/abilities you need to fully do the trick. Note that items needed to get to that region are not listed. For example, if you need `Double Jump` + `Glide` to get to a trick's region, I do not list `Double Jump` + `Glide` as item requirements, since it's implied that you need them.
+
+# Presets
 **Easy**: Things that are on the border of being reasonable for an average player to think to do, or things that are easy to do with minimal risk of damage/death when knowing how. Generally doesn't require super precise movement.
 
 **Medium**: Things that are more obscure, are a bit harder to do, or come at a risk of damage/death while attempting it. Most require more precise movement, or very lately delayed jumps/double jumps to cross bigger gaps.
@@ -73,6 +75,12 @@ AHT AP supports a variety of "tricks", which in this context refers to alternati
 **Item Requirements**: `Electric Breath`.
 
 **NOTES**: The huge robo-gnorc guarding the final door in the entry pathway is not able to be killed in this way.
+## [Horn Dive Walls](https://www.youtube.com/watch?v=zodVxFu5eu8&list=PLRvY8ADjsGp0&index=14)
+**Region Requirements**: Any chargeable wall or similar object in the game. Too many to list here, a full list can be found [here](https://docs.google.com/spreadsheets/d/1WGSlYAhX_53WizMnT3W_E0IsA6gUXjA7jwk8fVgagCU/edit?usp=sharing). There are 24 currently supported in this trick.
+
+**Item Requirements**: `Double Jump` for all but 4. The remaining 4 need `Shockwave`.
+
+**NOTE**: Due to a few of the walls needing `Shockwave`, if this trick is enabled, `Shockwave` becomes a progression item instead of useful, because of becoming logically relevant.
 # Medium Tricks
 ## [DV Byrd Ledge Chargeless](https://www.youtube.com/watch?v=SvbU2QX8XQs&list=PLRvY8ADjsGp0&index=14)
 **Region Requirements**: Sgt. Byrd's area of Dragon Village.
@@ -87,60 +95,72 @@ AHT AP supports a variety of "tricks", which in this context refers to alternati
 
 **Item Requirements**: Nothing for the first 2 pits, `Double Jump` for the second 2 pits. This trick skips needing `Double Jump` for the first 2 pits and `Double Jump` + `Glide` for the second 2.
 ## [SR Toxic Rise Without Electric](https://www.youtube.com/watch?v=YOwc32lQKJk&list=PLRvY8ADjsGp0&index=17)
-**Region Requirements**: 
+**Region Requirements**: The room with the rising statue in Sunken Ruins.
 
-**Item Requirements**: 
+**Item Requirements**: `Double Jump` to get to the upper perimeter of the room, then `Double Jump` + `Pole Spin` + `Glide` to traverse the upper perimeter to hit the switches.
 ## [SR Depths Skip Poles](https://www.youtube.com/watch?v=HiIsqjZDKHA&list=PLRvY8ADjsGp0&index=18)
-**Region Requirements**: 
+**Region Requirements**: The first of the 2 rooms connected by an acid tunnel in Sunken Ruins.
 
-**Item Requirements**: 
+**Item Requirements**: `Glide`.
+
+**NOTE**: In the video above, I demonstrate that there are 2 ways to cross the first gap. From the ground is tighter but doable, but it can be made easier by gliding over from on top of the wall light.
 ## [MM Glideless Entry](https://www.youtube.com/watch?v=5I9uAt4p8Eg&list=PLRvY8ADjsGp0&index=19)
-**Region Requirements**: 
+**Region Requirements**: The entrance to Molten Mount, from the Stormy Beach end.
 
-**Item Requirements**: 
+**Item Requirements**: Nothing.
 ## [Shockwave Rock Monsters](https://www.youtube.com/watch?v=BLWVkzB59zM&list=PLRvY8ADjsGp0&index=20)
-**Region Requirements**: 
+**Region Requirements**: Molten Mount for the 4 rock monsters terrorizing Teena, and Magma Falls Top for an additional rock monster blocking your path.
 
-**Item Requirements**: 
+**Item Requirements**: `Double Jump` + `Shockwave`.
+
+**NOTE**: When this trick is enabled, `Shockwave` becomes a progression item instead of useful, because of becoming logically relevant.
 ## [RL Skip Southeast Lasers](https://www.youtube.com/watch?v=yXnshO_IvVQ&list=PLRvY8ADjsGp0&index=21)
-**Region Requirements**: 
+**Region Requirements**: The southeast room in Red's Lab with a Dragon Egg behind lasers.
 
-**Item Requirements**: 
+**Item Requirements**: Nothing.
 ## [RL Skip Northwest Glide](https://www.youtube.com/watch?v=K5jBj9OOW5M&list=PLRvY8ADjsGp0&index=22)
-**Region Requirements**: 
+**Region Requirements**: The first northwest room in Red's Lab with the 2 vertically moving pistons.
 
-**Item Requirements**: 
+**Item Requirements**: `Double Jump`.
 # Hard Tricks
 ## [CD Skip Wing Shield](https://www.youtube.com/watch?v=_LwtKI0JMu4&list=PLRvY8ADjsGp0&index=23)
-**Region Requirements**: 
+**Region Requirements**: Areas of Cloudy Domain with Balloon Gnorcs (after the elder's house, and on the northwest path).
 
-**Item Requirements**: 
+**Item Requirements**: Varies slightly per area, but `Double Jump` + `Glide` are the most important so you can glide around them.
 ## [CD Skip Raised Platforms](https://www.youtube.com/watch?v=E9SJeZJWRb4&list=PLRvY8ADjsGp0&index=24)
-**Region Requirements**: 
+**Region Requirements**: The elder's house in Cloudy Domain.
 
-**Item Requirements**: 
+**Item Requirements**: `Double Jump` + `Glide`.
 ## [IC Skip Supercharge Stairs](https://www.youtube.com/watch?v=ypifK89koH0&list=PLRvY8ADjsGp0&index=25)
-**Region Requirements**: 
+**Region Requirements**: Ice Citadel across from Sgt. Byrd.
 
-**Item Requirements**: 
+**Item Requirements**: `Double Jump`.
+
+**NOTE**: This trick is doable without `Double Jump` technically, but I ruled it as too difficult and tedious. Even with `Double Jump`, this trick requires very specific movement to do (watch my controller view) and starting with `Double Jump` makes this far more doable since you can get halfway up right away.
 ## [Horn Dive Rock Monsters](https://www.youtube.com/watch?v=M6d5YKU_DZU&list=PLRvY8ADjsGp0&index=26)
-**Region Requirements**: 
+**Region Requirements**: Molten Mount for the 4 rock monsters terrorizing Teena, and Magma Falls Top for an additional rock monster blocking your path.
 
-**Item Requirements**: 
+**Item Requirements**: `Double Jump`.
 ## [RL Northeast Dark Gem Breathless](https://www.youtube.com/watch?v=9M2hiSdVOss&list=PLRvY8ADjsGp0&index=27)
-**Region Requirements**: 
+**Region Requirements**: The northeast Dark Gem in Red's Lab (near the "Pre-production" shop).
 
-**Item Requirements**: 
+**Item Requirements**: `Double Jump`.
 ## [RL Skip Northeast Invincibility](https://www.youtube.com/watch?v=xj4SQpRO1xw&list=PLRvY8ADjsGp0&index=28)
-**Region Requirements**: 
+**Region Requirements**: The northeast room with the conveyor belt in Red's Lab.
 
-**Item Requirements**: 
+**Item Requirements**: Nothing.
+
+**NOTE**: My video demonstrates that the intended way to do this trick is by `Double Jump`ing over the lasers by using the sloped walls to give him a bit more height. It can also be done, as shown at the last set of lasers, by damage abusing and using invincibility frames to go through the lasers, but you don't have enough Sparx hit points for this unless you have the `Health Unit+` item, which is not always an AP item. Thus, this trick never expects the damage abusing strategy.
 ## [RL Entry Shockwave Switches](https://www.youtube.com/watch?v=FFk4opNYRHQ&list=PLRvY8ADjsGp0&index=29)
-**Region Requirements**: 
+**Region Requirements**: The final room in Red's Lab's entryway, with the 4 chargeable switches.
 
-**Item Requirements**: 
+**Item Requirements**: `Shockwave`.
+
+**NOTE**: This is what I would personally call the hardest trick currently supported. The timer is VERY tight on this and you will probably need a number of attempts to figure out exactly how far away you can get away with being from the switches. The shockwave's radius goes a lot further than its visual effect implies.
 # Other Tricks
 ## [Fire Breath Idle Animation](https://www.youtube.com/watch?v=kCOL-5O1WBY&list=PLRvY8ADjsGp0&index=31)
-**Region Requirements**: 
+**Region Requirements**: Any area with a firework in the game (22 total, too many too list).
 
-**Item Requirements**: 
+**Item Requirements**: Nothing.
+
+**NOTE**: This is mostly added as a joke lol. If you like pushing randomizers to their limit on what you can technically do, this is the trick for you, but be prepared to be waiting upwards of 5 minutes for the right idle animation to play. My video gets it faster because I have a hotkey for disabling frame limit on Dolphin.
