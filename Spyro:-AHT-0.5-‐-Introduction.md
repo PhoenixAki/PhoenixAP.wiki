@@ -18,7 +18,7 @@ AHT AP is a result of many contributions on the .apworld side and game modding s
 - Page 4: [To-Do List](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-4-%E2%80%90-To%E2%80%90Do-List)
 
 # Supported Game Versions
-AHT AP supports only the **GameCube** version of AHT. As of v2.2, both the NTSC (ID G5SE74) and PAL (ID G5SP7D) regions are supported. 
+AHT AP supports only the **GameCube** version of AHT. As of v2.2, both the NTSC (ID G5SE7D) and PAL (ID G5SP7D) regions are supported. 
 
 # AHT AP Overview & Terminology 101
 AHT AP supports randomizing every major aspect of AHT. For those new to Archipelago, "randomizing" in this context means changing the reward for various in-game things to be not what it normally would be. For example, if you break a Dark Gem while playing AHT AP, you may get a Dark Gem back, but you could instead get a Light Gem, you could unlock the ability to glide, or if you're randomizing multiple games together, you could get an item for a different game. Archipelago uses the term "location" to refer to things you can do in-game that result in an item being rewarded. A list of definitions for other common AP terms can be found [here](https://archipelago.gg/glossary/en/).
@@ -35,12 +35,14 @@ AHT AP supports the following as randomizable items:
 - Dark Gems & Light Gems
 - The 4 breaths (Fire, Electric, Water, and Ice)
 - The 3 base movement abilities (Swim, Glide, and Charge)
-- Lockpicks or "key rings", custom items which unlock all chests in a level.
+- Multiple ways to open locked chests, ranging from vanilla styled lockpicks to "key rings" which each unlock all chests in a given part of the game.
 - Butterfly Jar, Double Gems, +1 Sparx health, and Shockwave, if the shop is randomized.
 - Access Cards, which each grant access to one of the 4 realms.
+- Items which unlock the ability to teleport to a specific remote shop pad.
+- An item which unlocks the ability to use cannons.
 - A variety of options for "junk" which are items that don't help with overall game progression. This comes in 2 forms:
-  - "Filler" items (neutral-to-positive effects): Dragon Eggs, Fire/Electric/Water/Ice bombs, Gem Packs (gain random amount of gems), and "shinies" which do nothing but have humorous names.
-  - "Trap" items (neutral-to-negative effects): Spam Call (temporarily forces Moneybags dialogue + music over the game), Reverse Controls (reverses X and Y axis of control sticks), Gem Tax (lose random amount of gems), and Damage Sparx.
+  - "Filler" items (neutral-to-positive effects): Dragon Eggs, Fire/Electric/Water/Ice bombs, Gem Packs (gain random amount of gems), and "Shinies" which do nothing but have humorous names.
+  - "Trap" items (neutral-to-negative effects): Spam Call (temporarily forces Moneybags dialogue + music over the game), Reverse Controls (reverses X and Y axis of control sticks), Gem Tax (lose random amount of gems), Damage Sparx (take 1 hit of damage), and Bounce (the character model bounces).
 
 The above lists are not necessarily exhaustive, and some locations/items are only randomized when certain settings are enabled.
 
@@ -57,11 +59,17 @@ If UT is installed, in-game maps will have small square icons on them that visua
 ### Pause Menu Gem Data
 If UT is installed, and you have the shop randomized, the pause menu will include information about how many gems are available to you currently, and how many you need to be on pace with your settings.
 ## Custom Client Commands
-### /check_goal
+### `/add_item item_name amount`
+Adds `amount` of `item_name` to your game state. `item_name` can be `dark_gem`, `light_gem`, `global_lockpick`, or `gems`. This command is mostly useful if recovering a lost save file. The first 3 things should resync automatically, but `gems` will always need to be manually re-added.
+### `/check_goal`
 Details current progress towards all enabled goal(s).
-### /reset_client
-Forcibly reconnects the client.
-### /add_item
-A debugging and file recovery command which lets you cheat in a number of dark gems, light gems, lockpicks, or gems to your game.
-### /list_options
+### `/console_testing`
+**Intended only for developer testing use.** Toggles whether console-sent items should be re-synced to the game state like normal items.
+### `/costs`
+Displays all costs for boss lairs, light gem doors, and gadgets.
+### `/list_options`
 Lists all settings for this seed, based on the data you provided when generating it.
+### `/toggle_notifications type`
+Notifications as a whole can be turned off/on in the pause menu. This command gives more control over displaying specific types of notifications. `type` can be either `hints` (for hint notifications) or `self_sent` (for items you send to yourself i.e. a solo seed). This command does not remove any already-queued notifications.
+### `/toggle_deathlink type`
+If DeathLink is enabled for this seed via YAML, this command can be used to temporarily turn it off (or back on again after). Many players have buyer's remorse with DeathLink, so this exists to help with that :) `type` can be `incoming` (toggles killing Spyro when another player sends a DeathLink) or `outgoing` (toggles whether to send DeathLinks when you die in AHT).
