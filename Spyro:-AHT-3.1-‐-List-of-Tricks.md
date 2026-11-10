@@ -52,38 +52,40 @@ AHT AP supports a variety of "tricks", which in this context refers to alternati
 
 **NOTE**: This trick works regardless of which pause menu patch you have active, since this trick only requires you to be able to teleport out of Elder Astor's pit, and both patches let you do this.
 ## [IC Courtyard Platform Jump](https://www.youtube.com/watch?v=CJ24VqrxrgY&list=PLRvY8ADjsGp0&index=9)
-**Region Requirements**: 
+**Region Requirements**: The courtyard in Ice Citadel.
 
-**Item Requirements**: 
+**Item Requirements**: Nothing.
 ## [IC Skip Cannon](https://www.youtube.com/watch?v=MKgDsurH2-o&list=PLRvY8ADjsGp0&index=10)
-**Region Requirements**: 
+**Region Requirements**: The area with the cannon in Ice Citadel.
 
-**Item Requirements**: 
+**Item Requirements**: `Double Jump`.
 ## [DM Death Abuse](https://www.youtube.com/watch?v=eEkq9nWReNU&list=PLRvY8ADjsGp0&index=11)
-**Region Requirements**: 
+**Region Requirements**: The final room in Dark Mine which has the green pole spin things.
 
-**Item Requirements**: 
+**Item Requirements**: `Double Jump` to do the death abuse itself, and then `Pole Spin` + `Glide` (vanilla requirements) to get to anywhere else.
 ## [RL Skip Southeast Poles](https://www.youtube.com/watch?v=wifvC2SPesg&list=PLRvY8ADjsGp0&index=12)
-**Region Requirements**: 
+**Region Requirements**: The lower part of the first northeast room in Red's Laboratory.
 
-**Item Requirements**: 
+**Item Requirements**: `Double Jump`.
 ## [RL Electric Through Doors](https://www.youtube.com/watch?v=bbJGbp8xUmY&list=PLRvY8ADjsGp0&index=13)
-**Region Requirements**: 
+**Region Requirements**: A few doors throughout `Red's Laboratory`. Video only shows 1 as example.
 
-**Item Requirements**: 
+**Item Requirements**: `Electric Breath`.
+
+**NOTESS*: The huge robo-gnorc guarding the final door in the entry pathway is not able to be killed in this way.
 # Medium Tricks
 ## [DV Byrd Ledge Chargeless](https://www.youtube.com/watch?v=SvbU2QX8XQs&list=PLRvY8ADjsGp0&index=14)
-**Region Requirements**: 
+**Region Requirements**: Sgt. Byrd's area of Dragon Village.
 
-**Item Requirements**: 
+**Item Requirements**: `Double Jump`.
 ## [DF Cove Light Gem Glide](https://www.youtube.com/watch?v=Ga1gKh58Ezo&list=PLRvY8ADjsGp0&index=15)
-**Region Requirements**: 
+**Region Requirements**: The end of the cove in `Draonfly Falls`.
 
-**Item Requirements**: 
+**Item Requirements**: `Glide`.
 ## [CR Muddy Pits](https://www.youtube.com/watch?v=cvv4xCo92-E&list=PLRvY8ADjsGp0&index=16)
-**Region Requirements**: 
+**Region Requirements**: `Coastal Remains`, either on the entry end or the Cloudy Domain end.
 
-**Item Requirements**: 
+**Item Requirements**: Nothing for the first 2 pits, `Double Jump` for the second 2 pits. This trick skips needing `Double Jump` for the first 2 pits and `Double Jump` + `Glide` for the second 2.
 ## [SR Toxic Rise Without Electric](https://www.youtube.com/watch?v=YOwc32lQKJk&list=PLRvY8ADjsGp0&index=17)
 **Region Requirements**: 
 
