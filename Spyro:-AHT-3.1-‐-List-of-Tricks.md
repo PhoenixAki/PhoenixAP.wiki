@@ -72,7 +72,7 @@ AHT AP supports a variety of "tricks", which in this context refers to alternati
 
 **Item Requirements**: `Electric Breath`.
 
-**NOTESS*: The huge robo-gnorc guarding the final door in the entry pathway is not able to be killed in this way.
+**NOTES**: The huge robo-gnorc guarding the final door in the entry pathway is not able to be killed in this way.
 # Medium Tricks
 ## [DV Byrd Ledge Chargeless](https://www.youtube.com/watch?v=SvbU2QX8XQs&list=PLRvY8ADjsGp0&index=14)
 **Region Requirements**: Sgt. Byrd's area of Dragon Village.
