@@ -51,89 +51,94 @@ AHT AP supports a variety of "tricks", which in this context refers to alternati
 **Item Requirements**: `Glide`.
 
 **NOTE**: This trick works regardless of which pause menu patch you have active, since this trick only requires you to be able to teleport out of Elder Astor's pit, and both patches let you do this.
-## [IC Courtyard Platform Jump]()
+## [IC Courtyard Platform Jump](https://www.youtube.com/watch?v=CJ24VqrxrgY&list=PLRvY8ADjsGp0&index=9)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [IC Skip Cannon]()
+## [IC Skip Cannon](https://www.youtube.com/watch?v=MKgDsurH2-o&list=PLRvY8ADjsGp0&index=10)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [DM Death Abuse]()
+## [DM Death Abuse](https://www.youtube.com/watch?v=eEkq9nWReNU&list=PLRvY8ADjsGp0&index=11)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [RL Skip Southeast Poles]()
+## [RL Skip Southeast Poles](https://www.youtube.com/watch?v=wifvC2SPesg&list=PLRvY8ADjsGp0&index=12)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [RL Electric Through Doors]()
+## [RL Electric Through Doors](https://www.youtube.com/watch?v=bbJGbp8xUmY&list=PLRvY8ADjsGp0&index=13)
 **Region Requirements**: 
 
 **Item Requirements**: 
 # Medium Tricks
-## [DV Byrd Ledge Chargeless]()
+## [DV Byrd Ledge Chargeless](https://www.youtube.com/watch?v=SvbU2QX8XQs&list=PLRvY8ADjsGp0&index=14)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [DF Cove Light Gem Glide]()
+## [DF Cove Light Gem Glide](https://www.youtube.com/watch?v=Ga1gKh58Ezo&list=PLRvY8ADjsGp0&index=15)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [CR Muddy Pits]()
+## [CR Muddy Pits](https://www.youtube.com/watch?v=cvv4xCo92-E&list=PLRvY8ADjsGp0&index=16)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [SR Toxic Rise Without Electric]()
+## [SR Toxic Rise Without Electric](https://www.youtube.com/watch?v=YOwc32lQKJk&list=PLRvY8ADjsGp0&index=17)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [SR Depths Skip Poles]()
+## [SR Depths Skip Poles](https://www.youtube.com/watch?v=HiIsqjZDKHA&list=PLRvY8ADjsGp0&index=18)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [MM Glideless Entry]()
+## [MM Glideless Entry](https://www.youtube.com/watch?v=5I9uAt4p8Eg&list=PLRvY8ADjsGp0&index=19)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [Shockwave Rock Monsters]()
+## [Shockwave Rock Monsters](https://www.youtube.com/watch?v=BLWVkzB59zM&list=PLRvY8ADjsGp0&index=20)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [RL Skip Southeast Lasers]()
+## [RL Skip Southeast Lasers](https://www.youtube.com/watch?v=yXnshO_IvVQ&list=PLRvY8ADjsGp0&index=21)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [RL Skip Northwest Glide]()
+## [RL Skip Northwest Glide](https://www.youtube.com/watch?v=K5jBj9OOW5M&list=PLRvY8ADjsGp0&index=22)
 **Region Requirements**: 
 
 **Item Requirements**: 
 # Hard Tricks
-## [CD Skip Wing Shield]()
+## [CD Skip Wing Shield](https://www.youtube.com/watch?v=_LwtKI0JMu4&list=PLRvY8ADjsGp0&index=23)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [CD Skip Raised Platforms]()
+## [CD Skip Raised Platforms](https://www.youtube.com/watch?v=E9SJeZJWRb4&list=PLRvY8ADjsGp0&index=24)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [IC Skip Supercharge Stairs]()
+## [IC Skip Supercharge Stairs](https://www.youtube.com/watch?v=ypifK89koH0&list=PLRvY8ADjsGp0&index=25)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [Horn Dive Rock Monsters]()
+## [Horn Dive Rock Monsters](https://www.youtube.com/watch?v=M6d5YKU_DZU&list=PLRvY8ADjsGp0&index=26)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [Horn Dive Rock Monsters]()
+## [RL Northeast Dark Gem Breathless](https://www.youtube.com/watch?v=9M2hiSdVOss&list=PLRvY8ADjsGp0&index=27)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [Horn Dive Rock Monsters]()
+## [RL Skip Northeast Invincibility](https://www.youtube.com/watch?v=xj4SQpRO1xw&list=PLRvY8ADjsGp0&index=28)
 **Region Requirements**: 
 
 **Item Requirements**: 
-## [Horn Dive Rock Monsters]()
+## [RL Entry Shockwave Switches](https://www.youtube.com/watch?v=FFk4opNYRHQ&list=PLRvY8ADjsGp0&index=29)
+**Region Requirements**: 
+
+**Item Requirements**: 
+# Other Tricks
+## [Fire Breath Idle Animation](https://www.youtube.com/watch?v=kCOL-5O1WBY&list=PLRvY8ADjsGp0&index=31)
 **Region Requirements**: 
 
 **Item Requirements**: 
