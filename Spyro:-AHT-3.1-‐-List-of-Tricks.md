@@ -51,3 +51,89 @@ AHT AP supports a variety of "tricks", which in this context refers to alternati
 **Item Requirements**: `Glide`.
 
 **NOTE**: This trick works regardless of which pause menu patch you have active, since this trick only requires you to be able to teleport out of Elder Astor's pit, and both patches let you do this.
+## [IC Courtyard Platform Jump]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [IC Skip Cannon]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [DM Death Abuse]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [RL Skip Southeast Poles]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [RL Electric Through Doors]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+# Medium Tricks
+## [DV Byrd Ledge Chargeless]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [DF Cove Light Gem Glide]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [CR Muddy Pits]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [SR Toxic Rise Without Electric]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [SR Depths Skip Poles]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [MM Glideless Entry]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [Shockwave Rock Monsters]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [RL Skip Southeast Lasers]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [RL Skip Northwest Glide]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+# Hard Tricks
+## [CD Skip Wing Shield]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [CD Skip Raised Platforms]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [IC Skip Supercharge Stairs]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [Horn Dive Rock Monsters]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [Horn Dive Rock Monsters]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [Horn Dive Rock Monsters]()
+**Region Requirements**: 
+
+**Item Requirements**: 
+## [Horn Dive Rock Monsters]()
+**Region Requirements**: 
+
+**Item Requirements**: 
