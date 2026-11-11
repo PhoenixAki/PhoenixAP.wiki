@@ -1,7 +1,7 @@
 # AHT's Shop
 If you choose not to randomize AHT's shop, the shop will work like it does in the vanilla game. You'll be able to buy things for the same price as the vanilla game and each item will behave the same as it does then.
 
-If you decide to opt in to shop randomization, you have a series of new features that become relevant that chain off of it. It's a lot to take in at first, but it was all created to enhance the experience for those who like to maximize how much their randomizer games...well, randomize things 😅
+If you decide to opt in to shop randomization, you have a series of new features that become relevant that chain off of it. It's a lot to take in at first, but it was all created to enhance the experience for those who like to maximize how much their randomizer games...well, randomizes things 😅
 
 ## Shop Randomization
 If you enable shop randomization, shop items will be replaced with items placed by AP, either from AHT (if doing a solo random seed) or also items from other people's games, if playing a multiworld seed. This has a few effects:
@@ -17,7 +17,7 @@ Shop items have their prices determined using a system called "gem logic". There
 ## Shop Price Calculation
 This section details the shop price formula at a conceptual level. The actual formula is included at the bottom of the page, with an example. Note that regardless of settings, the first shop item is always free (this prevents a handful of restrictive start scenarios).
 
-The formula takes a summation of each category of gems, as weighted by `blink_gems`, `non_blink_enemies`, and `other_gems`. For example, because there are 20,203 gems in Blink minigames, `blink_gems` set to 50 would result in a value of 10101.5. The sum of doing this for all 3 options is then divided by the number of shop items you have (`shop_item_count`), and the resulting value is called your "base shop price".
+The formula takes a summation of each category of gems, as weighted by `blink_gems`, `non_blink_enemies`, and `other_gems`. For example, because there are 20,203 gems in Blink minigames, `blink_gems` set to 50 would result in a value of 10,101.5. The sum of doing this for all 3 options is then divided by the number of shop items you have (`shop_item_count`) minus 1, to account for the free first item, and the resulting value is called your "base shop price".
 
 If you have `shop_logic` set to unordered: each shop item will cost your base shop price, rounded down. Your seed will expect you to buy items from left to right (item 1, 2, etc.) as soon as you have access to enough gems to buy enough. For instance, keeping in mind the first item is always free, if each item cost 1,000 gems, you'd be expected to buy item 5 once you have access to 4,000 gems total. (1,000 for items 2, 3, 4, and then 5). This mode allows you to buy items against this order if you want, at risk of having to potentially grind for extra gems if you choose a suboptimal order.
 
@@ -28,7 +28,6 @@ If you have `shop_logic` set to ordered: each shop item will have an incrementin
 blink_gems_total = (20,023 - exclusions) * blink_gems%
 non_blink_enemies_total = 16,353 * non_blink_enemies%
 other_gems_total = (105,357 - exclusions) * other_gems%
-  If an individual minigame location is added to exclude_locations, their gems will be excluded from the above categories.
 gem_total = blink_gems_total + non_blink_enemies_total + other_gems_total
 base_shop_price = gem_total / (shop_item_count - 1)
 ```
