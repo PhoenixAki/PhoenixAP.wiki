@@ -49,18 +49,29 @@ Short answer: this should only be possible as a result of someone using `!collec
 More detail: progress towards goals is measured in terms of how many AHT locations of various types are completed. For instance, the AHT client tallies up how many Dark Gem locations are completed if Dark Gems are an enabled goal, and checks whether enough are done yet. When someone uses `!collect`, it results in locations in other games being completed on the player's behalf, which the AHT client sees as equivalent to if the AHT player did that location themselves. An example of this becoming a problem is to imagine that an AHT player has 1 Dragon Egg location left in order to goal. If someone else uses `!collect` and it results in at least 1 Dragon Egg location being completed, the AHT client will see it as no different to if the AHT player did it themselves, and thus it would consider the Dragon Egg goal done.
 
 ## Are there item groups?
-As of v2.2, the following item groups are supported (can also check in the client using `/item_groups`): Elder Abilities, Collectibles, Filler, Traps, Breaths, Abilities, Shop Items, Key Rings, Access Cards, and Shop Unlocks.
+As of v2.3, the following item groups are supported (can also check in the client using `/item_groups`):
+* Elder Abilities (Double Jump, Pole Spin, Wing Shield, Wall Kick)
+* Breaths (Fire Breath, Electric Breath, Water Breath, Ice Breath)
+* Abilities (Swim, Glide, Charge)
+* Key Rings (the 14 level-based Key Rings e.g. Dragon Village Key Ring)
+* Access Cards (Dragon Kingdom Access Card, Lost Cities Access Card, Icy Wilderness Access Card, Volcanic Isle Access Card)
+* Shop Items (Health Unit+, Butterly Jar, Double Gems, Shockwave, Global Lockpick, Global Lockpick Bundle, and the 14 per-level Lockpicks e.g. Crocovile Swamp Lockpick)
+* Collectibles (Dark Gem, Dark Gem Bundle, Light Gem, and Light Gem Bundle)
+* Shop Unlocks (the various shop unlocks enabled via `open_world_mode`)
+* Other Unlocks (currently only `Cannon Unlock`, more planned in the future)
+* Filler (Dragon Egg, Gem Pack, the 4 breath bombs, and all Shinies)
+* Traps (Spam Call, Reverse Controls, Damage Sparx, Gem Tax, and Bounce)
 
 ## How about location groups?
-As of v2.2, the following location groups are supported (can also check in the client using `/location_groups`):
-- 15 per-level groups (e.g. "Dragon Village", "Magma Falls Top")
-- "Starter Checks" & "Shop Items"
-- "All Bosses", "All Dark Gems", "All Dragon Eggs", "All Light Gems", "All Locked Chests", "All Fireworks", and "All Minigames"
-- Level-based and realm-based groups for Dark Gems, Dragon Eggs, Light Gems, Locked Chests, and Fireworks (e.g. "Crocovile Swamp Dark Gems", "Lost Cities Light Gems", "Icy Wilderness Fireworks", "Dark Mine Locked Chests", etc.)
-- NPC-based and realm-based minigame groups (e.g. Sgt. Byrd Minigames and "Dragon Kingdom Minigames")
+As of v2.3, 128 location groups are supported. A full list can be found in the client using `/location_groups`). Below is an overview:
+* 9 "All" groups. All Bosses, All Dark Gems, All Dragon Eggs, All Fireworks, All Gadgets, All Light Gem Doors, All Light gems, All Locked Chests, and All Minigames.
+* 4-7 groups for each level and realm. These groups cover most of the categories listed above, as well as catch-all groups for each level/realm. Examples: "Dragon Village", "Crocovile Swamp Dark Gems", "Dragonfly Falls Dragon Eggs", "Lost Cities Fireworks", "Dark Mine Light Gem Door", "Volcanic Isle Minigames".
+* "Starter Checks" and "Shop Items"
+* Groups for each type of minigame ("Blink Minigames", "Cannon Minigames", "Sparx Minigames", and "Sgt. Byrd Minigames"0
+* Groups for each type of gadget ("Ball Gadget", "Supercharge Gadget", and "Invincibility Gadget")
 
 ## What other features are planned? Can I suggest things?
-I'm always open to constructive feedback and suggestions! See [the to-do list page](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-4-%E2%80%90-To%E2%80%90Do-List) for a list of every feature I am currently considering adding to AHT AP in the future. Reach out to me, ideally over Discord through the [Archipelago Discord Server](https://discord.gg/8Z65BR2), if you want to talk to me directly (username `phoenixaki`). I usually ignore/reject random friend requests, so having the Archipelago server in common helps avoid that.
+I'm always open to constructive feedback and suggestions! See [the to-do list page](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-4-%E2%80%90-To%E2%80%90Do-List) for a list of every feature me and Ebbe are currently considering adding to AHT AP in the future. Reach out to me, ideally over Discord through the [Archipelago Discord Server](https://discord.gg/8Z65BR2), if you want to talk to me directly (username `phoenixaki`). I usually ignore/reject random friend requests, so having the Archipelago server in common helps avoid that.
 
 ## I think I found a bug!
 If you suspect there is a logic bug, or if you encounter any other issue, please refer to [this page](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-1.1-%E2%80%90-Reporting-Bugs) which details the information that is most helpful to me for bug reports.
