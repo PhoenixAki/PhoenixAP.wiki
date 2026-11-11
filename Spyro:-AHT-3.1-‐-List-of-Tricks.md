@@ -1,5 +1,3 @@
-# TRICKS ARE NOT SUPPORTED YET UNTIL v2.3 IS RELEASED. This page only exists because there is no way to create a Wiki page but have it be hidden, and I wanted to create this page and its contents now while I'm doing v2.3 dev work.
-
 # Trick Support
 AHT AP supports a variety of "tricks", which means alternative ways to access parts of levels or complete checks which differ from default logic. Default logic strives to be as close to vanilla AHT logic as possible, with anything potentially non-traditional to the average player being instead supported as a trick. `enabled_tricks` lets you choose which tricks you want to be potentially part of your seed. You can also choose from a few presets which automatically enable a number of tricks together. Enter their names into your YAML **exactly as shown below**.
 
