@@ -1,17 +1,21 @@
 # Setup Steps
 ## Required Software
 * A legally-obtained NTSC-U (ID G5SE7D) or PAL (ID G5SP7D) **GameCube** version of AHT.
-* The latest stable version of the [Dolphin emulator](https://dolphin-emu.org/download/). At the time of writing this, that is version 2609a. If a newer version is available, it will likely work fine with AHT AP, but it is safest to use the version mentioned here as it has been tested prior to updating this page.
-* The latest version of the [Archipelago launcher](https://github.com/ArchipelagoMW/Archipelago/releases/latest) At the time of writing this, that is version 0.6.7.
-* The latest version of AHT AP and its game mod. Both files can be found bundled with each release posted to this GitHub repo. [This link](https://github.com/seanstan95/PhoenixAP/releases/latest) will always point to the latest full non-prerelease version. `spyro_aht.apworld` is the APWorld file, while `NTSC_AR_Code_version_x_x` and `PAL_AR_Code_version_x_x` are the game mod versions for NTSC and PAL respectively.
-* [optional, but recommended] The latest version of [Universal Tracker (UT)](https://github.com/FarisTheAncient/Archipelago/releases/latest). See [here](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-0.5-%E2%80%90-Introduction#universal-tracker-support) for detail on what features UT brings to AHT AP.
+* The latest stable version of the [Dolphin emulator](https://dolphin-emu.org/download/). At the time of writing this, that is version 2609b. If a newer version is available, it will likely work fine with AHT AP, but it is safest to use the version mentioned here as it has been tested prior to updating this page.
+* The latest version of the [Archipelago launcher](https://github.com/ArchipelagoMW/Archipelago/releases/latest) At the time of writing this, that is version 0.6.8.
+* The latest version of AHT AP and its game mod. Both files can be found bundled with each release posted to this GitHub repo. [This link](https://github.com/seanstan95/PhoenixAP/releases/latest) will always point to the latest non pre-release update. `spyro_aht.apworld` is the APWorld file, while `NTSC_AR_Code_version_x_x` and `PAL_AR_Code_version_x_x` are the game mod versions for NTSC and PAL respectively.
+* [optional, but strongly recommended] The latest version of [Universal Tracker (UT)](https://github.com/FarisTheAncient/Archipelago/releases/latest). See [here](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-0.5-%E2%80%90-Introduction#universal-tracker-support) for detail on what features UT brings to AHT AP.
 
 ## Generating an AHT AP Seed
 1) Install `spyro_aht.apworld` by either double clicking it, or opening the launcher and selecting "Install APWorld" and selecting `spyro_aht.apworld`. Do similar with `tracker.apworld` if you opted to get Universal Tracker. If neither appear in the launcher after installing, fully restart the launcher.
-2) Click "Generate Template Options" in the launcher to create a `.YAML` file you. YAML files are how you specify settings for a seed, and can be edited as if they are a text file. Alternatively, each GitHub release of AHT AP includes a YAML with default values for each option.
-* **NOTE**: Do *not* use the built-in Archipelago Options Creator for AHT. The Options Creator does not support some of the types of options that AHT uses, so you will lose out on those options if you use it. Please instead edit your AHT YAML directly in a text editor of some sort.
+
+2) To prepare your YAML:
+  * 2a) Click "Generate Template Options" in the launcher to create a `.YAML` file. YAML files are how you specify settings for a seed, and can be edited as if they are a text file. Alternatively, each GitHub release of AHT AP includes a pre-generated YAML with the same default values.
+  * 2b) Alternatively, you can use the Archipelago launcher's "Options Creator" tool to generate a YAML with your preferred settings. I personally do not recommend this, as I do all of my development based on editing YAMLs as text files (which is what step 2a says). I have taken some steps to try to ensure AHT AP works with the Options Creator, but I personally recommend not using it.
+
 3) Place the YAML file into the `Players` folder in your Archipelago installation directory. Using myself as an example, this is `C:\Program Data\Archipelago\players`, but it may vary depending on operating system and where you installed Archipelago.
-4) Click "generate" in the Archipelago launcher, and it will attempt to generate a seed using the YAML file. If you have any issues, such as wrong formatting of your YAML or a problematic combination of settings, you may experience a generation failure. I have done my best to communicate the cause of such errors as clearly as I can. If successful, you will have a `.zip` file in the `output` folder of your Archipelago installation directory which contains your generated seed.
+
+4) Click "Generate" in the Archipelago launcher, and it will attempt to generate a seed using the YAML file. If you have any issues, such as wrong formatting of your YAML or a problematic combination of settings, you may experience a generation failure. I have done my best to communicate the cause of such errors as clearly as I can. If successful, you will have a `.zip` file in the `output` folder of your Archipelago installation directory which contains your generated seed.
 
 ## Hosting an AHT AP Seed
 In order to play an Archipelago seed, it must be hosted over a network so the AHT client can connect to it. You have 2 options for this:
@@ -28,15 +32,15 @@ In order to play an Archipelago seed, it must be hosted over a network so the AH
 2) Right click on "Spyro: A Hero's Tail" in the game list, and click `Properties`:
 - 2a) In the `AR Codes` tab, click `Add New Code` and create one called `AP` or similar. Copy and paste the contents of whichever game mod file you downloaded (NTSC or PAL). **Make sure you then check it in the list of AR codes so that it is enabled!**
 - 2b) [OPTIONAL, NTSC ONLY] AHT has an infamous "spinning" bug which forces Spyro to spin at frequently awkward times. If you want to fix this, set up a new AR code entry titled something like "fix spinning" and paste in the line `04059940 60000000`.
-- 2c) [OPTIONAL] In the `Game Config` tab, uncheck `Emulate Disc Speed`, which helps boost loading times.
+- 2c) [OPTIONAL] In the `Game Config` tab, uncheck `Emulate Disc Speed`. This helps boost loading times.
 
 ## Connecting to Your Seed
 0) Complete all above steps to generate and host a seed, as well as prepare Dolphin.
 1) Open "Spyro AHT Client" via the AP launcher, and start running AHT in Dolphin. You'll know if the game mod was installed correctly if the main menu has text specifying the game mod version and "Settings not initialized - Connect client".
-2) Once at the main menu, enter the server address in the text box at the top of the client. This will either be `archipelago.gg:xxxxx` or `localhost:xxxxx` most likely, depending on how you hosted the seed. After, click "connect". If successful, the game will say "Settings initialized."
+2) Once at the main menu, enter the server address in the text box at the top of the client. This will either be `archipelago.gg:xxxxx` or `localhost:xxxxx` most likely, depending on how you hosted the seed. After, click "connect". If successful, the game will say "Settings initialized." If not, the client should output what the problem is (such as an invalid game ID or a mismatch between client and game mod versions).
 3) If this is the first time for this seed, start a new game and begin playing! If returning to an existing seed, load the save you were using before.
 
-### **NOTE**: You must have the game at the title screen when you connect. After connection, the client will immediately try to determine whether you are in-game or not, and this will result in a "Cannot read memory" error if the game is not running at that point.
+### **NOTE**: You must have AHT running when you connect (ideally at the title screen, but technically can be earlier). You will run into a "Cannot read memory" error if you try to connect the client without the game running, since it tries to patch the game immediately upon connection.
 
 # Frequently Asked Questions (FAQ)
 ## I goaled early, what gives?
