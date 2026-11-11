@@ -2,60 +2,51 @@
 AHT AP offers the `auto_corrections` option, which has 3 settings.
 1) `halt`: generation will be halted if your YAML choices have incompatibilities in any way.
 2) `chaos`: generation will continue, even if a problem is identified. In nearly all problematic cases, this guarantees generation will fail. But because some issues that get auto-fixed don't *always* fail to generate, this option was introduced so that people can spam generate until a successful one, in such situations, if they want.
-3) `fix_minor`: minor YAML issues will be fixed. "Minor" is subjective, but in this context refers to fixes that can be reasonably deduced, or otherwise don't have a major impact on the seed.
-4) `fix_major`: All known YAML issues will be fixed, even if it results in a major impact on the seed.
+3) `fix_minor`: only minor YAML issues will be fixed. "Minor" is subjective, but in this context refers to fixes that can be reasonably deduced, or otherwise don't have a major impact on the seed.
+4) `fix_major`: All known YAML issues will be fixed, even if it results in a major impact on the seed. This currently only impacts a small number of issues, since most issues aren't that big a deal to fix.
 
 These options work in a hierarchy. In other words, if you have `fix_minor` selected, only fixes labelled as `minor` will happen. If you select `fix_major`, fixes labelled as `minor` will still happen, but `major` ones will as well. If a specific scenario has multiple fixes available, it will choose the one that matches your setting.
 
-# Fixes Per-Option
-## boss_goals
+# Fixes (and what options are relevant for each)
+## goals
 ### If none of your goal options are enabled:
-  - `major`: Mecha-Red will be added to `boss_goals` and become your only goal. This saves the seed from failure because there has to be *some* goal.
-### If you enter all 4 bosses as well as "Random"
-  - `minor`: "Random" will be removed from the list, as all 4 bosses are chosen already.
-## light_gems_goal
-### If `light_gems_goal` > 85 and `exclude_chest_items` has light gems excluded
-  - `minor`: `light_gems_goal` will be lowered by 15 to represent the 15 light gems checks that are now excluded.
-## dragon_eggs_goal
-### If `dragon_eggs_goal` > 64 and `exclude_chest_items` has dragon eggs excluded
-  - `minor`: `dragon_eggs_goal` will be lowered by 16 to represent the 16 dragon egg checks that are now excluded.
-## fireworks_goal
-### If you enable `fireworks_goal` but have `firework_checks` disabled:
-  - `minor`: `firework_checks` will be enabled.
-## shop_items_goal
-### If `shop_items_goal > shop_item_count`:
+  - `major`: Mecha-Red will be added to `boss_goals` and become your only goal.
+## `enabled_tricks`, `movement_randomization`, `starting_breaths`, `starting_realms`, `disguise_shop_items`, `easy_bosses`, `filler_items`, `trap_items`, `elders_goal`, and `boss_goal`
+### If "Random" is entered, but all options are already selected (meaning nothing to be randomly chosen):
+  - `minor`: Random choices will be skipped.
+## `auto_hinting`, `time_savers`, and `minigame_checks`
+### If a key is omitted from the YAML (for example, deleting the "Sgt. Byrd" entry for `minigame_checks`):
+  - `minor`: It will be assumed that key should be set to 0 (off).
+## `time_savers` and `open_world_mode`
+### If `Teleport Across Realms` in `time_savers` is disabled while `open_world_mode` is set to anything besides `vanilla`:
+  - `minor`: `Teleport Across Realms` will be turned on, because it is required to ensure no potential softlock situations when using `open_world_mode`.
+## `shop_randomization`, `movement_randomization`, and `starting_realms`
+### If your only starting realm is Icy Wilderness but you have `shop_randomization` off and no movement abilities randomized:
+  - `major`: Your starting realm will be changed to Dragon Kingdom, to avoid an impossible start to the seed.
+## `minigames_goal` and `minigame_checks`
+### If a minigame type is omitted from the YAML (for example, deleting the "Blink" entry):
+  - `minor`: It will be assumed that minigame type's goal should be set to 0 (meaning no goal requirement).
+### If a minigame type is partially or fully disabled while having its goal value set too high (for example, having a Blink goal value of 6 but having his Light Gem challenges disabled):
+  - `minor`: The goal value will be lowered to the highest acceptable value. In the Blink example, it'd be lowered to 4.
+## `firework_checks` and `fireworks_goal`
+### If `fireworks_goal` is nonzero but `firework_checks` is disabled:
+  - `minor`: `firework_checks` will be enabled, as this is required for `fireworks_goal` to be used.
+## `shop_items_goal` and `shop_item_checks`
+### If `shop_items_goal` is nonzero but `shop_randomization` is disabled:
+  - `minor`: `shop_items_goal` will be lowered to 0.
+  - `major`: `shop_randomization` will be enabled, which fundamentally changes the makeup of the seed.
+### If `shop_items_goal` is set too high for how many shop items there are:
   - `minor`: `shop_items_goal` will be lowered to match `shop_item_count`.
-### If `shop_items_goal > 0` but `shop_randomization` is disabled:
-  - `minor`: `shop_items_goal` will be disabled, to minimize impact on the seed.
-  - `major` `shop_randomization` will be enabled, having a large impact on the seed because this results in all other `shop_randomization`-related options becoming active as well.
-## elders_goal
-### If you enter all 4 elder NPCs as well as "Random"
-  - `minor`: "Random" will be removed from the list, as all 4 elders are chosen already.
-## minigames_goal
-### If "0", "1", etc. up to "8" are entered instead of 0, 1, etc. (strings instead of ints)
-  - `minor`: The string number will be converted to an int. "0" -> 0, "3" -> 3, etc.
-### If something besides 0-8, "random-off", or "random-on" is entered for a minigame type
-  - `minor`: That minigame will default to being off (entry will be replaced with 0).
-## filler_items
-### If `trap_percentage` is < 100 but `filler_items` is empty:
-  - `minor`: `Shinies` will be added to the filler list as your only filler item.
-## trap_items
-### If `trap_percentage` is > 0 but `trap_items` is empty:
-  - `minor`: `Spam Call` will be added to the trap list as your only trap item.
-## starting_breaths
-### If the list contains both "None" and at least one breath:
-  - `minor`: The "None" will be discarded.
-## starting_realms
-### If you start with only Icy Wilderness access and have `shop_randomization` disabled and no movement abilities randomized:
-  - `major`: Your starting realm will be changed to Dragon Kingdom. This saves the seed from high likelihood of failure due to restrictive starts with these settings.
-## boss_lair_door_cost_min, boss_lair_door_cost_max, light_gem_door_cost_min, light_gem_door_cost_max, gadget_cost_min, and gadget_cost_max
-### If the value of each pair's `min` is > than the `max`:
-  - `minor`: The `min` and `max` values will be swapped.
-## auto_hinting
-### If something other than "on", "off", or "random" was entered for any of the settings:
-  - `minor`: The setting will default to "off".
-## time_savers
-### If something other than "on", "off", or "random" was entered for any of the settings:
-  - `minor`: The setting will default to "off".
-### If `Teleport Across Realms` is "off" while using any form of `open_world_mode`:
-  - `minor`: `Teleport Across Realms` will be enabled as a preventative measure for potential softlocks from using open world mode without guaranteeing the ability to teleport to shops unlocked in other realms directly.
+## `item_bundles`
+### If an item bundle size is set too high:
+  - `minor`: That item bundle size will be lowered to the highest acceptable value. For example, setting Dark Gem bundle size to 60 will result in it being lowered to 40, as there are only 40 Dark Gems.
+## `light_gems_goal`, `dragon_eggs_goal`, `exclude_chest_items`, and `minigame_checks`
+### If `exclude_chest_items` is enabled but `light_gems_goal` or `dragon_eggs_goal` is set too high:
+  - `minor`: `light_gems_goal` will be lowered by 15 if Light Gems from chests are excluded. `dragon_eggs_goal` will be lowered by 16 if Dragon Eggs from chests are excluded.
+### If `minigame_checks` has a minigame type partially or fully excluded and `light_gems_goal` or `dragon_eggs_goal` is set too high:
+  - `minor`: `light_gems_goal` will be lowered by 4 if the minigame type is partially or fully disabled. `dragon_eggs_goal` will be lowered by 4 if the minigame type is fully disabled.
+## `random_costs`
+### If one of the `min` random range values is larger than its associated `max` random range value:
+  - `minor` The values will be swapped so that `min` < `max`.
+### If Light Gem or Gadget costs exceed 90 but `open_world_mode` is disabled:
+  - `minor`: The cost(s) will be lowered to 90, because costs above 90 lead to a notably higher frequency of seeds failing to generate.
