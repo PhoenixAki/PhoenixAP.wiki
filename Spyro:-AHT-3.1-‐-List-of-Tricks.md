@@ -12,6 +12,7 @@ Each trick listed below links to a video of me performing it in-game. I also inc
 
 **Other**: Any trick that didn't otherwise fit neatly into one of the other categories. Currently, this only contains 1 trick, and may or may not get more added to it in the future.
 # Easy Tricks
+**Full List of Easy Tricks (for copy-pasting convenience)**: `"CR Early Southern Egg", "CR Skip Pool Poles", "CS Chargeless Tree Ledge", "CS Poleless Tree", "DF Swimless Light Gem", "DM Death Abuse", "IC Glide Above Elder", "IC Skip Cannon", "Horn Dive Walls", "IC Courtyard Platform Jump", "RL Electric Through Doors","RL Skip Southeast Poles", "SR Depths Skip Invincibility", "SR Fish Statue Jump"`
 ## [CS Poleless Tree](https://www.youtube.com/watch?v=XOdtHoh4eVc&list=PLRvY8ADjsGp0&index=1)
 **Region Requirements**: The elder's tree in Crocovile Swamp.
 
@@ -80,6 +81,7 @@ Each trick listed below links to a video of me performing it in-game. I also inc
 
 **NOTE**: Due to a few of the walls needing `Shockwave`, if this trick is enabled, `Shockwave` becomes a progression item instead of useful, because of becoming logically relevant.
 # Medium Tricks
+**Full List of Medium Tricks (for copy-pasting convenience)**: `"CR Muddy Pits", "DF Cove Light Gem Glide", "DV Byrd Ledge Chargeless", "MM Glideless Entry", "RL Skip Northwest Glide", "RL Skip Southeast Lasers", "Shockwave Rock Monsters", "SR Depths Skip Poles", "SR Toxic Rise Without Electric"`
 ## [DV Byrd Ledge Chargeless](https://www.youtube.com/watch?v=SvbU2QX8XQs&list=PLRvY8ADjsGp0&index=14)
 **Region Requirements**: Sgt. Byrd's area of Dragon Village.
 
@@ -121,6 +123,7 @@ Each trick listed below links to a video of me performing it in-game. I also inc
 
 **Item Requirements**: `Double Jump`.
 # Hard Tricks
+**Full List of Hard Tricks (for copy-pasting convenience)**: `"CD Skip Raised Platforms", "CD Skip Wing Shield", "Horn Dive Rock Monsters", "IC Skip Supercharge Stairs", "RL Northeast Dark Gem Breathless", "RL Entry Shockwave Switches", "RL Skip Northeast Invincibility"`
 ## [CD Skip Wing Shield](https://www.youtube.com/watch?v=_LwtKI0JMu4&list=PLRvY8ADjsGp0&index=23)
 **Region Requirements**: Areas of Cloudy Domain with Balloon Gnorcs (after the elder's house, and on the northwest path).
 
@@ -156,6 +159,7 @@ Each trick listed below links to a video of me performing it in-game. I also inc
 
 **NOTE**: This is what I would personally call the hardest trick currently supported. The timer is VERY tight on this and you will probably need a number of attempts to figure out exactly how far away you can get away with being from the switches. The shockwave's radius goes a lot further than its visual effect implies.
 # Other Tricks
+**Full List of Other Tricks (for copy-pasting convenience)**: `"Fire Breath Idle Animation"`
 ## [Fire Breath Idle Animation](https://www.youtube.com/watch?v=kCOL-5O1WBY&list=PLRvY8ADjsGp0&index=31)
 **Region Requirements**: Any area with a firework in the game (22 total, too many too list).
 
