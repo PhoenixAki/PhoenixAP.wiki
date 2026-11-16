@@ -5,3 +5,4 @@
   - Mod requirements to make this a reality: ability to unlock boss lairs, light gem doors, and gadgets on an individual basis as opposed to them being tied to collectible amounts.
 - Game Speed trap
 - Randomized shop prices in a random range instead of evenly spread out? see: random doodle check costs in Toontown
+- More extensive client logging
