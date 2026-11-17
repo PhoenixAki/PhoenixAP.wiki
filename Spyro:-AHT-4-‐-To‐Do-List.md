@@ -6,3 +6,4 @@
 - Game Speed trap
 - Randomized shop prices in a random range instead of evenly spread out? see: random doodle check costs in Toontown
 - More extensive client logging
+- Possibly expand what things are considered to be in glitched logic (such as chests that are openable but not in logic due to lockpick shenanigans)
