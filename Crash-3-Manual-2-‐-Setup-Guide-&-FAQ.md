@@ -1,0 +1,45 @@
+# Setup Steps
+## Required Software
+* A legally-obtained copy of Crash 3: Warped for the PlayStation.
+* The [DuckStation emulator](). In theory, this should work with virtually any PlayStation emulator, but my setup steps have all been done and designed with DuckStation in mind. At some point I'll expand this page to include others.
+* The latest version of the [Archipelago launcher](https://github.com/ArchipelagoMW/Archipelago/releases/latest) At the time of writing this, that is version 0.6.8.
+* The latest version of C3APM, which can be found on the releases page of this GitHub repo.
+* [optional, but strongly recommended] The latest version of [Universal Tracker (UT)](https://github.com/FarisTheAncient/Archipelago/releases/latest). UT allows the manual client to keep track of the logic you are expected to be able to do at each stage, and prevents you from clicking to complete things you don't have logical access to yet.
+
+## Generating an C3APM Seed
+1) Install `manual_crash3.apworld` by either double clicking it, or opening the launcher and selecting "Install APWorld" and selecting `manual_crash3.apworld`. Do similar with `tracker.apworld` if you opted to get Universal Tracker. If neither appear in the launcher after installing, fully restart the launcher.
+
+2) To prepare your YAML:
+  * 2a) Click "Generate Template Options" in the launcher to create a `.YAML` file. YAML files are how you specify settings for a seed, and can be edited as if they are a text file. Alternatively, each GitHub release of C3APM includes a pre-generated YAML with the same default values.
+  * 2b) Alternatively, you can use the Archipelago launcher's "Options Creator" tool to generate a YAML with your preferred settings.
+
+3) Place the YAML file into the `Players` folder in your Archipelago installation directory. Using myself as an example, this is `C:\Program Data\Archipelago\players`, but it may vary depending on operating system and where you installed Archipelago.
+
+4) Click "Generate" in the Archipelago launcher, and it will attempt to generate a seed using the YAML file. If you have any issues, such as wrong formatting of your YAML or a problematic combination of settings, you may experience a generation failure. I have done my best to communicate the cause of such errors as clearly as I can. If successful, you will have a `.zip` file in the `output` folder of your Archipelago installation directory which contains your generated seed.
+
+## Hosting a C3APM Seed
+In order to play an Archipelago seed, it must be hosted over a network so the manual client can connect to it. You have 2 options for this:
+- A) Click "host" in the Archipelago launcher and you will be prompted to select the `.zip` file of the seed you want to host. It will set up a local network connection and host the seed on it. This usually defaults to `localhost:38281` for me, but may vary depending on operating system or Archipelago settings.
+- B) Navigate to the [Archipelago website](https://archipelago.gg/uploads) and upload your random seed there. Archipelago will host the seed in an online room. This will take the form of `archipelago.gg:xxxxx` with `xxxxx` being 5 numbers that identify your specific seed's room.
+
+## Steps to Set Up DuckStation
+1) TBD
+- 1a) TBD
+
+## Connecting to Your Seed
+0) Complete all above steps to generate and host a seed, as well as prepare DuckStation.
+1) Open "Manual Client" via the AP launcher, and start running Crash 3 in DuckStation. Order doesn't matter, since the client does not actually directly interact with the game at all.
+2) Enter the server address in the text box at the top of the client. This will either be `archipelago.gg:xxxxx` or `localhost:xxxxx` most likely, depending on how you hosted the seed. After, click "connect".
+3) Start playing!
+
+# Frequently Asked Questions (FAQ)
+## Are there item groups?
+The following item groups are supported:
+* TBD
+
+## How about location groups?
+The following location groups are supported:
+* TBD
+
+## Does This Project Use AI?
+The Archipelago Discord server staff encourage randomizer developers to disclose any AI usage (or lack thereof) in their projects for the sake of transparency. My disclosure is simple: I dislike most things about modern AI, and refuse to let any of it get within a square mile of my coding projects :) I recognize there are some small use cases for it in my workflows, but I choose not to utilize it because I feel it takes the humanity out of projects like this. I'm totally fine with repetitive, tedious, boring typing for hours if it means I'm still in direct control over my own project, instead of outsourcing any of the thinking and doing to a tool.
