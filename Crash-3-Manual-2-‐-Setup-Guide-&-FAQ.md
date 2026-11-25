@@ -23,8 +23,11 @@ In order to play an Archipelago seed, it must be hosted over a network so the ma
 - B) Navigate to the [Archipelago website](https://archipelago.gg/uploads) and upload your random seed there. Archipelago will host the seed in an online room. This will take the form of `archipelago.gg:xxxxx` with `xxxxx` being 5 numbers that identify your specific seed's room.
 
 ## Steps to Set Up DuckStation
-1) TBD
-- 1a) TBD
+1) In DuckStation, right click on Crash 3 in your game list, and click `Properties`. Then, click on the `Cheats` tab.
+2) On the `Cheats` tab, click the checkbox for `Load Database Cheats`, and a list of cheats should appear. The only one you need is `Enable All Powers`. Enable it in the list, and this will grant Crash all 5 abilities from the start of your save file.
+  - 2a) If loading the database cheats didn't work, you can manually create the cheat yourself. Refer to the steps below for how to create one, but name it something like `Enable All Powers`, and give it the code `80069178 003F`, with all other settings left to their default.
+  - Remember, since this is a manual randomizer, you should **not** actually use these abilities until you receive the Archipelago item for each ability. That said, personally I don't see an issue with using them in the meantime, so long as you don't use them to skip ahead of the intended logic anywhere. For example, using tornado spin to just break boxes a bit faster is a lot less egregious than using it to cross a long gap that you aren't supposed to be able to cross yet.
+3) TBD step 3 for handling the warp gates.
 
 ## Connecting to Your Seed
 0) Complete all above steps to generate and host a seed, as well as prepare DuckStation.
