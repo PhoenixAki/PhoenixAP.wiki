@@ -3,8 +3,7 @@ This is the main wiki page for my Crash 3 Manual randomizer. I will refer to it 
 
 ## Wiki Table of Contents
 - Page 1: you're here!
-- Page 2: [Setup Guide & FAQ]()
-- Page 3: [List of auto_corrections Fixes]()
+- Page 2: [Setup Guide & FAQ](https://github.com/PhoenixAki/PhoenixAP/wiki/Crash-3-Manual-2-%E2%80%90-Setup-Guide-&-FAQ)
 
 # C3APM Overview & Terminology 101
 C3APM supports randomizing all major facets of Crash 3. For those new to Archipelago, "randomizing" in this context means changing the reward for various in-game things to be not what it normally would be. For example, if you collect a Crystal while playing C3APM, you may get a Crystal back, but you could instead get a colored gem, the ability to Double Jump, or if you're randomizing multiple games together, you could get an item for a different game. Archipelago uses the term "location" to refer to things you can do in-game that result in an item being rewarded. A list of definitions for other common AP terms can be found [here](https://archipelago.gg/glossary/en/).
