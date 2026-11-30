@@ -6,3 +6,4 @@
 - Game Speed trap
 - Randomized shop prices in a random range instead of evenly spread out? see: random doodle check costs in Toontown
 - More extensive client logging
+- Get UT commands into the client (e.g. `/explain`). Manual client does it just fine, idk how to do it for AHT's
