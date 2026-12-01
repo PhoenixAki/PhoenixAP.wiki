@@ -44,5 +44,11 @@ The following item groups are supported:
 The following location groups are supported:
 * TBD
 
+## Why Can't I Fight This Boss?
+This question is expected for situations where, for example, you use `warp_unlock_items`, start in warp room 2 and get 5 Crystals, but can't fight Dingodile. The game unlocks boss levels based on number of Crystals, not based on levels completed. In other words, if you have 5 Crystals in-game, it doesn't matter which 5 levels you completed: Tiny Tiger is the boss that will unlock first. Then Dingodile at 10, and onwards for the others as usual.
+
+## How Does the Game Handle Unlockable Abilities?
+In the vanilla game, you are given abilities for beating each boss, but there is actually a backup check in the game's logic that forcibly gives you any abilities you should have, if you don't have them, upon stepping on a level's warp room button. For example, stepping on the button for level 11 (Dino Might!) will give Crash the ability to Super Body Slam and Double Jump, if he doesn't already have them. C3APM gets around this concern by suggesting (in the setup guide above) to use an emulator cheat which gives Crash all 5 abilities from the start of the game, so that the level buttons don't interfere with it. Just play using the honor system: don't use an ability if you haven't been sent the AP item for it :)
+
 ## Does This Project Use AI?
 The Archipelago Discord server staff encourage randomizer developers to disclose any AI usage (or lack thereof) in their projects for the sake of transparency. My disclosure is simple: I dislike most things about modern AI, and refuse to let any of it get within a square mile of my coding projects :) I recognize there are some small use cases for it in my workflows, but I choose not to utilize it because I feel it takes the humanity out of projects like this. I'm totally fine with repetitive, tedious, boring typing for hours if it means I'm still in direct control over my own project, instead of outsourcing any of the thinking and doing to a tool.
