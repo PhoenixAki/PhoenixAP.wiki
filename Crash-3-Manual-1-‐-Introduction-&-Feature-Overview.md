@@ -15,6 +15,7 @@ C3APM supports the following as locations:
 - All 5 of the Colored Gems from the main levels.
 - All 30 of the Sapphire, Gold, and Platinum relics from the main levels + warp room 6.
 - All 5 boss fights.
+- A variety of choices for goals, ranging from collecting a specified number of items, completing a set number of checks, defeating any of the 5 bosses, or "pick and mix" which lets you enable multiple goals together.
 
 C3APM supports the following as randomizable items:
 - Crystals
@@ -22,7 +23,7 @@ C3APM supports the following as randomizable items:
 - Sapphire Relics
   - Gold and Platinum Relics are not supported, as they do not serve any function for progressing the game logically (besides the 40th Clear Gem, which as noted above is not a location anyways).
 - The 5 unlockable abilities
-- "Warp Unlock" items e.g. "Warp 1 Unlock" which unlock the ability to enter a warp room.
+- "Warp Room Unlock" items e.g. "Warp Room 1 Unlock" which unlock the ability to enter a warp room.
 - "Level Unlock" items e.g. "Toad Village Unlock" which unlock the ability to enter a level.
 
 # Manual Client
