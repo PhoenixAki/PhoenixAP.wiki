@@ -24,10 +24,9 @@ In order to play an Archipelago seed, it must be hosted over a network so the ma
 
 ## Steps to Set Up DuckStation
 1) In DuckStation, right click on Crash 3 in your game list, and click `Properties`. Then, click on the `Cheats` tab.
-2) On the `Cheats` tab, click the checkbox for `Load Database Cheats`, and a list of cheats should appear. The only one you need is `Enable All Powers`. Enable it in the list, and this will grant Crash all 5 abilities from the start of your save file.
-  - 2a) If loading the database cheats didn't work, you can manually create the cheat yourself. Refer to the steps below for how to create one, but name it something like `Enable All Powers`, and give it the code `80069178 003F`, with all other settings left to their default.
-  - Remember, since this is a manual randomizer, you should **not** actually use these abilities until you receive the Archipelago item for each ability. That said, personally I don't see an issue with using them in the meantime, so long as you don't use them to skip ahead of the intended logic anywhere. For example, using tornado spin to just break boxes a bit faster is a lot less egregious than using it to cross a long gap that you aren't supposed to be able to cross yet.
-3) TBD step 3 for handling the warp gates.
+2) On the `Cheats` tab, click the checkbox for `Load Database Cheats`, and a list of cheats should appear. The only one you need is `Enable All Powers`. Enable it in the list, and this will grant Crash all 5 abilities from the start of your save file. This modifies the address used to track Crash's abilities, giving him all 5.
+  - 2a) If loading the database cheats didn't work, you can manually create the cheat yourself. Click the `+` button to create a new cheat, name it something like `Enable All Powers`, give it the code `80069178 003F`, and leave all other settings default.
+3) If you are using `warp_unlock_items`, you will need a second cheat set up. Click the `+` button to create a new cheat, name it something like `Disable Warp Gates`, give it the code `80069153 0002`, and leave all other settings default. As far as I can tell, this is a leftover debugging address that, when set to a value of 2, opens all warp room gates.
 
 ## Connecting to Your Seed
 0) Complete all above steps to generate and host a seed, as well as prepare DuckStation.
