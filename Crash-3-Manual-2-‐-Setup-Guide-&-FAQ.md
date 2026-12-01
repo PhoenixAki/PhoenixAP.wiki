@@ -1,7 +1,7 @@
 # Setup Steps
 ## Required Software
 * A legally-obtained copy of Crash 3: Warped for the PlayStation.
-* The [DuckStation emulator](). In theory, this should work with virtually any PlayStation emulator, but my setup steps have all been done and designed with DuckStation in mind. At some point I'll expand this page to include others.
+* The [DuckStation emulator](https://duckstation.org/). In theory, this should work with virtually any PlayStation emulator, but my setup steps have all been done and designed with DuckStation in mind. At some point I'll expand this page to include others.
 * The latest version of the [Archipelago launcher](https://github.com/ArchipelagoMW/Archipelago/releases/latest) At the time of writing this, that is version 0.6.8.
 * The latest version of C3APM, which can be found on the releases page of this GitHub repo.
 * [optional, but strongly recommended] The latest version of [Universal Tracker (UT)](https://github.com/FarisTheAncient/Archipelago/releases/latest). UT allows the manual client to keep track of the logic you are expected to be able to do at each stage, and prevents you from clicking to complete things you don't have logical access to yet.
@@ -11,7 +11,7 @@
 
 2) To prepare your YAML:
   * 2a) Click "Generate Template Options" in the launcher to create a `.YAML` file. YAML files are how you specify settings for a seed, and can be edited as if they are a text file. Alternatively, each GitHub release of C3APM includes a pre-generated YAML with the same default values.
-  * 2b) Alternatively, you can use the Archipelago launcher's "Options Creator" tool to generate a YAML with your preferred settings.
+  * 2b) Alternatively, you can use the Archipelago launcher's "Options Creator" tool to generate a YAML with your preferred settings. I'm not a fan of it for a number of reasons, so I don't lead with it as my primary recommendation, but it *should* work for C3APM.
 
 3) Place the YAML file into the `Players` folder in your Archipelago installation directory. Using myself as an example, this is `C:\Program Data\Archipelago\players`, but it may vary depending on operating system and where you installed Archipelago.
 
@@ -19,22 +19,25 @@
 
 ## Hosting a C3APM Seed
 In order to play an Archipelago seed, it must be hosted over a network so the manual client can connect to it. You have 2 options for this:
-- A) Click "host" in the Archipelago launcher and you will be prompted to select the `.zip` file of the seed you want to host. It will set up a local network connection and host the seed on it. This usually defaults to `localhost:38281` for me, but may vary depending on operating system or Archipelago settings.
+- A) Click "Host" in the Archipelago launcher and you will be prompted to select the `.zip` file of the seed you want to host. It will set up a local network connection and host the seed on it. This usually defaults to `localhost:38281` for me, but may vary depending on operating system or Archipelago settings. The hosting window should show what port it's listening on, regardless.
 - B) Navigate to the [Archipelago website](https://archipelago.gg/uploads) and upload your random seed there. Archipelago will host the seed in an online room. This will take the form of `archipelago.gg:xxxxx` with `xxxxx` being 5 numbers that identify your specific seed's room.
 
 ## Steps to Set Up DuckStation
 1) In DuckStation, right click on Crash 3 in your game list, and click `Properties`. Then, click on the `Cheats` tab.
-2) On the `Cheats` tab, click the checkbox for `Load Database Cheats`, and a list of cheats should appear. The only one you need is `Enable All Powers`. Enable it in the list, and this will grant Crash all 5 abilities from the start of your save file. This modifies the address used to track Crash's abilities, giving him all 5.
+2) On the `Cheats` tab, click the checkbox for `Load Database Cheats`, and a list of cheats should appear. The only one you need is `Enable All Powers`. Enable it in the list, and this will grant Crash all 5 abilities from the start of your save file.
   - 2a) If loading the database cheats didn't work, you can manually create the cheat yourself. Click the `+` button to create a new cheat, name it something like `Enable All Powers`, give it the code `80069178 003F`, and leave all other settings default.
 3) If you are using `warp_unlock_items`, you will need a second cheat set up. Click the `+` button to create a new cheat, name it something like `Disable Warp Gates`, give it the code `80069153 0002`, and leave all other settings default. As far as I can tell, this is a leftover debugging address that, when set to a value of 2, opens all warp room gates.
 
 ## Connecting to Your Seed
 0) Complete all above steps to generate and host a seed, as well as prepare DuckStation.
-1) Open "Manual Client" via the AP launcher, and start running Crash 3 in DuckStation. Order doesn't matter, since the client does not actually directly interact with the game at all.
+1) Click "Manual Client" via the AP launcher, and start running Crash 3 in DuckStation. Order doesn't matter, since the client does not actually directly interact with the game at all.
 2) Enter the server address in the text box at the top of the client. This will either be `archipelago.gg:xxxxx` or `localhost:xxxxx` most likely, depending on how you hosted the seed. After, click "connect".
 3) Start playing!
 
 # Frequently Asked Questions (FAQ)
+## How is C3APM's Logic Designed?
+C3APM logic is designed around a combination of completing in-game actions (locations being checked) and receiving AP items. This mixture ensures that progression is gated by items sent by other players (if in a multiworld) and that your game will allow you to do the things logic expects you to do. For example, completing the Red Gem path in Bone Yard requires not only having the Red Gem AP item sent to you, but also that you must have completed the Red Gem check in Deep Trouble, since that is what gives you the Red Gem in-game. Future updates may decouple some of this logic so that you only need the AP item (similar to how you start with all abilities via an emulator cheat). If in doubt, the manual client integrates Universal Tracker's `/explain` and similar commands which detail the required logic for each check.
+
 ## Are there item groups?
 The following item groups are supported:
 * TBD
