@@ -25,8 +25,8 @@ In order to play an Archipelago seed, it must be hosted over a network so the ma
 ## Steps to Set Up DuckStation
 1) In DuckStation, right click on Crash 3 in your game list, and click `Properties`. Then, click on the `Cheats` tab.
 2) On the `Cheats` tab, click the checkbox for `Load Database Cheats`, and a list of cheats should appear. The only one you need is `Enable All Powers`. Enable it in the list, and this will grant Crash all 5 abilities from the start of your save file.
-  - 2a) If loading the database cheats didn't work, you can manually create the cheat yourself. Click the `+` button to create a new cheat, name it something like `Enable All Powers`, give it the code `80069178 003F`, and leave all other settings default.
-3) If you are using `warp_unlock_items`, you will need a second cheat set up. Click the `+` button to create a new cheat, name it something like `Disable Warp Gates`, give it the code `80069153 0002`, and leave all other settings default. As far as I can tell, this is a leftover debugging address that, when set to a value of 2, opens all warp room gates.
+  - 2a) If loading the database cheats didn't work, you can manually create the cheat yourself. Click the `+` button to create a new cheat, name it something like `Enable All Powers`, add the code `80069178 003F` to the bottom box, and leave all other settings default.
+3) If you are using `warp_unlock_items`, you will need a second cheat set up. Click the `+` button to create a new cheat, name it something like `Disable Warp Gates`, add the code `80069153 0002` to the bottom box, and leave all other settings default. As far as I can tell, this is a leftover debugging address that, when set to a value of 2, opens all warp room gates.
 
 ## Connecting to Your Seed
 0) Complete all above steps to generate and host a seed, as well as prepare DuckStation.
