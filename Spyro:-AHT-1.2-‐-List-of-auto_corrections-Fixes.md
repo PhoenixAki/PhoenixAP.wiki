@@ -47,6 +47,8 @@ These options work in a hierarchy. In other words, if you have `fix_minor` selec
   - `minor`: `light_gems_goal` will be lowered by 4 if the minigame type is partially or fully disabled. `dragon_eggs_goal` will be lowered by 4 if the minigame type is fully disabled.
 ## `random_costs`
 ### If one of the `min` random range values is larger than its associated `max` random range value:
-  - `minor` The values will be swapped so that `min` < `max`.
+  - `minor`: The values will be swapped so that `min` < `max`.
+### If `Boss Lair Max` is set above 40 (too high):
+  - `minor`: `Boss Lair Max` will be capped to 40. 
 ### If Light Gem or Gadget costs exceed 90 but `open_world_mode` is disabled:
   - `minor`: The cost(s) will be lowered to 90, because costs above 90 lead to a notably higher frequency of seeds failing to generate.
