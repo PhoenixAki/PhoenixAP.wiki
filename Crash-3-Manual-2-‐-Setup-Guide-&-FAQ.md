@@ -44,11 +44,17 @@ If ever in doubt, the manual client integrates Universal Tracker's `/explain` an
 
 ## Are there item groups?
 The following item groups are supported:
-* TBD
+* Collectibles (Crystal, Sapphire Relic, and Running Shoes)
+* Colored Gem Items
+* Filler
+* Level Unlock Items
+* Warp Room Unlock Items
 
 ## How about location groups?
 The following location groups are supported:
-* TBD
+* "Warp Room 1 Checks", "Warp Room 2 Checks", etc. for all 6 warp rooms
+* "Toad Village Checks", "Hang'em High Checks", etc. for all 30 levels
+* "Crystal Checks", "Clear Gem Checks", "Colored Gem Checks", "Sapphire Relic Checks", "Gold Relic Checks", "Platinum Relic Checks", and "Boss Checks"
 
 ## Why Can't I Fight This Boss?
 This question is expected for situations where, for example, you use `warp_unlock_items`, start in warp room 2 and get 5 Crystals, but can't fight Dingodile. The game unlocks boss levels based on number of Crystals in-game, regardless of which levels they're from. In other words, if you have 5 Crystals in-game, it doesn't matter which 5 levels you completed: Tiny Tiger is the boss that will unlock first. Then Dingodile at 10, and onwards for the others as usual. Remember the logic won't expect you to actually do those fights unless you have enough Crystal AP items as well.
