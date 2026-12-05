@@ -22,7 +22,8 @@ C3APM supports the following as randomizable items:
 - Colored gems
 - Sapphire Relics
   - Gold and Platinum Relics are not supported, as they do not serve any function for progressing the game logically (besides the 40th Clear Gem, which as noted above is not a location anyways).
-- The 5 unlockable abilities
+- "Running Shoes", enabled only if gold or platinum relic checks are set to require "Running Shoes".
+  - The 4 other boss abilities are currently NOT AP items, because they aren't accounted for in any of C3APM's logic. That's for a future update :)
 - "Warp Room Unlock" items e.g. "Warp Room 1 Unlock" which unlock the ability to enter a warp room.
 - "Level Unlock" items e.g. "Toad Village Unlock" which unlock the ability to enter a level.
 
@@ -30,4 +31,4 @@ C3APM supports the following as randomizable items:
 Each Archipelago randomizer has a program that acts as a middleman between the Archipelago servers and the game, called its "client". The C3APM client is not of my own creation: it is a more general "Manual Client" which is developed [here](https://github.com/ManualForArchipelago/Manual), and its data is filled in by developers like myself who implement a specific game as a manual randomizer. The manual client is a program that allows you to click on the name of each location that you complete in Crash 3 as you do them, and doing so tells the Archipelago web server that you did that thing and it will send an item to yourself as reward, or potentially to someone else if you are randomizing with other people.
 
 # What's Different About a Manual Randomizer?
-You could maybe guess it from context above, but a manual randomizer is called that because you have to manually click off the things you have done in the game, instead of having the client automatically detect it from reading the game's memory in real time. This also means the client does not have any ability to modify Crash 3 directly. Manual randomizers are easier to create because of not requiring any game modding to be done in order to still randomize your playthrough. The idea is that you need to play C3APM using an "honor system" of sorts. For example, even if you beat Dingodile and thus have the ability to Double Jump, you should not actually use Double Jump in game until you are sent the Archipelago item "Double Jump", as that moment in time is when the randomized playthrough expects you to have the ability to Double Jump.
+You could maybe guess it from context above, but a manual randomizer is called that because you have to manually click off the things you have done in the game, instead of having the client automatically detect it from reading the game's memory in real time. This also means the client does not have any ability to modify Crash 3 directly. Manual randomizers are easier to create because of not requiring any game modding to be done in order to still randomize your playthrough. The idea is that you need to play C3APM using an "honor system" of sorts. For example, even if you get the Blue Gem from Tomb Wader in-game, you should not actually use that Blue Gem elsewhere unless you also have been sent the Archipelago item "Blue Gem".
