@@ -43,7 +43,9 @@ Warp room 6 is similar, except all of its logic is done through Sapphire Relics 
 If ever in doubt, the manual client integrates Universal Tracker's `/explain` and similar commands which detail the required logic for each check.
 
 ## Are there item groups?
-The following item groups are supported:
+You can use `/item_groups` in the manual client to list all item groups. However, there will be a few listed that have names like "Enable <stuff>" which are a result of how the internal logic of C3APM categorizes things. Those are not intended to be used as item groups.
+
+In other words, the following are intended to be used as item groups:
 * Collectibles (Crystal, Sapphire Relic, and Running Shoes)
 * Colored Gem Items
 * Filler
@@ -51,7 +53,9 @@ The following item groups are supported:
 * Warp Room Unlock Items
 
 ## How about location groups?
-The following location groups are supported:
+You can use `/location_groups` in the manual client to list all location groups. However, there will be a few listed that have names like "Enable <stuff>" which are a result of how the internal logic of C3APM categorizes things. Those are not intended to be used as location groups.
+
+In other words, the following are intended to be used as location groups:
 * "Warp Room 1 Checks", "Warp Room 2 Checks", etc. for all 6 warp rooms
 * "Toad Village Checks", "Hang'em High Checks", etc. for all 30 levels
 * "Crystal Checks", "Clear Gem Checks", "Colored Gem Checks", "Sapphire Relic Checks", "Gold Relic Checks", "Platinum Relic Checks", and "Boss Checks"
