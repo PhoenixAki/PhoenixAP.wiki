@@ -9,3 +9,4 @@
 - Get UT commands into the client (e.g. `/explain`). Manual client does it just fine, idk how to do it for AHT's
 - Decouple DJ from Horn Dive?
 - Possibly adjust glitched logic to only include things that are one difficulty tier higher than the selected one? For example, if "easy" preset is selected, only include things that would be doable using a medium level trick in glitched logic. If no preset is chosen (fully customized list) then include all.
+- Rename shop unlock items to be "shop teleport unlock" or "shop TP unlock"
