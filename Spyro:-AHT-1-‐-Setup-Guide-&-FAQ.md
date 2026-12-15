@@ -2,6 +2,7 @@
 ## Required Software
 * A legally-obtained NTSC-U (ID G5SE7D) or PAL (ID G5SP7D) **GameCube** version of AHT.
 * The latest stable version of the [Dolphin emulator](https://dolphin-emu.org/download/). At the time of writing this, that is version 2609b. If a newer version is available, it will likely work fine with AHT AP, but it is safest to use the version mentioned here as it has been tested prior to updating this page.
+  * LINUX NOTE: Users have reported issues getting AHT AP to work on Linux with non-flatpak versions of Dolphin. So, try the flatpak version if you run into any setup issues and see if that resolves them. I personally do not use Linux and have no ability to test AHT AP on it, so this suggestion comes secondhand from other users who had success doing that.
 * The latest version of the [Archipelago launcher](https://github.com/ArchipelagoMW/Archipelago/releases/latest) At the time of writing this, that is version 0.6.8.
 * The latest version of AHT AP and its game mod. Both files can be found bundled with each AHT AP release posted to this GitHub repo. `spyro_aht.apworld` is the APWorld file, while `NTSC_AR_Code_version_x_x` and `PAL_AR_Code_version_x_x` are the game mod versions for NTSC and PAL respectively.
 * [optional, but strongly recommended] The latest version of [Universal Tracker (UT)](https://github.com/FarisTheAncient/Archipelago/releases/latest). See [here](https://github.com/PhoenixAki/PhoenixAP/wiki/Spyro:-AHT-0.5-%E2%80%90-Introduction#universal-tracker-support) for detail on what features UT brings to AHT AP.
